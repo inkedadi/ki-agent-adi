@@ -1,0 +1,62 @@
+{
+ "stichwort": "LERNKARTEN",
+ "titel": "Lernkarten und Quiz aus deiner Mitschrift bauen",
+ "programm": "Gemini Notebook (früher NotebookLM)",
+ "stichworte": [
+  "lernkarten",
+  "karteikarten",
+  "quiz",
+  "mitschrift",
+  "gemini notebook",
+  "notebooklm",
+  "lernen"
+ ],
+ "kurz": "Du machst aus deiner eigenen Mitschrift Lernkarten und ein Quiz, ohne eine Karte selbst abzutippen.",
+ "ergebnis": "Am Ende hast du einen Stapel Lernkarten aus deinem Material. Verpasste Karten kannst du noch einmal üben, die Karten lassen sich auch als CSV herunterladen.",
+ "brauchst": [
+  {
+   "text": "Ein Google-Konto",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Deine Mitschrift als Notiz, PDF oder Foto",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Gemini Notebook im Browser oder als App",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Lege in Gemini Notebook ein neues Notizbuch an. Lade deine Mitschrift als Quelle hoch, als Notiz, PDF oder Foto. Zum Erzeugen brauchst du Bearbeitungsrechte.",
+  "Öffne den Bereich Studio und wähle Flashcards für Lernkarten oder Quizzes für ein Quiz. Die Namen stehen in Googles Hilfe auf Englisch. Falls die Funktion bei dir noch nicht da ist: Google schaltet sie nach und nach frei.",
+  "Tippe auf das Stiftsymbol. Dort stellst du die Schwierigkeit (leicht, mittel, schwer) und die Anzahl der Karten ein.",
+  "Schreibe in das Textfeld, worauf die Karten sich konzentrieren sollen. Du kannst Thema, Stil oder Zielgruppe nennen, zum Beispiel nur Jahreszahlen.",
+  "Geh die Karten durch. Markiere bei jeder, ob du sie gewusst hast oder nicht. Am Ende kannst du nur die verpassten Karten noch einmal üben.",
+  "Wenn du die Karten woanders brauchst, lade sie als CSV herunter. Bei Quizzen nennt die Hilfe keinen Download."
+ ],
+ "prompt": "Erstelle Lernkarten ausschließlich aus meinen hochgeladenen Quellen. Konzentriere dich nur auf Jahreszahlen und die dazugehörigen Ereignisse. Jede Karte hat vorne eine kurze Frage, zum Beispiel \"Wann fiel die Mauer?\", und hinten eine knappe Antwort mit Datum. Formuliere in einfacher Alltagssprache. Nimm nichts auf, was nicht in meiner Mitschrift steht. Stelle keine zwei Karten zum selben Ereignis.",
+ "prompt_hinweis": "Tausche \"Jahreszahlen und die dazugehörigen Ereignisse\" gegen dein Thema, etwa Fachbegriffe oder Formeln.",
+ "fehler": "Die KI kann sich irren. Prüfe die Karten kurz gegen deine Mitschrift. Stimmt eine Karte nicht, passe den Prompt an und erzeuge den Stapel neu. Bei Quellen aus Play-Books-E-Books kann der CSV-Download wegen Verlagsvorgaben fehlen.",
+ "hinweise": [
+  "Im kostenlosen Tarif sind 100 Notizbücher mit je 50 Quellen möglich. Google kann diese Grenzen ändern.",
+  "Ob Lernkarten und Quiz im Gratis-Tarif voll laufen, nennt Google nicht.",
+  "Die Beispielnotizen im Reel sind nachgestellt."
+ ],
+ "quellen": [
+  {
+   "titel": "Google-Hilfe: Flashcards oder Quizzes in Gemini Notebook",
+   "url": "https://support.google.com/gemininotebook/answer/16958963"
+  },
+  {
+   "titel": "Workspace Updates, 24.11.2026",
+   "url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html"
+  },
+  {
+   "titel": "Google Blog, 15.09.2026: neue Lerntools",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026/"
+  }
+ ],
+ "stand": "2026-12-22",
+ "reel_url": ""
+}
