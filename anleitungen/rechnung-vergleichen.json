@@ -1,0 +1,28 @@
+{
+  "titel": "Angebot und Rechnung mit Claude vergleichen",
+  "programm": "Claude",
+  "stichworte": ["claude", "rechnung", "angebot", "vergleichen", "foto", "skill"],
+  "kurz": "Zwei Fotos, eine Frage: Claude zeigt dir, wo die Rechnung vom Angebot abweicht.",
+  "ergebnis": "Eine Tabelle mit jeder Abweichung und der Stelle, an der sie steht, zum Beispiel ein anderer Preis, eine andere Menge oder ein anderes Datum.",
+  "brauchst": [
+    {"text": "Claude im Browser oder in der App", "kosten": "kostenlos"},
+    {"text": "Zwei Fotos, Screenshots oder PDFs, zum Beispiel Angebot und Rechnung", "kosten": "kostenlos"}
+  ],
+  "schritte": [
+    "Fotografier beide Zettel gerade und bei gutem Licht. Name, Adresse und Kontonummer kannst du vorher abdecken.",
+    "Öffne einen neuen Chat in Claude und häng beide Bilder an.",
+    "Kopier den Prompt von unten dazu und schick alles zusammen ab.",
+    "Geh die Tabelle durch und sieh bei jeder Abweichung im Original nach."
+  ],
+  "prompt": "Vergleiche diese zwei Dokumente Position für Position. Was passt nicht zusammen? Mach eine Tabelle mit: Was, erstes Dokument, zweites Dokument, Unterschied, Stelle. Die größte Abweichung beim Geld zuerst. Wenn du etwas nicht sicher lesen kannst, sag es, statt zu raten.",
+  "prompt_hinweis": "Klappt genauso mit Bestellung und Lieferschein oder mit altem und neuem Vertrag.",
+  "skill": "rechnung-vergleichen",
+  "fehler": "Claude kann sich auf Fotos verlesen, vor allem bei kleinen Zahlen. Prüf jede Stelle selbst, bevor du zahlst oder reklamierst.",
+  "hinweise": ["Das ist keine Rechtsberatung. Claude zeigt dir Unterschiede, mehr nicht.", "Die Zahlen im Reel sind Beispieldaten."],
+  "stand": "2026-12-22",
+  "reel_url": "",
+  "quellen": [
+    {"titel": "Claude-Hilfe: Dateien und Bilder hochladen", "url": "https://support.claude.com/en/articles/8241126-uploading-files-to-claude"},
+    {"titel": "Claude-Hilfe: Skills benutzen", "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"}
+  ]
+}

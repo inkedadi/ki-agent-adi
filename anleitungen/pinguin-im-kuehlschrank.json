@@ -1,0 +1,29 @@
+{
+  "titel": "So entstand der Pinguin im Kühlschrank",
+  "programm": "HeyGen",
+  "stichworte": ["ki-video", "pinguin", "kühlschrank", "seedance", "prompt", "szene", "ki-kino"],
+  "kurz": "Ein 12-Sekunden-Clip, komplett von KI erzeugt. Hier steht der Prompt, mit dem er entstanden ist.",
+  "ergebnis": "Ein senkrechter Handyfilm-Clip von 12 Sekunden: Nachts am Kühlschrank steht bei jedem Öffnen ein Pinguin ein Stück näher, am Ende neben deinen Füßen. Alles daran ist KI, nichts ist echt gefilmt.",
+  "ki": "Dieser Clip ist komplett mit KI erzeugt. Die Figur ist eine KI-Figur, die Szene hat nie stattgefunden.",
+  "brauchst": [
+    {"text": "Ein Foto der Figur, die im Clip auftreten soll. Bei mir ist es ein Foto meiner KI-Figur Adi. Nimm nur eine eigene Figur oder dein eigenes Gesicht, nie fremde Personen.", "kosten": "kostenlos"},
+    {"text": "Ein HeyGen-Zugang mit genug Credits. Bei mir hat dieser Clip 93 Credits gekostet.", "kosten": "bezahlt"}
+  ],
+  "schritte": [
+    "Such in HeyGen das Videomodell Seedance 2.5 aus. Ich habe 12 Sekunden und 720p eingestellt.",
+    "Lade das Foto deiner Figur als Referenzbild hoch.",
+    "Füg den Prompt aus dem Block unten ein. Er steht auf Englisch, so habe ich ihn benutzt.",
+    "Starte die Erzeugung und sieh dir den Clip ganz an, bevor du ihn irgendwo postest.",
+    "Schreib beim Posten dazu, dass der Clip mit KI gemacht ist."
+  ],
+  "prompt": "One continuous vertical phone video, filmed from inside a German apartment kitchen at night, static handheld phone leaning on the counter, natural grain, realistic home-video look, no cuts, no text. The man from the reference image, same face, wears a grey t-shirt and pyjama trousers and stands sleepy in front of a closed fridge. 0-3s: He opens the fridge door, cold white light falls on his face. Far back on the top shelf stands a small real penguin, perfectly still. He blinks, closes the door, darkness. 3-6s: He opens the door again. The penguin now stands on the front edge of the shelf, much closer. 6-9s: He opens it a third time. The fridge is empty. 9-12s: The penguin stands on the kitchen floor right beside his bare feet. He slowly looks down, freezes. Real penguin anatomy, natural weight and movement, dry deadpan humour. Sound: fridge hum, door seal pop, small wet footsteps. No music, no speech.",
+  "prompt_hinweis": "Im Prompt steht für jeden Abschnitt von 3 Sekunden, was passiert. Daran kannst du dich orientieren, wenn du eine eigene Szene baust.",
+  "fehler": "Ein Versuch kostet Credits. Bei mir waren es 93 für diese 12 Sekunden. Lies den Prompt deshalb erst in Ruhe durch, bevor du auf Erzeugen drückst, und tausch nur Figur und Ort aus, nicht alles auf einmal.",
+  "hinweise": [
+    "Die Menüs in HeyGen können bei dir anders heißen oder aussehen. Der Prompt und das Modell sind das, was zählt.",
+    "Ob es mit anderen Modellen genauso aussieht, habe ich nicht getestet."
+  ],
+  "stand": "2026-12-17",
+  "reel_url": "",
+  "quellen": []
+}

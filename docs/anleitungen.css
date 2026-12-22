@@ -1,0 +1,48 @@
+/* Anleitungen: ergänzt style.css, nutzt dessen Farben und Bausteine */
+.suchzeile { display: grid; gap: 8px; max-width: 34em; }
+.suchzeile input { font: inherit; font-size: 1.05rem; color: var(--text); padding: 14px 18px; border-radius: 14px; border: 1px solid var(--rand-2); background: var(--bg); width: 100%; }
+.suchzeile input::placeholder { color: var(--sehr-leise); }
+.suchzeile input:focus { outline: none; border-color: var(--neon); box-shadow: 0 0 0 4px rgba(60,255,122,.18); }
+.filterzeile { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 10px; }
+.filter { font: inherit; font-size: .9rem; color: var(--leise); background: var(--flaeche); border: 1px solid var(--rand); border-radius: 999px; padding: 8px 16px; cursor: pointer; min-height: 40px; }
+.filter:hover { color: var(--text); border-color: var(--rand-2); }
+.filter[aria-pressed="true"] { color: #03140A; background: var(--neon); border-color: var(--neon); }
+.treffer { margin: 6px 0 22px; }
+.anl-raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+.anl-karte { text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 10px; }
+.anl-karte[hidden] { display: none; }
+.keine { color: var(--leise); margin-top: 16px; }
+.folgen { margin-top: 40px; color: var(--leise); font-size: .95rem; }
+.folgen a { color: var(--text); }
+
+.anl-kopf { padding-bottom: 20px; }
+.zurueck { display: block; width: fit-content; margin-bottom: 18px; color: var(--leise); text-decoration: none; font-size: .92rem; }
+.zurueck:hover { color: var(--text); }
+.anl { padding-bottom: 40px; }
+.anl > * { max-width: 52em; }
+.anl h2 { font-size: 1.5rem; margin: 40px 0 12px; }
+.anl p, .anl li { color: #D4D4D8; }
+.anl .klein { font-size: .9rem; color: var(--leise); margin-top: 10px; }
+.brauchst, .liste { list-style: none; display: grid; gap: 10px; padding: 0; }
+.brauchst li { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; }
+.anl .liste { margin-top: 12px; }
+.anl .liste li { display: block; padding-left: 16px; position: relative; }
+.anl .liste li::before { content: ''; position: absolute; left: 0; top: .7em; width: 5px; height: 5px; border: 0; border-radius: 50%; background: var(--neon); display: block; }
+.anl-schritte { gap: 14px; }
+.anl-schritte li { font-size: 1.02rem; color: #D4D4D8; grid-template-columns: 30px 1fr; }
+.anl-schritte li::before { height: 28px; font-size: .84rem; }
+.prompt-box { position: relative; }
+.prompt-box .prompt { padding-right: 16px; padding-bottom: 60px; overflow-wrap: anywhere; }
+.kopieren { position: absolute; right: 12px; bottom: 12px; cursor: pointer; border: 0; font: inherit; font-weight: 500; min-height: 40px; }
+.anl .tipp.ki-hinweis { margin-top: 0; }
+.anl .tipp.achtung::before { content: 'Achtung'; }
+.anl h2 + .tipp.achtung::before { content: 'Fehler'; }
+.anl .knoepfe { margin-top: 36px; }
+
+@media (max-width: 880px) {
+  .brauchst li, .anl .tipp { grid-template-columns: 1fr; gap: 8px; }
+  .brauchst .marke, .anl .tipp::before { justify-self: start; }
+  .anl h2 { font-size: 1.3rem; margin-top: 32px; }
+  .kopieren { position: static; margin-top: 10px; width: 100%; }
+  .prompt-box .prompt { padding-bottom: 14px; }
+}

@@ -1,0 +1,58 @@
+{
+  "titel": "ChatGPT erst nachfragen lassen: ein Satz im Prompt",
+  "programm": "ChatGPT",
+  "stichworte": [
+    "chatgpt",
+    "rückfragen",
+    "nachfragen",
+    "prompt",
+    "feier",
+    "mail",
+    "kontext"
+  ],
+  "kurz": "Du hängst einen Satz an deine Bitte, und ChatGPT fragt erst nach, statt zu raten.",
+  "ergebnis": "Aus einer vagen Bitte wie Plane mir eine Feier wird ein Plan, der zu dir passt, weil ChatGPT vorher drei Dinge von dir wissen wollte.",
+  "brauchst": [
+    {
+      "text": "ChatGPT im Browser oder in der App. Der Tipp ist nur ein Satz Text und braucht keine Sonderfunktion.",
+      "kosten": "kostenlos"
+    },
+    {
+      "text": "Eine Bitte, bei der ChatGPT dich nicht kennen kann, zum Beispiel eine Feier oder eine Mail",
+      "kosten": "kostenlos"
+    }
+  ],
+  "schritte": [
+    "Öffne ChatGPT und starte einen neuen Chat.",
+    "Schreib erst die Bitte ohne Zusatz und schick sie ab, zum Beispiel: Plane mir eine Geburtstagsfeier. Du bekommst eine allgemeine Antwort, die auf fast jeden passt.",
+    "Starte einen zweiten, neuen Chat. Schreib dieselbe Bitte und häng den Satz aus dem Prompt-Block unten direkt dahinter. Schick alles zusammen ab.",
+    "ChatGPT stellt jetzt Fragen, zum Beispiel wie viele Gäste kommen oder wie hoch das Budget ist. Beantworte sie kurz, etwa mit: Nur Freunde, im Garten.",
+    "Vergleich beide Antworten. In der zweiten stecken deine Angaben, in der ersten nicht.",
+    "Probier es mit deiner eigenen Bitte, zum Beispiel: Hilf mir bei einer Mail an meinen Vermieter. Stell mir zuerst bis zu drei Rückfragen, bevor du antwortest."
+  ],
+  "prompt": "Stell mir zuerst bis zu drei Rückfragen, bevor du antwortest.",
+  "prompt_hinweis": "Der Satz kommt hinter deine eigentliche Bitte. Die Zahl drei ist Absicht: Ohne Zahl kann die Fragenliste sehr lang werden.",
+  "fehler": "Das ist ein Prompt-Trick und keine Funktion von ChatGPT. Es gibt keinen Knopf dafür, und OpenAI beschreibt genau diesen Satz nicht. ChatGPT hält sich deshalb nicht immer daran. Fragt es nicht nach, schick den Satz in der nächsten Nachricht noch einmal.",
+  "hinweise": [
+    "OpenAI empfiehlt auf seiner Lernseite ähnliche Anweisungen, zum Beispiel fehlende Angaben zu markieren, statt zu raten. Einen fertigen Rückfrage-Satz nennt die Seite nicht.",
+    "Die Zahl der Rückfragen vorzugeben empfiehlt t3n. Das ist die Einschätzung der Redaktion, keine Studie.",
+    "Eine eigene Funktion gibt es nur beim Einkaufen: Shopping Research von ChatGPT fragt nach Budget und Wünschen, bevor es sucht (OpenAI, 24.11.2025). Ob es bei dir in Deutschland verfügbar ist, habe ich nicht prüfen können.",
+    "Die Fragen und Antworten im Reel sind Beispieldaten."
+  ],
+  "stand": "2026-12-18",
+  "reel_url": "",
+  "quellen": [
+    {
+      "titel": "OpenAI: Prompting-Leitfaden",
+      "url": "https://learn.chatgpt.com/docs/prompting"
+    },
+    {
+      "titel": "t3n: Prompt-Hack für bessere Antworten von KI-Chatbots",
+      "url": "https://t3n.de/news/prompt-hack-bessere-antworten-ki-chatbots-1678771/"
+    },
+    {
+      "titel": "OpenAI: Shopping Research in ChatGPT",
+      "url": "https://openai.com/index/chatgpt-shopping-research/"
+    }
+  ]
+}

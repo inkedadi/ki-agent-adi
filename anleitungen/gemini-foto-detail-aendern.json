@@ -1,0 +1,61 @@
+{
+  "titel": "Nur ein Detail im Foto ändern, der Rest bleibt",
+  "programm": "Gemini",
+  "stichworte": [
+    "foto",
+    "bild",
+    "bearbeiten",
+    "sofa",
+    "nano banana",
+    "objekt",
+    "farbe"
+  ],
+  "kurz": "Du färbst zum Beispiel nur das Sofa um, und der Rest des Fotos bleibt stehen.",
+  "ergebnis": "Dasselbe Foto wie vorher, nur ein einzelner Gegenstand ist verändert, etwa das Sofa in Grün.",
+  "brauchst": [
+    {
+      "text": "Ein Google-Konto, 18 Jahre oder älter",
+      "kosten": "kostenlos"
+    },
+    {
+      "text": "Gemini im Browser. Gratis nutzbar, die Grenzen richten sich nach deinem Abo.",
+      "kosten": "kostenlos"
+    },
+    {
+      "text": "Ein eigenes Foto, auf dem der Gegenstand gut zu sehen ist",
+      "kosten": "kostenlos"
+    }
+  ],
+  "schritte": [
+    "Öffne gemini.google.com/images und melde dich an.",
+    "Lade dein eigenes Foto hoch.",
+    "Schreib im Chat den Satz aus dem Prompt-Block unten. Nenn den Gegenstand und die Änderung, nicht mehr.",
+    "Leg Vorher und Nachher nebeneinander. Schau auf Gesichter und auf kleine Schrift, dort fällt eine ungewollte Änderung am ehesten auf.",
+    "Willst du mehr ändern, mach es Schritt für Schritt. Eine Änderung pro Nachricht, nicht jedes Mal ein neues Bild würfeln."
+  ],
+  "prompt": "Mach nur das Sofa grün. Alles andere im Bild bleibt genau so, wie es ist.",
+  "prompt_hinweis": "Tausch Sofa und Farbe gegen das, was auf deinem Foto zu sehen ist.",
+  "fehler": "Google schreibt, dass der Rest des Bildes unverändert bleibt. Ob das bei deinem Foto wirklich stimmt, siehst du erst im Vergleich. Prüf deshalb Gesichter und kleine Schrift gegen das Original, bevor du das Bild benutzt.",
+  "hinweise": [
+    "Neu ist das mit dem Bildmodell Nano Banana 3, das Google am 08.12.2026 vorgestellt hat. Es wird schrittweise ausgerollt, ein deutsches Gratis-Konto hatte es am 09.12.2026.",
+    "Wie die Knöpfe im Editor heißen, beschreibt Google nicht. Schau in der App, was bei dir angezeigt wird.",
+    "Google nennt keine festen Limits für Gratis-Konten. Bildaufträge verbrauchen mehr als normale Chats.",
+    "Jedes Bild bekommt ein unsichtbares Wasserzeichen (SynthID) und Herkunftsdaten. Das gilt auch, wenn du nur dein eigenes Foto bearbeitest."
+  ],
+  "stand": "2026-12-15",
+  "reel_url": "https://www.youtube.com/shorts/TE70OSiX1hg",
+  "quellen": [
+    {
+      "titel": "Google-Blog: Nano Banana 3 (deutsch)",
+      "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/nano-banana-3/"
+    },
+    {
+      "titel": "Google-Blog: Nano Banana 3 in der Gemini-App (englisch)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
+    {
+      "titel": "Notebookcheck: Nano Banana 3 ändert Fotos Objekt für Objekt, auch gratis",
+      "url": "https://www.notebookcheck.com/Gemini-Nano-Banana-3-aendert-Fotos-Objekt-fuer-Objekt-auch-gratis.1472703.0.html"
+    }
+  ]
+}
