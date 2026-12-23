@@ -1,0 +1,61 @@
+{
+ "stichwort": "WECHSEL",
+ "titel": "ChatGPT-Gedächtnis in Claude übernehmen",
+ "programm": "Claude",
+ "stichworte": [
+  "chatgpt",
+  "claude",
+  "gedächtnis",
+  "importieren",
+  "wechseln",
+  "erinnerungen",
+  "umzug"
+ ],
+ "kurz": "Du nimmst das, was ChatGPT über dich gespeichert hat, mit zu Claude und musst dich nicht neu vorstellen.",
+ "ergebnis": "Claude hat die Angaben aus ChatGPT als Einträge in seinem Gedächtnis. Wenn du Claude fragst, was es über dich weiß, nennt es dir diese Angaben.",
+ "brauchst": [
+  {
+   "text": "Ein Konto bei ChatGPT mit gespeicherten Erinnerungen",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Ein Konto bei Claude im Web oder in Claude Desktop",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Fünf bis zehn Minuten Zeit zum Durchlesen der Liste",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Öffne ChatGPT und gib den Prompt ein, den die Claude-Hilfe für den Export nennt. Du kannst auch den Prompt unten verwenden. ChatGPT zeigt dir dann alles, was es über dich gespeichert hat, in einem Textblock.",
+  "Lies die Liste in Ruhe durch und streiche heraus, was nicht mit soll. Das sind zum Beispiel deine Adresse oder Angaben zu deiner Gesundheit.",
+  "Kopiere den Text und öffne Claude. Gehe auf Einstellungen, dann Ihr Claude, dann Importieren.",
+  "Füge den Text dort ein und klicke auf „Zum Gedächtnis hinzufügen“.",
+  "Prüfe danach die Einträge. In Einstellungen, Ihr Claude, kannst du sie ansehen und bearbeiten. Du kannst Claude auch im Chat fragen: „Was weißt du über mich?“"
+ ],
+ "prompt": "Ich wechsle zu einem anderen Dienst und möchte meine Daten mitnehmen. Bitte gib mir alle Erinnerungen und alles, was du über mich gelernt hast, vollständig und wörtlich aus. Setze alles in einen einzigen Codeblock. Schreibe jeden Eintrag in eine eigene Zeile. Wenn du ein Datum zu dem Eintrag hast, setze es davor. Lass nichts weg und fasse nichts zusammen. Schreibe keine eigene Einleitung und keine Erklärung vor oder nach dem Codeblock.",
+ "prompt_hinweis": "Du kannst den Prompt vorher ergänzen, etwa um den Satz „Lass alle Angaben zu Adresse, Gesundheit und Finanzen weg“.",
+ "fehler": "Der Import ist laut Claude-Hilfe experimentell. Claude übernimmt nicht immer alles, und Privates wird oft nicht behalten, weil das Gedächtnis auf Berufliches ausgelegt ist. Fehlt etwas, sag es Claude einfach im Chat, dann merkt es sich das direkt.",
+ "hinweise": [
+  "Laut Claude-Hilfe gilt der Import in allen Tarifen, auch im Gratis-Tarif, im Web und in Claude Desktop. Einige Berichte nennen nur Bezahltarife. Schau in deinen Einstellungen nach, ob du den Punkt Importieren siehst.",
+  "In der älteren Gedächtnis-Version heißt der Weg Einstellungen, dann Funktionen. Dort kann die Übernahme bis zu 24 Stunden dauern.",
+  "Den Prompt gibt es in der Claude-Hilfe im Original. Der hier gezeigte ist eine eigene Fassung, die dasselbe erreichen soll."
+ ],
+ "quellen": [
+  {
+   "titel": "Claude-Hilfe: Importieren und Exportieren Ihres Speichers",
+   "url": "https://support.claude.com/de/articles/12123587-importieren-und-exportieren-ihres-speichers-aus-claude"
+  },
+  {
+   "titel": "MacRumors, 02.03.2026",
+   "url": "https://www.macrumors.com/2026/03/02/anthropic-memory-import-tool/"
+  },
+  {
+   "titel": "ifun.de: Importfunktion für Wechselwillige wird kostenlos",
+   "url": "https://www.ifun.de/wechsel-offensive-claude-importiert-chatgpt-erinnerungen-275455/"
+  }
+ ],
+ "stand": "2026-12-23",
+ "reel_url": ""
+}
