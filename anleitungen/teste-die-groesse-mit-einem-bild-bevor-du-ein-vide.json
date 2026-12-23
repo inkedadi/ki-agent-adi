@@ -1,0 +1,61 @@
+{
+ "stichwort": "GROESSE",
+ "titel": "Teste die Größe mit einem Bild, bevor du ein Video machst",
+ "programm": "Higgsfield mit Nano Banana 2",
+ "stichworte": [
+  "ki bild",
+  "größe",
+  "vergleich",
+  "prompt",
+  "higgsfield",
+  "nano banana 2",
+  "video vorbereiten"
+ ],
+ "kurz": "Du prüfst mit einem einzelnen Bild, ob die KI die Größe richtig versteht, bevor du ein ganzes Video erzeugst.",
+ "ergebnis": "Du hast ein Bild, auf dem dein Motiv die gewünschte Größe hat. Den passenden Satz aus dem Prompt kannst du danach für dein Video übernehmen.",
+ "brauchst": [
+  {
+   "text": "Ein Konto bei higgsfield.ai im Browser",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Die 10 Credits, die neue Konten einmalig beim Anmelden bekommen",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Weitere Credits, wenn die ersten 10 aufgebraucht sind",
+   "kosten": "bezahlt"
+  }
+ ],
+ "schritte": [
+  "Öffne higgsfield.ai und klick oben auf „Bild“.",
+  "Wähl unten das Modell „Nano Banana 2“. Das ist das Programm, das die Bilder malt.",
+  "Schreib ins Textfeld, was du sehen willst. Gib die Größe immer im Vergleich mit einem Gegenstand an, zum Beispiel: genau so groß wie die Milchflasche daneben.",
+  "Klick auf „Generieren“. Auf dem Knopf steht vorher, was das Bild kostet. Bei mir waren es 1,5 Credits.",
+  "Passt die Größe nicht, ändere nur den Vergleich im Text und klick noch mal auf „Generieren“."
+ ],
+ "prompt": "Ein kleiner Pinguin steht im offenen Kühlschrank, ganz hinten im obersten Fach. Er ist genau so groß wie die Milchflasche, die direkt neben ihm steht. Realistisches Foto, Blick von vorn in den Kühlschrank, alles im Bild ist deutlich zu erkennen.",
+ "prompt_hinweis": "Tausch Pinguin, Kühlschrank und Milchflasche gegen dein eigenes Motiv, den Ort und einen Gegenstand, den jeder kennt.",
+ "fehler": "Wenn du nur „klein“ schreibst, kann das Motiv trotzdem größer werden als gedacht. Schreib dann einen Vergleich mit einem Gegenstand und einen genauen Ort dazu und erzeuge das Bild noch mal.",
+ "hinweise": [
+  "Neue Konten bekommen bei Higgsfield einmalig 10 Credits gratis, sonst gibt es im Gratis-Tarif keine monatlichen Credits (Stand 23.12.2026).",
+  "Das war bei mir ein einzelner Versuch und ist keine Regel des Herstellers.",
+  "Das Videomodell Seedance 2.5 gibt es in HeyGen laut HeyGen ab dem Pro-Tarif, im Tarif Creator ist es nicht enthalten."
+ ],
+ "quellen": [
+  {
+   "titel": "Higgsfield: Nano Banana 2",
+   "url": "https://higgsfield.ai/nano-banana-2"
+  },
+  {
+   "titel": "Higgsfield: Preise",
+   "url": "https://higgsfield.ai/pricing.md"
+  },
+  {
+   "titel": "HeyGen: Seedance 2.5",
+   "url": "https://www.heygen.com/models/seedance-2-5"
+  }
+ ],
+ "stand": "2026-12-23",
+ "reel_url": ""
+}
