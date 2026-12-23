@@ -1,0 +1,64 @@
+{
+ "stichwort": "FILMSZENE",
+ "titel": "Aus deinem Foto wird eine Filmszene in Google Flow",
+ "programm": "Google Flow",
+ "stichworte": [
+  "google flow",
+  "foto zu video",
+  "filmszene",
+  "bildelemente",
+  "ki video",
+  "prompt"
+ ],
+ "kurz": "Du machst aus einem eigenen Foto und einem Text eine kurze Filmszene, ohne zu filmen.",
+ "ergebnis": "Am Ende hast du eine kurze Videoszene, in der die Person von deinem Foto an einem Ort etwas tut, mit der Kamerabewegung, die du vorgegeben hast.",
+ "brauchst": [
+  {
+   "text": "Ein Foto von dir, auf dem man dich gut erkennt",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Google Flow im Browser oder in der mobilen App, ohne Abo gibt es laut Google-Hilfe 50 Credits pro Tag",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Mindestalter 18 Jahre",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Öffne Google Flow und klick im Eingabefeld auf den Modellnamen. Wähle dort Video und dann Bildelemente.",
+  "Zieh dein Foto in das Feld. Du kannst es auch über Hinzufügen einfügen.",
+  "Schreib in den Text drei Dinge: den Ort, die Handlung und die Kamera. Sag außerdem, dass dein Foto als Vorlage für die Person dient.",
+  "Gib keine Anweisungen, die sich widersprechen. Wenn die Person sitzt, soll sie im selben Text nicht auch rennen.",
+  "Tipp auf Generieren und schau dir die Szene an. Passt etwas nicht, ergänze im Text die fehlende Angabe und generier neu."
+ ],
+ "prompt": "Nutze das hochgeladene Foto als Vorlage für die Person. Gesicht, Haare und Kleidung bleiben wie auf dem Foto. Ort: Dachterrasse eines Hauses in der Stadt, am frühen Abend, weiches Licht. Handlung: Die Person sitzt an einem kleinen Tisch, trinkt in Ruhe einen Kaffee und schaut kurz zur Seite. Kamera: Die Kamera fährt langsam von der Seite an die Person heran, ruhige Bewegung, keine schnellen Schnitte.",
+ "prompt_hinweis": "Tausch Ort, Handlung und Kamera gegen deine eigene Idee aus, lass aber alle drei Angaben im Text stehen.",
+ "fehler": "Wenn die Szene nicht zu deinem Text passt, fehlt meist der Ort, die Handlung oder die Kamera, oder zwei Anweisungen widersprechen sich. Ergänz die fehlende Angabe, nimm den Widerspruch raus und generier noch einmal.",
+ "hinweise": [
+  "Nicht genutzte Credits verfallen. Zu Stoßzeiten können Videos gesperrt sein, dann probier es später noch einmal.",
+  "Google empfiehlt für die beste Qualität Texte auf Englisch. Du kannst deinen Text also auch übersetzen und beide Fassungen vergleichen.",
+  "Berühmte Personen sind als Vorlage nicht erlaubt. Einzelne Funktionen sind regional eingeschränkt, prüf die Verfügbarkeit in deinem Konto."
+ ],
+ "quellen": [
+  {
+   "titel": "Google Flow Hilfe: Video aus Foto oder Bild",
+   "url": "https://support.google.com/flow/answer/16353334?hl=de"
+  },
+  {
+   "titel": "Google Flow Hilfe: Verfügbarkeit",
+   "url": "https://support.google.com/flow/answer/16353544?hl=de"
+  },
+  {
+   "titel": "Google Flow Hilfe: Credits",
+   "url": "https://support.google.com/flow/answer/16526234?hl=de"
+  },
+  {
+   "titel": "Google Blog Deutschland: Flow mit Veo 3",
+   "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/flow-mit-veo-3/"
+  }
+ ],
+ "stand": "2026-12-23",
+ "reel_url": ""
+}
