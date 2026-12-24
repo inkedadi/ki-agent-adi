@@ -1,0 +1,50 @@
+{
+ "stichwort": "DREHBUCH",
+ "titel": "KI-Film mit eigenen Figuren in Higgsfield drehen",
+ "programm": "Higgsfield",
+ "stichworte": [
+  "higgsfield",
+  "muse video",
+  "ki film",
+  "ki video",
+  "figurenblatt",
+  "drehbuch",
+  "prompt"
+ ],
+ "kurz": "So drehst du mit Higgsfield eine kurze Szene, in der deine Figuren gleich aussehen und sprechen.",
+ "ergebnis": "Du hast eine fertige Szene im Hochformat, mit Figuren, die du in der nächsten Szene wieder benutzen kannst.",
+ "brauchst": [
+  {
+   "text": "Ein Konto bei higgsfield.ai mit Credits. Am 23.12.2026 kostete eine Sekunde mit Muse Video 2.0 als Aktion 1 Credit, sonst 2,75.",
+   "kosten": "bezahlt"
+  },
+  {
+   "text": "15 Sekunden Aufnahme deiner eigenen Stimme",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Bau für jede Figur ein Blatt mit drei Bildern: von vorn ohne Kopf, von hinten und das Gesicht groß. Ohne Kopf, weil die KI sonst zwei Gesichter sieht und sie vermischt.",
+  "Öffne higgsfield.ai, klick oben auf Video und wähle als Modell Muse Video 2.0.",
+  "Lade bei den Referenzen die Figurenblätter hoch, dazu ein Bild vom Raum und die Stimmaufnahme. Nimm nur deine eigene Stimme.",
+  "Schreib ins Textfeld, wer in welcher Sekunde was sagt. Die Vorlage dafür steht unten.",
+  "Stell Länge und Hochkant (9:16) ein und drück auf Generieren. Nach ein paar Minuten ist die Szene da.",
+  "Dreh zuerst eine kurze Probe. Erst wenn Gesichter, Hände und Sätze stimmen, machst du die langen Szenen."
+ ],
+ "prompt": "Ort: ein Museumssaal am Tag, ruhige Kamera, realistisch.\nFiguren: Mann (Blatt 1), Mädchen (Blatt 2).\nSekunde 0 bis 3: Das Mädchen zeigt auf die Frau am Schreibtisch und fragt auf Deutsch: „Und was sucht die Frau?“\nSekunde 3 bis 5: Der Mann antwortet trocken auf Deutsch: „Eine Klammer.“\nSekunde 5 bis 8: Beide schauen zu der Frau. Niemand spricht.\nKeine Schrift im Bild, keine Musik.",
+ "prompt_hinweis": "Tausch Ort, Figuren und Sätze gegen deine eigenen. Pro Zeile immer nur eine Person, die spricht.",
+ "fehler": "Lesbare Schrift im Bild geht oft schief. Lass sie weg und setz Schilder und Titel erst beim Schneiden ein.",
+ "hinweise": [
+  "Unser Film „Museum 2046“ hat für die Szenen 85 Credits gebraucht, für Figuren und Räume noch mal rund 16.",
+  "Preise und Menüs ändern sich. Was eine Szene kostet, steht vor dem Erzeugen auf dem Knopf.",
+  "Nimm keine fremden Gesichter und keine fremden Stimmen."
+ ],
+ "quellen": [
+  {
+   "titel": "Higgsfield: Preise",
+   "url": "https://higgsfield.ai/pricing.md"
+  }
+ ],
+ "stand": "2026-12-24",
+ "reel_url": ""
+}
