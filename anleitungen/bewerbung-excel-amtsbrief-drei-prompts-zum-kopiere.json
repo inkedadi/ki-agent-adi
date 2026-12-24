@@ -1,0 +1,47 @@
+{
+ "stichwort": "KLAMMER",
+ "titel": "Bewerbung, Excel, Amtsbrief: drei Prompts zum Kopieren",
+ "programm": "ChatGPT",
+ "stichworte": [
+  "chatgpt",
+  "bewerbung",
+  "excel",
+  "formel",
+  "amtsbrief",
+  "prompt"
+ ],
+ "kurz": "Drei fertige Texte für ChatGPT, mit denen du Bewerbung, kaputte Formel und Behördenbrief schneller vom Tisch kriegst.",
+ "ergebnis": "Du hast einen ersten Entwurf für die Bewerbung, eine Erklärung zum Fehler in der Formel und den Brief in einfachen Worten.",
+ "brauchst": [
+  {
+   "text": "ChatGPT im Browser oder als App. Der Brief klappt genauso mit Gemini.",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Deine Unterlagen: die Stellenanzeige, die Formel oder ein Foto vom Brief",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Öffne ChatGPT und starte für jede Aufgabe einen neuen Chat.",
+  "Bewerbung: Kopier den ersten Prompt hinein, füll deine fünf Stichpunkte aus und häng die Stellenanzeige dahinter. Den Entwurf liest du durch und änderst, was nicht nach dir klingt.",
+  "Excel: Klick auf die Zelle mit dem Fehler und kopier die Formel oben aus der Bearbeitungsleiste. Setz sie in den zweiten Prompt ein.",
+  "Brief vom Amt: Deck Name, Adresse und Aktenzeichen ab, mach ein Foto und häng es im Chat an. Dann schickst du den dritten Prompt.",
+  "Fristen und Beträge liest du danach selbst im Brief nach. Darauf darfst du dich bei keiner KI verlassen."
+ ],
+ "prompt": "1. BEWERBUNG\nSchreib mir ein Anschreiben, höchstens eine Seite, in normaler Sprache ohne Floskeln. Erfinde nichts dazu. Fehlt dir etwas, frag nach.\nDas bin ich, in fünf Stichpunkten: [hier eintragen]\nDas ist die Stellenanzeige: [hier einfügen]\n\n2. EXCEL\nDiese Excel-Formel gibt einen Fehler aus: [Formel einfügen]\nSie soll Folgendes ausrechnen: [in einem Satz]\nSag mir, wo der Fehler steckt, und gib mir die richtige Formel für das deutsche Excel.\n\n3. BRIEF VOM AMT\nErklär mir diesen Brief in einfachen Worten. Was wollen die von mir, bis wann, und was muss ich tun? Schreib dazu, in welchem Satz des Briefs das steht.",
+ "prompt_hinweis": "Tausch alles in eckigen Klammern gegen deine Angaben. Schick immer nur einen der drei Prompts auf einmal.",
+ "fehler": "Bekommst du einen Text, der auf jeden passt, waren deine Stichpunkte zu knapp. Schreib echte Beispiele dazu, etwa was du in deinem letzten Job gemacht hast.",
+ "hinweise": [
+  "ChatGPT kann sich irren. Bei Briefen vom Amt ersetzt es keine Beratung. Bist du unsicher, ruf bei der Behörde an.",
+  "Lade keine Fotos hoch, auf denen persönliche Daten zu lesen sind."
+ ],
+ "quellen": [
+  {
+   "titel": "OpenAI: Tipps zum Schreiben von Prompts",
+   "url": "https://learn.chatgpt.com/docs/prompting"
+  }
+ ],
+ "stand": "2026-12-24",
+ "reel_url": ""
+}
