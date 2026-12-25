@@ -1,0 +1,54 @@
+{
+ "stichwort": "MODELLTEST",
+ "titel": "Gratis-Claude im Test: Angebot und Rechnung prüfen lassen",
+ "programm": "Claude",
+ "stichworte": [
+  "claude gratis",
+  "sonnet",
+  "opus",
+  "modellvergleich",
+  "angebot prüfen",
+  "kontoauszug",
+  "rechenfehler"
+ ],
+ "kurz": "Du lässt das kostenlose Claude ein Angebot auf Fehler prüfen und merkst selbst, ob du dafür ein Bezahl-Abo brauchst.",
+ "ergebnis": "Du hast eine Liste aller Fehler in deinem Angebot, jeweils mit kurzer Begründung und der richtigen Zahl. Du weißt außerdem, welches Modell bei dir gerade antwortet.",
+ "brauchst": [
+  {
+   "text": "Ein kostenloses Claude-Konto (im Browser, als App oder als Desktop-App)",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Ein Angebot oder eine Rechnung als Text zum Einfügen",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Öffne Claude im Browser oder in der App und melde dich an.",
+  "Schau unter der Texteingabe auf den Modellnamen. Mit einem Klick darauf öffnet sich die Modellauswahl. Im Gratis-Tarif läuft dort standardmäßig Sonnet 5.6, Opus gehört zu den bezahlten Tarifen.",
+  "Kopiere den Prompt unten in das Eingabefeld und füge dein Angebot an der markierten Stelle ein.",
+  "Klicke auf „Senden“.",
+  "Rechne die genannten Fehler kurz selbst nach. So siehst du, ob die Antwort stimmt."
+ ],
+ "prompt": "Prüfe das folgende Angebot Zeile für Zeile auf Fehler. Achte besonders auf diese fünf Arten:\n1. Eine Position ist falsch gerechnet (Menge mal Einzelpreis).\n2. Die Mehrwertsteuer ist falsch berechnet.\n3. Die Gültigkeit endet vor dem Angebotsdatum.\n4. Die Kalenderwoche passt nicht zum genannten Datum.\n5. Die Skontofrist ist länger als das Zahlungsziel.\n\nRechne jede Summe selbst nach. Gib mir eine nummerierte Liste. Pro Fehler: wo er steht, was falsch ist und welcher Wert richtig wäre. Wenn du etwas nicht sicher beurteilen kannst, schreib das dazu und rate nicht. Zum Schluss ein Satz, ob das Angebot so unterschrieben werden kann.\n\nHier ist das Angebot:\n[Angebot hier einfügen]",
+ "prompt_hinweis": "Du kannst die fünf Fehlerarten durch eigene ersetzen, zum Beispiel bei einer Rechnung oder einem Kontoauszug.",
+ "fehler": "Im Gratis-Tarif ist die Nutzung begrenzt. Das Limit setzt sich alle fünf Stunden und jede Woche zurück, Claude meldet dir, wenn es erreicht ist. Dann wartest du oder machst später weiter. Verlass dich bei Geldbeträgen nie blind auf eine Antwort, rechne wichtige Zahlen selbst nach.",
+ "hinweise": [
+  "Im Test fand das Gratis-Modell alle fünf eingebauten Fehler, ebenso Opus 5.6 aus den bezahlten Tarifen. Opus wurde für lange, selbstständige Programmierarbeit gebaut, das war nicht Teil des Tests.",
+  "Die Zeiten im Reel sind über Claude Code am 25.12.2026 gemessen. In der App können sie abweichen.",
+  "Angebot und Kontoauszug im Test sind selbst gebaute Beispiele."
+ ],
+ "quellen": [
+  {
+   "titel": "Claude Preise",
+   "url": "https://claude.com/de/pricing"
+  },
+  {
+   "titel": "Erste Schritte mit Claude (Hilfe)",
+   "url": "https://support.claude.com/de/articles/8114491-erste-schritte-mit-claude"
+  }
+ ],
+ "skill": "angebot-pruefen",
+ "stand": "2026-12-25",
+ "reel_url": ""
+}
