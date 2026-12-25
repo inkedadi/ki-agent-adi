@@ -1,0 +1,58 @@
+{
+ "stichwort": "GRAFIK",
+ "titel": "Claude Opus 5.6: Grafik besser machen mit einem Satz",
+ "programm": "Claude (Opus 5.6)",
+ "stichworte": [
+  "claude",
+  "opus 5.6",
+  "grafik",
+  "3d-szene",
+  "prompt",
+  "neuerungen",
+  "make visuals look better"
+ ],
+ "kurz": "Du holst aus Claude Opus 5.6 schönere Grafiken und vollständigere Antworten heraus, indem du zwei kurze Zusätze an deinen Auftrag hängst.",
+ "ergebnis": "Du hast eine Grafik, Webseite oder 3D-Szene, die Claude mit dem Zusatz sorgfältiger gestaltet hat. Und du weißt, wie du bei zu knappen Antworten nachsteuerst.",
+ "brauchst": [
+  {
+   "text": "Ein Claude-Konto mit einem bezahlten Tarif, denn Opus 5.6 läuft in allen bezahlten Tarifen",
+   "kosten": "bezahlt"
+  },
+  {
+   "text": "Im kostenlosen Tarif ist Sonnet 5.6 der Standard, Opus 5.6 gehört nicht dazu",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Öffne Claude und nimm Opus 5.6 als Modell. Dafür brauchst du einen bezahlten Tarif.",
+  "Schreib deinen Auftrag für eine Grafik, eine Webseite oder eine 3D-Szene, zum Beispiel: Bau mir das Sonnensystem als 3D-Szene.",
+  "Häng diesen Satz ans Ende des Auftrags: Make visuals look better. Das heißt: Mach die Grafik schöner.",
+  "Gib Claude Zeit. Im Test des Reels dauerte derselbe Auftrag mit dem Zusatz rund 352 statt 242 Sekunden.",
+  "Wirkt eine Antwort zu knapp, zum Beispiel bei der Prüfung eines Vertrags, dann bitte ausdrücklich um vollständige Details.",
+  "Machen im Alltag Menschen die Arbeit, schreib das dazu. Opus 5.6 schätzt vorher grob, wie lange es für eine Aufgabe braucht."
+ ],
+ "prompt": "Bau mir das Sonnensystem als 3D-Szene. Make visuals look better. Schreib am Ende in zwei Sätzen auf Deutsch, was du gebaut hast.",
+ "prompt_hinweis": "Tausche das Sonnensystem gegen deine eigene Aufgabe aus, zum Beispiel eine Grafik oder eine Webseite, und lass den Satz Make visuals look better dran.",
+ "fehler": "Der Zusatz macht die Antwort länger und die Wartezeit größer. Anthropic nennt 15 bis 40 Prozent mehr Text, im eigenen Test waren es 45 Prozent mehr. Ist dir das zu viel, lass den Zusatz weg. Ist eine Antwort zu knapp, bitte ausdrücklich um vollständige Details.",
+ "hinweise": [
+  "Claude Opus 5.6 ist am 21. Dezember 2026 erschienen.",
+  "Bis 3. Januar gibt es laut Anthropic in Pro, Max, Ultra, Team und Enterprise bis zu doppelte Nutzung, für Konten, die vor dem 21. Dezember angelegt wurden.",
+  "Die Zahlen stammen aus Anthropics eigenen Tests. Der Tipp mit dem Zusatzsatz steht in der Prompt-Anleitung für Entwickler."
+ ],
+ "quellen": [
+  {
+   "titel": "Anthropic: Ankündigung Claude Opus 5.6",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6"
+  },
+  {
+   "titel": "Claude Changelog: Opus 5.6 und Sonnet 5.6",
+   "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "titel": "Prompting für Claude Opus 5.6",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6"
+  }
+ ],
+ "stand": "2026-12-25",
+ "reel_url": ""
+}
