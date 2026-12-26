@@ -1,0 +1,57 @@
+{
+ "stichwort": "SKILLS",
+ "titel": "Fünf Claude-Skills ausprobieren und sicher einbauen",
+ "programm": "Claude",
+ "stichworte": [
+  "claude",
+  "skills",
+  "find skills",
+  "grill me",
+  "agent browser",
+  "hyperframes",
+  "frontend design"
+ ],
+ "kurz": "Du baust fünf Skills in Claude ein und holst damit mehr aus ihm heraus.",
+ "ergebnis": "Claude kann danach passende Skills suchen, deine Pläne abfragen, Webseiten bedienen, Videos aus Text bauen und Webseiten gestalten. Du weißt außerdem, woran du eine gefälschte Quelle erkennst.",
+ "brauchst": [
+  {
+   "text": "Ein Claude-Konto. Skills gibt es laut Hilfe auch im Free-Tarif, dafür müssen Codeausführung und Dateierstellung eingeschaltet sein.",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Node.js auf deinem Rechner, denn der Einbau läuft im Terminal damit",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Such dir einen der fünf Skills aus: Find Skills, Grill Me, Agent Browser, HyperFrames oder Frontend Design. Wenn du unsicher bist, fang mit Find Skills an, der sucht dir weitere Skills.",
+  "Prüf vor dem Einbau den Namen vor dem Schrägstrich. Er muss genau stimmen, zum Beispiel vercel-labs bei Find Skills. Im Dezember 2026 standen laut JFrog rund 10.000 gefälschte Skills auf skills.sh.",
+  "Gib den passenden Befehl im Terminal ein. Find Skills: npx skills add vercel-labs/skills. Grill Me: npx skills add mattpocock/skills. Agent Browser: npx skills add vercel-labs/agent-browser. HyperFrames: npx skills add heygen-com/hyperframes. Frontend Design: npx skills add anthropics/skills.",
+  "Bei Agent Browser und HyperFrames brauchst du zusätzlich ein eigenes Programm. Das richtet Claude auf Nachfrage mit ein.",
+  "Gib Claude dann eine Aufgabe, die zum Skill passt, zum Beispiel den Prompt unten. Claude lädt den passenden Skill selbst, wenn er zur Aufgabe passt."
+ ],
+ "prompt": "Nutze den Skill Find Skills und such mir einen passenden Skill, der Videos mit Untertiteln versieht. Nenne mir zu jedem Treffer den Namen, den Teil vor dem Schrägstrich und ob du die Quelle kennst. Empfiehl mir nur Skills von Quellen, die du einordnen kannst, und lass unbekannte Quellen weg. Erkläre in einfachen Worten, was der Skill macht. Baue nichts ein, bevor ich zugestimmt habe.",
+ "prompt_hinweis": "Ersetze die Aufgabe mit den Untertiteln durch das, wofür du einen Skill suchst.",
+ "fehler": "Gefälschte Skills sehen echt aus, und viele Installationen sind kein Beweis für Echtheit. Eine der im Reel genannten Quellen tauchte in meiner Suche auf Platz 3 auf, GitHub meldet dort aber 404. Prüf deshalb immer den Namen vor dem Schrägstrich. Auch bei Originalen lohnt ein Blick: Snyk stuft Find Skills als kritisch ein, weil ein Update eigene Änderungen überschreiben kann.",
+ "hinweise": [
+  "Die Claude-Hilfe warnt, Skills nur aus vertrauenswürdigen Quellen zu installieren, denn Skills können Code ausführen und Drittpakete laden.",
+  "Laut JFrog Security Research vom 21.12.2026 stehlen die gefälschten Skills unter Windows Passwörter.",
+  "Im eigenen Test vom 25.12.2026 suchte Find Skills selbst und ließ eine unbekannte Quelle weg."
+ ],
+ "quellen": [
+  {
+   "titel": "Claude Hilfe: Skills in Claude verwenden",
+   "url": "https://support.claude.com/de/articles/12512180"
+  },
+  {
+   "titel": "Claude Hilfe: Was sind Skills?",
+   "url": "https://support.claude.com/de/articles/12512176-was-sind-skills"
+  },
+  {
+   "titel": "GitHub: anthropics/skills",
+   "url": "https://github.com/anthropics/skills"
+  }
+ ],
+ "stand": "2026-12-26",
+ "reel_url": ""
+}

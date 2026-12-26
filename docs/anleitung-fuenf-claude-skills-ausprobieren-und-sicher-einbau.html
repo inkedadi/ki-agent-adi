@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fünf Claude-Skills ausprobieren und sicher einbauen – KI-Agent Adi</title>
+<meta name="description" content="Du baust fünf Skills in Claude ein und holst damit mehr aus ihm heraus.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap seitenkopf anl-kopf">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    <span class="status mono"><i></i> Claude · Stand 26. Dezember 2026</span>
+    <h1>Fünf Claude-Skills ausprobieren und sicher einbauen</h1>
+    <p class="lead">Du baust fünf Skills in Claude ein und holst damit mehr aus ihm heraus.</p>
+  </div>
+  <div class="wrap anl">
+    
+    <h2>Das kommt am Ende heraus</h2>
+    <p>Claude kann danach passende Skills suchen, deine Pläne abfragen, Webseiten bedienen, Videos aus Text bauen und Webseiten gestalten. Du weißt außerdem, woran du eine gefälschte Quelle erkennst.</p>
+    <h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein Claude-Konto. Skills gibt es laut Hilfe auch im Free-Tarif, dafür müssen Codeausführung und Dateierstellung eingeschaltet sein.</span></li><li><span class="marke gut">kostenlos</span><span>Node.js auf deinem Rechner, denn der Einbau läuft im Terminal damit</span></li></ul>
+    <h2>Schritt für Schritt</h2>
+    <ol class="projekt-schritte anl-schritte"><li>Such dir einen der fünf Skills aus: Find Skills, Grill Me, Agent Browser, HyperFrames oder Frontend Design. Wenn du unsicher bist, fang mit Find Skills an, der sucht dir weitere Skills.</li><li>Prüf vor dem Einbau den Namen vor dem Schrägstrich. Er muss genau stimmen, zum Beispiel vercel-labs bei Find Skills. Im Dezember 2026 standen laut JFrog rund 10.000 gefälschte Skills auf skills.sh.</li><li>Gib den passenden Befehl im Terminal ein. Find Skills: npx skills add vercel-labs/skills. Grill Me: npx skills add mattpocock/skills. Agent Browser: npx skills add vercel-labs/agent-browser. HyperFrames: npx skills add heygen-com/hyperframes. Frontend Design: npx skills add anthropics/skills.</li><li>Bei Agent Browser und HyperFrames brauchst du zusätzlich ein eigenes Programm. Das richtet Claude auf Nachfrage mit ein.</li><li>Gib Claude dann eine Aufgabe, die zum Skill passt, zum Beispiel den Prompt unten. Claude lädt den passenden Skill selbst, wenn er zur Aufgabe passt.</li></ol>
+    <h2>Dein Prompt</h2>
+    <div class="prompt-box">
+      <pre class="prompt" id="prompt">Nutze den Skill Find Skills und such mir einen passenden Skill, der Videos mit Untertiteln versieht. Nenne mir zu jedem Treffer den Namen, den Teil vor dem Schrägstrich und ob du die Quelle kennst. Empfiehl mir nur Skills von Quellen, die du einordnen kannst, und lass unbekannte Quellen weg. Erkläre in einfachen Worten, was der Skill macht. Baue nichts ein, bevor ich zugestimmt habe.</pre>
+      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
+    </div>
+    <p class="klein">Ersetze die Aufgabe mit den Untertiteln durch das, wofür du einen Skill suchst.</p>
+    
+    <h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Gefälschte Skills sehen echt aus, und viele Installationen sind kein Beweis für Echtheit. Eine der im Reel genannten Quellen tauchte in meiner Suche auf Platz 3 auf, GitHub meldet dort aber 404. Prüf deshalb immer den Namen vor dem Schrägstrich. Auch bei Originalen lohnt ein Blick: Snyk stuft Find Skills als kritisch ein, weil ein Update eigene Änderungen überschreiben kann.</p>
+    <h2>Gut zu wissen</h2><ul class="liste"><li>Die Claude-Hilfe warnt, Skills nur aus vertrauenswürdigen Quellen zu installieren, denn Skills können Code ausführen und Drittpakete laden.</li><li>Laut JFrog Security Research vom 21.12.2026 stehlen die gefälschten Skills unter Windows Passwörter.</li><li>Im eigenen Test vom 25.12.2026 suchte Find Skills selbst und ließ eine unbekannte Quelle weg.</li></ul>
+    <h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://support.claude.com/de/articles/12512180" target="_blank" rel="noopener">Claude Hilfe: Skills in Claude verwenden</a></li><li><a href="https://support.claude.com/de/articles/12512176-was-sind-skills" target="_blank" rel="noopener">Claude Hilfe: Was sind Skills?</a></li><li><a href="https://github.com/anthropics/skills" target="_blank" rel="noopener">GitHub: anthropics/skills</a></li></ul>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="folgen">Neue Anleitungen folgen auf
+  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
+  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
+  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="matrix.js"></script>
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>
