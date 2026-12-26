@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5 Befehle für Claude Code gegen Aufräumarbeit – KI-Agent Adi</title>
+<meta name="description" content="Du nutzt fünf eingebaute Befehle in Claude Code und musst danach weniger hinterherräumen.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap seitenkopf anl-kopf">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    <span class="status mono"><i></i> Claude Code · Stand 26. Dezember 2026</span>
+    <h1>5 Befehle für Claude Code gegen Aufräumarbeit</h1>
+    <p class="lead">Du nutzt fünf eingebaute Befehle in Claude Code und musst danach weniger hinterherräumen.</p>
+  </div>
+  <div class="wrap anl">
+    
+    <h2>Das kommt am Ende heraus</h2>
+    <p>Du hast deine Einrichtung geprüft, eine Zwischenfrage gestellt und Claude mit einem Ziel samt Grenze arbeiten lassen. Außerdem weißt du, wie du Dateien zurückholst und einen Bericht über deine Sitzungen bekommst.</p>
+    <h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Claude Code, auf deinem Rechner schon eingerichtet</span></li><li><span class="marke gut">kostenlos</span><span>Ein Projektordner, in dem du es ausprobieren kannst</span></li></ul>
+    <h2>Schritt für Schritt</h2>
+    <ol class="projekt-schritte anl-schritte"><li>Öffne Claude Code in deinem Projekt. Alle fünf Befehle tippst du mit einem Schrägstrich vorne direkt in den Chat.</li><li>Tippe /doctor. Das prüft deine Installation, deine Erweiterungen (zum Beispiel ungenutzte Skills, MCP, Plugins und langsame Hooks) und deine CLAUDE.md. Geändert wird erst, wenn du zustimmst.</li><li>Tippe während Claude arbeitet /btw, gefolgt von deiner Frage. Das ist eine Zwischenfrage (by the way). Die Antwort landet nicht im Verlauf.</li><li>Tippe /goal und schreibe dein Ziel dazu. Claude arbeitet dann weiter, bis es erreicht ist. Schreib die Grenze mit in das Ziel, zum Beispiel: Stopp nach 5 Runden.</li><li>Tippe /insights. Claude wertet deine letzten Sitzungen auf diesem Rechner aus und legt einen Bericht als Webseite ab. Darin stehen Themen, Reibungspunkte und Vorschläge.</li><li>Wenn Claude eine Datei kaputt geändert hat, tippe /rewind oder drücke zweimal Esc. Dann stellst du Dateien und Gespräch auf einen früheren Stand zurück.</li></ol>
+    <h2>Dein Prompt</h2>
+    <div class="prompt-box">
+      <pre class="prompt" id="prompt">/goal Alle Tests laufen ohne Fehler durch (python3 -m unittest). Stopp nach 5 Runden.</pre>
+      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
+    </div>
+    <p class="klein">Ersetze den Teil in Klammern durch den Befehl, mit dem du in deinem Projekt prüfst, ob alles stimmt, und ändere die Zahl der Runden nach Bedarf.</p>
+    
+    <h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Mit /rewind kommen nur Dateien zurück, die Claude selbst bearbeitet hat. Was ein Terminalbefehl gelöscht oder geändert hat, wird nicht erfasst. Bei wichtigen Projekten benutzt du deshalb weiter Git.</p>
+    <h2>Gut zu wissen</h2><ul class="liste"><li>Stand der Anleitung ist der 26.12.2026. Befehle können sich mit neuen Versionen ändern.</li><li>Den Befehl /advisor schaltet Anthropic für Abos am 5. Januar 2027 ab. Er ist deshalb hier nicht dabei.</li><li>Die Grenze für /goal gehört in die Bedingung selbst, zum Beispiel: Stopp nach 20 Runden.</li></ul>
+    <h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://code.claude.com/docs/en/commands" target="_blank" rel="noopener">Claude Code Dokumentation: Befehle</a></li><li><a href="https://code.claude.com/docs/en/goal" target="_blank" rel="noopener">Claude Code Dokumentation: Goal</a></li><li><a href="https://code.claude.com/docs/en/checkpointing" target="_blank" rel="noopener">Claude Code Dokumentation: Checkpointing</a></li><li><a href="https://code.claude.com/docs/en/advisor" target="_blank" rel="noopener">Claude Code Dokumentation: Advisor</a></li></ul>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="folgen">Neue Anleitungen folgen auf
+  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
+  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
+  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="matrix.js"></script>
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>

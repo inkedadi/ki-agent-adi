@@ -1,0 +1,62 @@
+{
+ "stichwort": "BEFEHLE",
+ "titel": "5 Befehle für Claude Code gegen Aufräumarbeit",
+ "programm": "Claude Code",
+ "stichworte": [
+  "claude code",
+  "befehle",
+  "doctor",
+  "goal",
+  "rewind",
+  "insights",
+  "btw"
+ ],
+ "kurz": "Du nutzt fünf eingebaute Befehle in Claude Code und musst danach weniger hinterherräumen.",
+ "ergebnis": "Du hast deine Einrichtung geprüft, eine Zwischenfrage gestellt und Claude mit einem Ziel samt Grenze arbeiten lassen. Außerdem weißt du, wie du Dateien zurückholst und einen Bericht über deine Sitzungen bekommst.",
+ "brauchst": [
+  {
+   "text": "Claude Code, auf deinem Rechner schon eingerichtet",
+   "kosten": "bezahlt"
+  },
+  {
+   "text": "Ein Projektordner, in dem du es ausprobieren kannst",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Öffne Claude Code in deinem Projekt. Alle fünf Befehle tippst du mit einem Schrägstrich vorne direkt in den Chat.",
+  "Tippe /doctor. Das prüft deine Installation, deine Erweiterungen (zum Beispiel ungenutzte Skills, MCP, Plugins und langsame Hooks) und deine CLAUDE.md. Geändert wird erst, wenn du zustimmst.",
+  "Tippe während Claude arbeitet /btw, gefolgt von deiner Frage. Das ist eine Zwischenfrage (by the way). Die Antwort landet nicht im Verlauf.",
+  "Tippe /goal und schreibe dein Ziel dazu. Claude arbeitet dann weiter, bis es erreicht ist. Schreib die Grenze mit in das Ziel, zum Beispiel: Stopp nach 5 Runden.",
+  "Tippe /insights. Claude wertet deine letzten Sitzungen auf diesem Rechner aus und legt einen Bericht als Webseite ab. Darin stehen Themen, Reibungspunkte und Vorschläge.",
+  "Wenn Claude eine Datei kaputt geändert hat, tippe /rewind oder drücke zweimal Esc. Dann stellst du Dateien und Gespräch auf einen früheren Stand zurück."
+ ],
+ "prompt": "/goal Alle Tests laufen ohne Fehler durch (python3 -m unittest). Stopp nach 5 Runden.",
+ "prompt_hinweis": "Ersetze den Teil in Klammern durch den Befehl, mit dem du in deinem Projekt prüfst, ob alles stimmt, und ändere die Zahl der Runden nach Bedarf.",
+ "fehler": "Mit /rewind kommen nur Dateien zurück, die Claude selbst bearbeitet hat. Was ein Terminalbefehl gelöscht oder geändert hat, wird nicht erfasst. Bei wichtigen Projekten benutzt du deshalb weiter Git.",
+ "hinweise": [
+  "Stand der Anleitung ist der 26.12.2026. Befehle können sich mit neuen Versionen ändern.",
+  "Den Befehl /advisor schaltet Anthropic für Abos am 5. Januar 2027 ab. Er ist deshalb hier nicht dabei.",
+  "Die Grenze für /goal gehört in die Bedingung selbst, zum Beispiel: Stopp nach 20 Runden."
+ ],
+ "quellen": [
+  {
+   "titel": "Claude Code Dokumentation: Befehle",
+   "url": "https://code.claude.com/docs/en/commands"
+  },
+  {
+   "titel": "Claude Code Dokumentation: Goal",
+   "url": "https://code.claude.com/docs/en/goal"
+  },
+  {
+   "titel": "Claude Code Dokumentation: Checkpointing",
+   "url": "https://code.claude.com/docs/en/checkpointing"
+  },
+  {
+   "titel": "Claude Code Dokumentation: Advisor",
+   "url": "https://code.claude.com/docs/en/advisor"
+  }
+ ],
+ "stand": "2026-12-26",
+ "reel_url": ""
+}
