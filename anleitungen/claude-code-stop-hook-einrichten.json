@@ -1,0 +1,54 @@
+{
+ "stand": "2026-12-26",
+ "stichwort": "STOPHOOK",
+ "titel": "Claude Code hört erst auf, wenn deine Prüfung besteht",
+ "programm": "Claude Code",
+ "stichworte": [
+  "claude code",
+  "stop-hook",
+  "hooks",
+  "prüfung",
+  "vorlage"
+ ],
+ "kurz": "Du richtest eine Prüfung ein, die Claude bestehen muss, bevor es aufhört.",
+ "ergebnis": "Fällt die Prüfung durch, bekommt Claude den Grund zurück und arbeitet weiter.",
+ "brauchst": [
+  {
+   "text": "Claude Code in einem Projektordner",
+   "kosten": "bezahlt"
+  },
+  {
+   "text": "Python für die fertige Vorlage",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Lade die Vorlage unten bei den Quellen herunter und entpack sie in deinen Projektordner. Darin liegt ein Ordner .claude mit zwei Dateien. Hast du dort schon eine settings.json, überschreib sie nicht. Bitte Claude, den Stop-Hook dort zu ergänzen.",
+  "Öffne .claude/hooks/pruefung.py. Oben stehen drei Listen: Dateien, die da sein müssen, Wörter, die nicht mehr vorkommen dürfen, und Befehle, die ohne Fehler laufen müssen. Solange alle leer sind, prüft der Hook nichts.",
+  "Unter Windows heißt der Befehl oft python statt python3. Ändere das dann in der settings.json.",
+  "Starte Claude Code neu und gib /hooks ein. Unter Stop steht jetzt deine Prüfung. Das Menü zeigt nur an.",
+  "Gib Claude eine Aufgabe. Will es zu früh aufhören, steht dort „Stop hook reported a problem“ mit dem Grund, und Claude macht weiter."
+ ],
+ "prompt": "Richte für dieses Projekt einen Stop-Hook ein. Du darfst erst aufhören, wenn folgende Punkte erfüllt sind: [Punkt 1], [Punkt 2], [Punkt 3]. Schreib dafür ein kleines Prüfskript, das bei einem Fehler mit dem Code 2 endet und auf stderr in einem Satz sagt, was fehlt. Trag den Hook nur in den Einstellungen dieses Projekts ein. Zeig mir vorher das Skript und den Eintrag. Teste danach einmal mit einem absichtlichen Fehler, ob der Hook dich wirklich aufhält.",
+ "prompt_hinweis": "Ersetze die drei Punkte in den eckigen Klammern durch das, was bei dir am Ende stimmen muss.",
+ "fehler": "Endet dein Skript mit dem Code 1 statt 2, meldet Claude Code nur einen Fehler und hört trotzdem auf.",
+ "hinweise": [
+  "Nach acht Ablehnungen in Folge ohne neuen Arbeitsschritt lässt Claude Code trotzdem aufhören.",
+  "Hooks führen Programme auf deinem Rechner aus. Lies jede fremde Vorlage, auch diese, bevor du sie benutzt.",
+  "Geprüft wird nur, was du festlegst. Ansehen musst du das Ergebnis weiter selbst."
+ ],
+ "quellen": [
+  {
+   "titel": "Vorlage herunterladen (ZIP)",
+   "url": "https://inkedadi.github.io/ki-agent-adi/stop-hook-vorlage.zip"
+  },
+  {
+   "titel": "Anthropic: Hooks einrichten",
+   "url": "https://code.claude.com/docs/en/hooks-guide"
+  },
+  {
+   "titel": "The New Stack: Opus 5.6 im Test",
+   "url": "https://thenewstack.io/claude-opus-5-6-tested/"
+  }
+ ]
+}
