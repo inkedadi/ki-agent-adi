@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eigene KI auf dem Laptop starten mit Colibri – KI-Agent Adi</title>
+<meta name="description" content="Du startest ein KI-Modell auf deinem eigenen Windows-Rechner und chattest damit im Browser, ohne Abo.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap seitenkopf anl-kopf">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    <span class="status mono"><i></i> Colibri · Stand 27. Dezember 2026</span>
+    <h1>Eigene KI auf dem Laptop starten mit Colibri</h1>
+    <p class="lead">Du startest ein KI-Modell auf deinem eigenen Windows-Rechner und chattest damit im Browser, ohne Abo.</p>
+  </div>
+  <div class="wrap anl">
+    
+    <h2>Das kommt am Ende heraus</h2>
+    <p>Colibri läuft auf deinem Rechner und schlägt dir ein Modell vor, das zu deiner Hardware passt. Du chattest im Browser, gerechnet wird bei dir zu Hause.</p>
+    <h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Einen Windows-Rechner mit mindestens 8 GB Arbeitsspeicher</span></li><li><span class="marke gut">kostenlos</span><span>Rund 22 GB freien Speicherplatz auf der Festplatte</span></li><li><span class="marke gut">kostenlos</span><span>Einen Browser und eine Internetverbindung für den Download</span></li><li><span class="marke gut">kostenlos</span><span>Colibri selbst (offenes Programm, Lizenz Apache 2.0)</span></li></ul>
+    <h2>Schritt für Schritt</h2>
+    <ol class="projekt-schritte anl-schritte"><li>Öffne im Browser die Seite github.com/JustVugg/colibri. Das ist die Originalseite des Projekts.</li><li>Klicke auf Code und dann auf Download ZIP. Entpacke die Datei danach.</li><li>Klicke doppelt auf START-HERE.bat. Die Einrichtung misst deinen Rechner und schlägt ein Modell vor.</li><li>Übernimm den Vorschlag mit Enter. Dann öffnet sich der Chat im Browser und du kannst loslegen.</li></ol>
+    <h2>Dein Prompt</h2>
+    <div class="prompt-box">
+      <pre class="prompt" id="prompt">Ich möchte das kostenlose Programm Colibri auf meinem Windows-Rechner ausprobieren. Es empfiehlt mindestens 8 GB Arbeitsspeicher und 22 GB freien Platz. Stell mir nacheinander kurze Fragen zu meinem Rechner, zum Beispiel zu Arbeitsspeicher und freiem Speicherplatz. Sag mir danach in einfachen Worten, ob mein Rechner dafür reicht und ob ich eher ein kleines Modell nehmen sollte. Erkläre jedes Fachwort in einem Satz.</pre>
+      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
+    </div>
+    <p class="klein">Du kannst den Prompt an Claude oder ein anderes Chat-Programm geben und am Ende deine eigenen Rechnerdaten ergänzen.</p>
+    
+    <h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Das große Modell GLM-5.2 hat 429 GB und läuft auf einem Laptop mit 25 GB Arbeitsspeicher sehr langsam: 0,05 bis 0,1 Tokens pro Sekunde, also 10 bis 20 Sekunden für ein Wortstück. Nimm lieber ein kleines Modell, das die Einrichtung vorschlägt.</p>
+    <h2>Gut zu wissen</h2><ul class="liste"><li>Ein Beispiel für ein kleines Modell ist Ternary-Bonsai-2-9B mit 2,6 GB. Laut Projekt schafft es 21 bis 23 Tokens pro Sekunde ohne Grafikkarte, gemessen auf dem Testrechner des Projekts. Dein Rechner kann langsamer sein.</li><li>Colibri ist fremde Software. Lade sie nur von der Originalseite des Projekts.</li><li>Alle Zahlen stammen aus der Projektbeschreibung, Stand 26.12.2026, und wurden nicht selbst gemessen.</li></ul>
+    <h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://github.com/JustVugg/colibri" target="_blank" rel="noopener">Colibri auf GitHub</a></li><li><a href="https://github.com/JustVugg/colibri/blob/main/README.de.md" target="_blank" rel="noopener">Colibri README (Deutsch)</a></li></ul>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="folgen">Neue Anleitungen folgen auf
+  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
+  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
+  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="matrix.js"></script>
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>

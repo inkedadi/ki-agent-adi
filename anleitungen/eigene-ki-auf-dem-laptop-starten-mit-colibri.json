@@ -1,0 +1,60 @@
+{
+ "stichwort": "COLIBRI",
+ "titel": "Eigene KI auf dem Laptop starten mit Colibri",
+ "programm": "Colibri",
+ "stichworte": [
+  "colibri",
+  "lokale ki",
+  "ki offline",
+  "ki ohne abo",
+  "ki ohne grafikkarte",
+  "github",
+  "windows"
+ ],
+ "kurz": "Du startest ein KI-Modell auf deinem eigenen Windows-Rechner und chattest damit im Browser, ohne Abo.",
+ "ergebnis": "Colibri läuft auf deinem Rechner und schlägt dir ein Modell vor, das zu deiner Hardware passt. Du chattest im Browser, gerechnet wird bei dir zu Hause.",
+ "brauchst": [
+  {
+   "text": "Einen Windows-Rechner mit mindestens 8 GB Arbeitsspeicher",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Rund 22 GB freien Speicherplatz auf der Festplatte",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Einen Browser und eine Internetverbindung für den Download",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Colibri selbst (offenes Programm, Lizenz Apache 2.0)",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Öffne im Browser die Seite github.com/JustVugg/colibri. Das ist die Originalseite des Projekts.",
+  "Klicke auf Code und dann auf Download ZIP. Entpacke die Datei danach.",
+  "Klicke doppelt auf START-HERE.bat. Die Einrichtung misst deinen Rechner und schlägt ein Modell vor.",
+  "Übernimm den Vorschlag mit Enter. Dann öffnet sich der Chat im Browser und du kannst loslegen."
+ ],
+ "prompt": "Ich möchte das kostenlose Programm Colibri auf meinem Windows-Rechner ausprobieren. Es empfiehlt mindestens 8 GB Arbeitsspeicher und 22 GB freien Platz. Stell mir nacheinander kurze Fragen zu meinem Rechner, zum Beispiel zu Arbeitsspeicher und freiem Speicherplatz. Sag mir danach in einfachen Worten, ob mein Rechner dafür reicht und ob ich eher ein kleines Modell nehmen sollte. Erkläre jedes Fachwort in einem Satz.",
+ "prompt_hinweis": "Du kannst den Prompt an Claude oder ein anderes Chat-Programm geben und am Ende deine eigenen Rechnerdaten ergänzen.",
+ "fehler": "Das große Modell GLM-5.2 hat 429 GB und läuft auf einem Laptop mit 25 GB Arbeitsspeicher sehr langsam: 0,05 bis 0,1 Tokens pro Sekunde, also 10 bis 20 Sekunden für ein Wortstück. Nimm lieber ein kleines Modell, das die Einrichtung vorschlägt.",
+ "hinweise": [
+  "Ein Beispiel für ein kleines Modell ist Ternary-Bonsai-2-9B mit 2,6 GB. Laut Projekt schafft es 21 bis 23 Tokens pro Sekunde ohne Grafikkarte, gemessen auf dem Testrechner des Projekts. Dein Rechner kann langsamer sein.",
+  "Colibri ist fremde Software. Lade sie nur von der Originalseite des Projekts.",
+  "Alle Zahlen stammen aus der Projektbeschreibung, Stand 26.12.2026, und wurden nicht selbst gemessen."
+ ],
+ "quellen": [
+  {
+   "titel": "Colibri auf GitHub",
+   "url": "https://github.com/JustVugg/colibri"
+  },
+  {
+   "titel": "Colibri README (Deutsch)",
+   "url": "https://github.com/JustVugg/colibri/blob/main/README.de.md"
+  }
+ ],
+ "stand": "2026-12-27",
+ "reel_url": ""
+}
