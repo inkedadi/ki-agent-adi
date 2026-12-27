@@ -19,12 +19,36 @@
   }
  ],
  "schritte": [
-  "Öffne Gmail am Computer, klick oben rechts aufs Zahnrad und dann auf „Alle Einstellungen aufrufen“.",
-  "Scroll im Reiter „Allgemein“ zu „Smarte Funktionen“. Der Haken dort gilt für Gmail, Google Chat und Google Meet.",
-  "Klick direkt darunter auf „Einstellungen für smarte Funktionen in Workspace verwalten“.",
-  "Der obere Schalter heißt „Smarte Funktionen in Google Workspace“. Ist er an, kann Gemini Inhalte zusammenfassen, Entwürfe erstellen und wichtige Informationen finden.",
-  "Der untere Schalter heißt „Smarte Funktionen in anderen Google-Produkten“ und betrifft zum Beispiel Maps und Wallet.",
-  "Stell die Schalter um und klick auf „Speichern“."
+  {
+   "text": "Öffne Gmail am Computer, klick oben rechts aufs Zahnrad und dann auf „Alle Einstellungen aufrufen“.",
+   "bild": "gmail-gemini-schalter-1.jpg",
+   "url": "mail.google.com"
+  },
+  {
+   "text": "Scroll im Reiter „Allgemein“ zu „Smarte Funktionen“. Der Haken dort gilt für Gmail, Google Chat und Google Meet.",
+   "bild": "gmail-gemini-schalter-2.jpg",
+   "url": "mail.google.com"
+  },
+  {
+   "text": "Klick direkt darunter auf „Einstellungen für smarte Funktionen in Workspace verwalten“.",
+   "bild": "gmail-gemini-schalter-3.jpg",
+   "url": "mail.google.com"
+  },
+  {
+   "text": "Der obere Schalter heißt „Smarte Funktionen in Google Workspace“. Ist er an, kann Gemini Inhalte zusammenfassen, Entwürfe erstellen und wichtige Informationen finden.",
+   "bild": "gmail-gemini-schalter-4.jpg",
+   "url": "mail.google.com"
+  },
+  {
+   "text": "Der untere Schalter heißt „Smarte Funktionen in anderen Google-Produkten“ und betrifft zum Beispiel Maps und Wallet.",
+   "bild": "gmail-gemini-schalter-5.jpg",
+   "url": "mail.google.com"
+  },
+  {
+   "text": "Stell die Schalter um und klick auf „Speichern“.",
+   "bild": "gmail-gemini-schalter-6.jpg",
+   "url": "mail.google.com"
+  }
  ],
  "prompt": "Liste alle Termine und Fristen aus meinen Mails der letzten sieben Tage auf. Nenne zu jedem Eintrag den Absender, das Datum der Mail und den Satz, aus dem der Termin stammt. Findest du nichts, schreib das dazu.",
  "prompt_hinweis": "Nur falls du den Workspace-Schalter anlässt und Gemini in deinem Gmail verfügbar ist: Damit siehst du an deinen eigenen Mails, was Gemini findet. Diese Eingabe habe ich nicht selbst getestet.",
@@ -44,5 +68,6 @@
    "titel": "GoogleWatchBlog: Google bestreitet Nutzung von E-Mails für KI-Training",
    "url": "https://www.googlewatchblog.de/2025/11/gmail-gemini-google-bestreitet-nutzung-von-e-mails-fuer-ki-training-kursierende-berichte-sind-wohl-falsch/"
   }
- ]
+ ],
+ "cover": "gmail-gemini-schalter.jpg"
 }

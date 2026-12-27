@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KI-Film mit eigenen Figuren in Higgsfield drehen – KI-Agent Adi</title>
 <meta name="description" content="So drehst du mit Higgsfield eine kurze Szene, in der deine Figuren gleich aussehen und sprechen.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="KI-Film mit eigenen Figuren in Higgsfield drehen">
+<meta property="og:description" content="So drehst du mit Higgsfield eine kurze Szene, in der deine Figuren gleich aussehen und sprechen.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="anleitungen.css">
@@ -24,42 +27,54 @@
 </header>
 
 <main>
-  <div class="wrap seitenkopf anl-kopf">
+  <div class="wrap anl-kopf">
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
-    <span class="status mono"><i></i> Higgsfield · Stand 24. Dezember 2026</span>
+    
+    <div class="kopf-marke"><span>Anleitung</span>Higgsfield</div>
     <h1>KI-Film mit eigenen Figuren in Higgsfield drehen</h1>
     <p class="lead">So drehst du mit Higgsfield eine kurze Szene, in der deine Figuren gleich aussehen und sprechen.</p>
+    <ul class="fakten"><li>6 Schritte</li><li>teils bezahlt</li><li>Stand 24. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-ki-film-mit-eigenen-figuren-in-higgsfield-drehen.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
   </div>
   <div class="wrap anl">
     
-    <h2>Das kommt am Ende heraus</h2>
+    <section><h2>Das kommt am Ende heraus</h2>
     <p>Du hast eine fertige Szene im Hochformat, mit Figuren, die du in der nächsten Szene wieder benutzen kannst.</p>
-    <h2>Das brauchst du</h2>
-    <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Ein Konto bei higgsfield.ai mit Credits. Am 23.12.2026 kostete eine Sekunde mit Muse Video 2.0 als Aktion 1 Credit, sonst 2,75.</span></li><li><span class="marke gut">kostenlos</span><span>15 Sekunden Aufnahme deiner eigenen Stimme</span></li></ul>
-    <h2>Schritt für Schritt</h2>
-    <ol class="projekt-schritte anl-schritte"><li>Bau für jede Figur ein Blatt mit drei Bildern: von vorn ohne Kopf, von hinten und das Gesicht groß. Ohne Kopf, weil die KI sonst zwei Gesichter sieht und sie vermischt.</li><li>Öffne higgsfield.ai, klick oben auf Video und wähle als Modell Muse Video 2.0.</li><li>Lade bei den Referenzen die Figurenblätter hoch, dazu ein Bild vom Raum und die Stimmaufnahme. Nimm nur deine eigene Stimme.</li><li>Schreib ins Textfeld, wer in welcher Sekunde was sagt. Die Vorlage dafür steht unten.</li><li>Stell Länge und Hochkant (9:16) ein und drück auf Generieren. Nach ein paar Minuten ist die Szene da.</li><li>Dreh zuerst eine kurze Probe. Erst wenn Gesichter, Hände und Sätze stimmen, machst du die langen Szenen.</li></ol>
-    <h2>Dein Prompt</h2>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Ein Konto bei higgsfield.ai mit Credits. Am 23.12.2026 kostete eine Sekunde mit Muse Video 2.0 als Aktion 1 Credit, sonst 2,75.</span></li><li><span class="marke gut">kostenlos</span><span>15 Sekunden Aufnahme deiner eigenen Stimme</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Bau für jede Figur ein Blatt mit drei Bildern: von vorn ohne Kopf, von hinten und das Gesicht groß. Ohne Kopf, weil die KI sonst zwei Gesichter sieht und sie vermischt.</p></div></li><li><div class="schritt-inhalt"><p>Öffne higgsfield.ai, klick oben auf Video und wähle als Modell Muse Video 2.0.</p></div></li><li><div class="schritt-inhalt"><p>Lade bei den Referenzen die Figurenblätter hoch, dazu ein Bild vom Raum und die Stimmaufnahme. Nimm nur deine eigene Stimme.</p></div></li><li><div class="schritt-inhalt"><p>Schreib ins Textfeld, wer in welcher Sekunde was sagt. Die Vorlage dafür steht unten.</p></div></li><li><div class="schritt-inhalt"><p>Stell Länge und Hochkant (9:16) ein und drück auf Generieren. Nach ein paar Minuten ist die Szene da.</p></div></li><li><div class="schritt-inhalt"><p>Dreh zuerst eine kurze Probe. Erst wenn Gesichter, Hände und Sätze stimmen, machst du die langen Szenen.</p></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
     <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Ort: ein Museumssaal am Tag, ruhige Kamera, realistisch.
 Figuren: Mann (Blatt 1), Mädchen (Blatt 2).
 Sekunde 0 bis 3: Das Mädchen zeigt auf die Frau am Schreibtisch und fragt auf Deutsch: „Und was sucht die Frau?“
 Sekunde 3 bis 5: Der Mann antwortet trocken auf Deutsch: „Eine Klammer.“
 Sekunde 5 bis 8: Beide schauen zu der Frau. Niemand spricht.
 Keine Schrift im Bild, keine Musik.</pre>
-      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
     </div>
-    <p class="klein">Tausch Ort, Figuren und Sätze gegen deine eigenen. Pro Zeile immer nur eine Person, die spricht.</p>
+    <p class="klein">Tausch Ort, Figuren und Sätze gegen deine eigenen. Pro Zeile immer nur eine Person, die spricht.</p></section>
     
-    <h2>Häufiger Fehler</h2>
-    <p class="tipp achtung">Lesbare Schrift im Bild geht oft schief. Lass sie weg und setz Schilder und Titel erst beim Schneiden ein.</p>
-    <h2>Gut zu wissen</h2><ul class="liste"><li>Unser Film „Museum 2046“ hat für die Szenen 85 Credits gebraucht, für Figuren und Räume noch mal rund 16.</li><li>Preise und Menüs ändern sich. Was eine Szene kostet, steht vor dem Erzeugen auf dem Knopf.</li><li>Nimm keine fremden Gesichter und keine fremden Stimmen.</li></ul>
-    <h2>Quellen</h2>
-    <ul class="liste"><li><a href="https://higgsfield.ai/pricing.md" target="_blank" rel="noopener">Higgsfield: Preise</a></li></ul>
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Lesbare Schrift im Bild geht oft schief. Lass sie weg und setz Schilder und Titel erst beim Schneiden ein.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Unser Film „Museum 2046“ hat für die Szenen 85 Credits gebraucht, für Figuren und Räume noch mal rund 16.</li><li>Preise und Menüs ändern sich. Was eine Szene kostet, steht vor dem Erzeugen auf dem Knopf.</li><li>Nimm keine fremden Gesichter und keine fremden Stimmen.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://higgsfield.ai/pricing.md" target="_blank" rel="noopener">Higgsfield: Preise</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
     <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
-    <p class="folgen">Neue Anleitungen folgen auf
-  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
-  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
-  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-ki-film-mit-eigenen-figuren-in-higgsfield-drehen.html">https://inkedadi.github.io/ki-agent-adi/anleitung-ki-film-mit-eigenen-figuren-in-higgsfield-drehen.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
   </div>
 </main>
 
@@ -85,7 +100,6 @@ Keine Schrift im Bild, keine Musik.</pre>
   </div>
 </footer>
 
-<script src="matrix.js"></script>
 <script src="script.js"></script>
 <script src="anleitungen.js"></script>
 </body>

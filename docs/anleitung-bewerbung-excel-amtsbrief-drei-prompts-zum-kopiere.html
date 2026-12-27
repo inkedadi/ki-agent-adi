@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bewerbung, Excel, Amtsbrief: drei Prompts zum Kopieren – KI-Agent Adi</title>
 <meta name="description" content="Drei fertige Texte für ChatGPT, mit denen du Bewerbung, kaputte Formel und Behördenbrief schneller vom Tisch kriegst.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bewerbung, Excel, Amtsbrief: drei Prompts zum Kopieren">
+<meta property="og:description" content="Drei fertige Texte für ChatGPT, mit denen du Bewerbung, kaputte Formel und Behördenbrief schneller vom Tisch kriegst.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="anleitungen.css">
@@ -24,22 +27,28 @@
 </header>
 
 <main>
-  <div class="wrap seitenkopf anl-kopf">
+  <div class="wrap anl-kopf">
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
-    <span class="status mono"><i></i> ChatGPT · Stand 24. Dezember 2026</span>
+    
+    <div class="kopf-marke"><span>Anleitung</span>ChatGPT</div>
     <h1>Bewerbung, Excel, Amtsbrief: drei Prompts zum Kopieren</h1>
     <p class="lead">Drei fertige Texte für ChatGPT, mit denen du Bewerbung, kaputte Formel und Behördenbrief schneller vom Tisch kriegst.</p>
+    <ul class="fakten"><li>5 Schritte</li><li>kostenlos</li><li>Stand 24. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-bewerbung-excel-amtsbrief-drei-prompts-zum-kopiere.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
   </div>
   <div class="wrap anl">
     
-    <h2>Das kommt am Ende heraus</h2>
+    <section><h2>Das kommt am Ende heraus</h2>
     <p>Du hast einen ersten Entwurf für die Bewerbung, eine Erklärung zum Fehler in der Formel und den Brief in einfachen Worten.</p>
-    <h2>Das brauchst du</h2>
-    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>ChatGPT im Browser oder als App. Der Brief klappt genauso mit Gemini.</span></li><li><span class="marke gut">kostenlos</span><span>Deine Unterlagen: die Stellenanzeige, die Formel oder ein Foto vom Brief</span></li></ul>
-    <h2>Schritt für Schritt</h2>
-    <ol class="projekt-schritte anl-schritte"><li>Öffne ChatGPT und starte für jede Aufgabe einen neuen Chat.</li><li>Bewerbung: Kopier den ersten Prompt hinein, füll deine fünf Stichpunkte aus und häng die Stellenanzeige dahinter. Den Entwurf liest du durch und änderst, was nicht nach dir klingt.</li><li>Excel: Klick auf die Zelle mit dem Fehler und kopier die Formel oben aus der Bearbeitungsleiste. Setz sie in den zweiten Prompt ein.</li><li>Brief vom Amt: Deck Name, Adresse und Aktenzeichen ab, mach ein Foto und häng es im Chat an. Dann schickst du den dritten Prompt.</li><li>Fristen und Beträge liest du danach selbst im Brief nach. Darauf darfst du dich bei keiner KI verlassen.</li></ol>
-    <h2>Dein Prompt</h2>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>ChatGPT im Browser oder als App. Der Brief klappt genauso mit Gemini.</span></li><li><span class="marke gut">kostenlos</span><span>Deine Unterlagen: die Stellenanzeige, die Formel oder ein Foto vom Brief</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne ChatGPT und starte für jede Aufgabe einen neuen Chat.</p></div></li><li><div class="schritt-inhalt"><p>Bewerbung: Kopier den ersten Prompt hinein, füll deine fünf Stichpunkte aus und häng die Stellenanzeige dahinter. Den Entwurf liest du durch und änderst, was nicht nach dir klingt.</p></div></li><li><div class="schritt-inhalt"><p>Excel: Klick auf die Zelle mit dem Fehler und kopier die Formel oben aus der Bearbeitungsleiste. Setz sie in den zweiten Prompt ein.</p></div></li><li><div class="schritt-inhalt"><p>Brief vom Amt: Deck Name, Adresse und Aktenzeichen ab, mach ein Foto und häng es im Chat an. Dann schickst du den dritten Prompt.</p></div></li><li><div class="schritt-inhalt"><p>Fristen und Beträge liest du danach selbst im Brief nach. Darauf darfst du dich bei keiner KI verlassen.</p></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
     <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">1. BEWERBUNG
 Schreib mir ein Anschreiben, höchstens eine Seite, in normaler Sprache ohne Floskeln. Erfinde nichts dazu. Fehlt dir etwas, frag nach.
 Das bin ich, in fünf Stichpunkten: [hier eintragen]
@@ -52,20 +61,26 @@ Sag mir, wo der Fehler steckt, und gib mir die richtige Formel für das deutsche
 
 3. BRIEF VOM AMT
 Erklär mir diesen Brief in einfachen Worten. Was wollen die von mir, bis wann, und was muss ich tun? Schreib dazu, in welchem Satz des Briefs das steht.</pre>
-      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
     </div>
-    <p class="klein">Tausch alles in eckigen Klammern gegen deine Angaben. Schick immer nur einen der drei Prompts auf einmal.</p>
+    <p class="klein">Tausch alles in eckigen Klammern gegen deine Angaben. Schick immer nur einen der drei Prompts auf einmal.</p></section>
     
-    <h2>Häufiger Fehler</h2>
-    <p class="tipp achtung">Bekommst du einen Text, der auf jeden passt, waren deine Stichpunkte zu knapp. Schreib echte Beispiele dazu, etwa was du in deinem letzten Job gemacht hast.</p>
-    <h2>Gut zu wissen</h2><ul class="liste"><li>ChatGPT kann sich irren. Bei Briefen vom Amt ersetzt es keine Beratung. Bist du unsicher, ruf bei der Behörde an.</li><li>Lade keine Fotos hoch, auf denen persönliche Daten zu lesen sind.</li></ul>
-    <h2>Quellen</h2>
-    <ul class="liste"><li><a href="https://learn.chatgpt.com/docs/prompting" target="_blank" rel="noopener">OpenAI: Tipps zum Schreiben von Prompts</a></li></ul>
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Bekommst du einen Text, der auf jeden passt, waren deine Stichpunkte zu knapp. Schreib echte Beispiele dazu, etwa was du in deinem letzten Job gemacht hast.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>ChatGPT kann sich irren. Bei Briefen vom Amt ersetzt es keine Beratung. Bist du unsicher, ruf bei der Behörde an.</li><li>Lade keine Fotos hoch, auf denen persönliche Daten zu lesen sind.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://learn.chatgpt.com/docs/prompting" target="_blank" rel="noopener">OpenAI: Tipps zum Schreiben von Prompts</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
     <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
-    <p class="folgen">Neue Anleitungen folgen auf
-  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
-  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
-  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-bewerbung-excel-amtsbrief-drei-prompts-zum-kopiere.html">https://inkedadi.github.io/ki-agent-adi/anleitung-bewerbung-excel-amtsbrief-drei-prompts-zum-kopiere.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
   </div>
 </main>
 
@@ -91,7 +106,6 @@ Erklär mir diesen Brief in einfachen Worten. Was wollen die von mir, bis wann, 
   </div>
 </footer>
 
-<script src="matrix.js"></script>
 <script src="script.js"></script>
 <script src="anleitungen.js"></script>
 </body>

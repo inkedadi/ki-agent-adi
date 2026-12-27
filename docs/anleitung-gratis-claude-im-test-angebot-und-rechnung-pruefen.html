@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gratis-Claude im Test: Angebot und Rechnung prüfen lassen – KI-Agent Adi</title>
 <meta name="description" content="Du lässt das kostenlose Claude ein Angebot auf Fehler prüfen und merkst selbst, ob du dafür ein Bezahl-Abo brauchst.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gratis-Claude im Test: Angebot und Rechnung prüfen lassen">
+<meta property="og:description" content="Du lässt das kostenlose Claude ein Angebot auf Fehler prüfen und merkst selbst, ob du dafür ein Bezahl-Abo brauchst.">
+<meta property="og:image" content="https://inkedadi.github.io/ki-agent-adi/bilder/gratis-claude-im-test-angebot-und-rechnung-pruefen.jpg">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="anleitungen.css">
@@ -24,22 +28,28 @@
 </header>
 
 <main>
-  <div class="wrap seitenkopf anl-kopf">
+  <div class="wrap anl-kopf mit-cover">
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
-    <span class="status mono"><i></i> Claude · Stand 25. Dezember 2026</span>
+    <figure class="cover"><img src="bilder/gratis-claude-im-test-angebot-und-rechnung-pruefen.jpg" alt="Titelbild des Reels"></figure>
+    <div class="kopf-marke"><span>Anleitung</span>Claude</div>
     <h1>Gratis-Claude im Test: Angebot und Rechnung prüfen lassen</h1>
     <p class="lead">Du lässt das kostenlose Claude ein Angebot auf Fehler prüfen und merkst selbst, ob du dafür ein Bezahl-Abo brauchst.</p>
+    <ul class="fakten"><li>5 Schritte</li><li>kostenlos</li><li>Stand 25. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-gratis-claude-im-test-angebot-und-rechnung-pruefen.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
   </div>
   <div class="wrap anl">
     
-    <h2>Das kommt am Ende heraus</h2>
+    <section><h2>Das kommt am Ende heraus</h2>
     <p>Du hast eine Liste aller Fehler in deinem Angebot, jeweils mit kurzer Begründung und der richtigen Zahl. Du weißt außerdem, welches Modell bei dir gerade antwortet.</p>
-    <h2>Das brauchst du</h2>
-    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein kostenloses Claude-Konto (im Browser, als App oder als Desktop-App)</span></li><li><span class="marke gut">kostenlos</span><span>Ein Angebot oder eine Rechnung als Text zum Einfügen</span></li></ul>
-    <h2>Schritt für Schritt</h2>
-    <ol class="projekt-schritte anl-schritte"><li>Öffne Claude im Browser oder in der App und melde dich an.</li><li>Schau unter der Texteingabe auf den Modellnamen. Mit einem Klick darauf öffnet sich die Modellauswahl. Im Gratis-Tarif läuft dort standardmäßig Sonnet 5.6, Opus gehört zu den bezahlten Tarifen.</li><li>Kopiere den Prompt unten in das Eingabefeld und füge dein Angebot an der markierten Stelle ein.</li><li>Klicke auf „Senden“.</li><li>Rechne die genannten Fehler kurz selbst nach. So siehst du, ob die Antwort stimmt.</li></ol>
-    <h2>Dein Prompt</h2>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein kostenloses Claude-Konto (im Browser, als App oder als Desktop-App)</span></li><li><span class="marke gut">kostenlos</span><span>Ein Angebot oder eine Rechnung als Text zum Einfügen</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne Claude im Browser oder in der App und melde dich an.</p></div></li><li><div class="schritt-inhalt"><p>Schau unter der Texteingabe auf den Modellnamen. Mit einem Klick darauf öffnet sich die Modellauswahl. Im Gratis-Tarif läuft dort standardmäßig Sonnet 5.6, Opus gehört zu den bezahlten Tarifen.</p></div></li><li><div class="schritt-inhalt"><p>Kopiere den Prompt unten in das Eingabefeld und füge dein Angebot an der markierten Stelle ein.</p></div></li><li><div class="schritt-inhalt"><p>Klicke auf „Senden“.</p></div></li><li><div class="schritt-inhalt"><p>Rechne die genannten Fehler kurz selbst nach. So siehst du, ob die Antwort stimmt.</p></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
     <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Prüfe das folgende Angebot Zeile für Zeile auf Fehler. Achte besonders auf diese fünf Arten:
 1. Eine Position ist falsch gerechnet (Menge mal Einzelpreis).
 2. Die Mehrwertsteuer ist falsch berechnet.
@@ -51,24 +61,30 @@ Rechne jede Summe selbst nach. Gib mir eine nummerierte Liste. Pro Fehler: wo er
 
 Hier ist das Angebot:
 [Angebot hier einfügen]</pre>
-      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
     </div>
-    <p class="klein">Du kannst die fünf Fehlerarten durch eigene ersetzen, zum Beispiel bei einer Rechnung oder einem Kontoauszug.</p>
-    <h2>Geschenk: der fertige Claude-Skill</h2>
+    <p class="klein">Du kannst die fünf Fehlerarten durch eigene ersetzen, zum Beispiel bei einer Rechnung oder einem Kontoauszug.</p></section>
+    <section class="nicht-teilen"><h2>Geschenk: der fertige Claude-Skill</h2>
     <p>Ein Skill ist eine Anleitung, die Claude sich merkt. Einmal hochgeladen, musst du den Prompt nie wieder einfügen.</p>
     <div class="knoepfe"><a class="btn" href="skill-angebot-pruefen.zip" download>Skill herunterladen (ZIP)</a></div>
     <p class="klein">So geht es: In Claude die Skills öffnen (Anpassen oder Plugins), auf Plus oder Hinzufügen klicken und die ZIP hochladen.
-      Dafür muss in den Einstellungen das Erstellen von Dateien eingeschaltet sein. Geht laut Claude-Hilfe auch im kostenlosen Tarif.</p>
-    <h2>Häufiger Fehler</h2>
-    <p class="tipp achtung">Im Gratis-Tarif ist die Nutzung begrenzt. Das Limit setzt sich alle fünf Stunden und jede Woche zurück, Claude meldet dir, wenn es erreicht ist. Dann wartest du oder machst später weiter. Verlass dich bei Geldbeträgen nie blind auf eine Antwort, rechne wichtige Zahlen selbst nach.</p>
-    <h2>Gut zu wissen</h2><ul class="liste"><li>Im Test fand das Gratis-Modell alle fünf eingebauten Fehler, ebenso Opus 5.6 aus den bezahlten Tarifen. Opus wurde für lange, selbstständige Programmierarbeit gebaut, das war nicht Teil des Tests.</li><li>Die Zeiten im Reel sind über Claude Code am 25.12.2026 gemessen. In der App können sie abweichen.</li><li>Angebot und Kontoauszug im Test sind selbst gebaute Beispiele.</li></ul>
-    <h2>Quellen</h2>
-    <ul class="liste"><li><a href="https://claude.com/de/pricing" target="_blank" rel="noopener">Claude Preise</a></li><li><a href="https://support.claude.com/de/articles/8114491-erste-schritte-mit-claude" target="_blank" rel="noopener">Erste Schritte mit Claude (Hilfe)</a></li></ul>
+      Dafür muss in den Einstellungen das Erstellen von Dateien eingeschaltet sein. Geht laut Claude-Hilfe auch im kostenlosen Tarif.</p></section>
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Im Gratis-Tarif ist die Nutzung begrenzt. Das Limit setzt sich alle fünf Stunden und jede Woche zurück, Claude meldet dir, wenn es erreicht ist. Dann wartest du oder machst später weiter. Verlass dich bei Geldbeträgen nie blind auf eine Antwort, rechne wichtige Zahlen selbst nach.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Im Test fand das Gratis-Modell alle fünf eingebauten Fehler, ebenso Opus 5.6 aus den bezahlten Tarifen. Opus wurde für lange, selbstständige Programmierarbeit gebaut, das war nicht Teil des Tests.</li><li>Die Zeiten im Reel sind über Claude Code am 25.12.2026 gemessen. In der App können sie abweichen.</li><li>Angebot und Kontoauszug im Test sind selbst gebaute Beispiele.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://claude.com/de/pricing" target="_blank" rel="noopener">Claude Preise</a></li><li><a href="https://support.claude.com/de/articles/8114491-erste-schritte-mit-claude" target="_blank" rel="noopener">Erste Schritte mit Claude (Hilfe)</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
     <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
-    <p class="folgen">Neue Anleitungen folgen auf
-  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
-  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
-  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-gratis-claude-im-test-angebot-und-rechnung-pruefen.html">https://inkedadi.github.io/ki-agent-adi/anleitung-gratis-claude-im-test-angebot-und-rechnung-pruefen.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
   </div>
 </main>
 
@@ -94,7 +110,6 @@ Hier ist das Angebot:
   </div>
 </footer>
 
-<script src="matrix.js"></script>
 <script src="script.js"></script>
 <script src="anleitungen.js"></script>
 </body>

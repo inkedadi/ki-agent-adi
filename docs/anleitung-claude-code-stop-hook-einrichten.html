@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude Code hört erst auf, wenn deine Prüfung besteht – KI-Agent Adi</title>
 <meta name="description" content="Du richtest eine Prüfung ein, die Claude bestehen muss, bevor es aufhört.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Code hört erst auf, wenn deine Prüfung besteht">
+<meta property="og:description" content="Du richtest eine Prüfung ein, die Claude bestehen muss, bevor es aufhört.">
+<meta property="og:image" content="https://inkedadi.github.io/ki-agent-adi/bilder/claude-code-stop-hook-einrichten.jpg">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="anleitungen.css">
@@ -24,37 +28,49 @@
 </header>
 
 <main>
-  <div class="wrap seitenkopf anl-kopf">
+  <div class="wrap anl-kopf mit-cover">
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
-    <span class="status mono"><i></i> Claude Code · Stand 26. Dezember 2026</span>
+    <figure class="cover"><img src="bilder/claude-code-stop-hook-einrichten.jpg" alt="Titelbild des Reels"></figure>
+    <div class="kopf-marke"><span>Anleitung</span>Claude Code</div>
     <h1>Claude Code hört erst auf, wenn deine Prüfung besteht</h1>
     <p class="lead">Du richtest eine Prüfung ein, die Claude bestehen muss, bevor es aufhört.</p>
+    <ul class="fakten"><li>5 Schritte</li><li>teils bezahlt</li><li>Stand 26. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-claude-code-stop-hook-einrichten.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
   </div>
   <div class="wrap anl">
     
-    <h2>Das kommt am Ende heraus</h2>
+    <section><h2>Das kommt am Ende heraus</h2>
     <p>Fällt die Prüfung durch, bekommt Claude den Grund zurück und arbeitet weiter.</p>
-    <h2>Das brauchst du</h2>
-    <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Claude Code in einem Projektordner</span></li><li><span class="marke gut">kostenlos</span><span>Python für die fertige Vorlage</span></li></ul>
-    <h2>Schritt für Schritt</h2>
-    <ol class="projekt-schritte anl-schritte"><li>Lade die Vorlage unten bei den Quellen herunter und entpack sie in deinen Projektordner. Darin liegt ein Ordner .claude mit zwei Dateien. Hast du dort schon eine settings.json, überschreib sie nicht. Bitte Claude, den Stop-Hook dort zu ergänzen.</li><li>Öffne .claude/hooks/pruefung.py. Oben stehen drei Listen: Dateien, die da sein müssen, Wörter, die nicht mehr vorkommen dürfen, und Befehle, die ohne Fehler laufen müssen. Solange alle leer sind, prüft der Hook nichts.</li><li>Unter Windows heißt der Befehl oft python statt python3. Ändere das dann in der settings.json.</li><li>Starte Claude Code neu und gib /hooks ein. Unter Stop steht jetzt deine Prüfung. Das Menü zeigt nur an.</li><li>Gib Claude eine Aufgabe. Will es zu früh aufhören, steht dort „Stop hook reported a problem“ mit dem Grund, und Claude macht weiter.</li></ol>
-    <h2>Dein Prompt</h2>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Claude Code in einem Projektordner</span></li><li><span class="marke gut">kostenlos</span><span>Python für die fertige Vorlage</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Lade die Vorlage unten bei den Quellen herunter und entpack sie in deinen Projektordner. Darin liegt ein Ordner .claude mit zwei Dateien. Hast du dort schon eine settings.json, überschreib sie nicht. Bitte Claude, den Stop-Hook dort zu ergänzen.</p></div></li><li><div class="schritt-inhalt"><p>Öffne .claude/hooks/pruefung.py. Oben stehen drei Listen: Dateien, die da sein müssen, Wörter, die nicht mehr vorkommen dürfen, und Befehle, die ohne Fehler laufen müssen. Solange alle leer sind, prüft der Hook nichts.</p></div></li><li><div class="schritt-inhalt"><p>Unter Windows heißt der Befehl oft python statt python3. Ändere das dann in der settings.json.</p></div></li><li><div class="schritt-inhalt"><p>Starte Claude Code neu und gib /hooks ein. Unter Stop steht jetzt deine Prüfung. Das Menü zeigt nur an.</p></div></li><li><div class="schritt-inhalt"><p>Gib Claude eine Aufgabe. Will es zu früh aufhören, steht dort „Stop hook reported a problem“ mit dem Grund, und Claude macht weiter.</p></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
     <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Richte für dieses Projekt einen Stop-Hook ein. Du darfst erst aufhören, wenn folgende Punkte erfüllt sind: [Punkt 1], [Punkt 2], [Punkt 3]. Schreib dafür ein kleines Prüfskript, das bei einem Fehler mit dem Code 2 endet und auf stderr in einem Satz sagt, was fehlt. Trag den Hook nur in den Einstellungen dieses Projekts ein. Zeig mir vorher das Skript und den Eintrag. Teste danach einmal mit einem absichtlichen Fehler, ob der Hook dich wirklich aufhält.</pre>
-      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
     </div>
-    <p class="klein">Ersetze die drei Punkte in den eckigen Klammern durch das, was bei dir am Ende stimmen muss.</p>
+    <p class="klein">Ersetze die drei Punkte in den eckigen Klammern durch das, was bei dir am Ende stimmen muss.</p></section>
     
-    <h2>Häufiger Fehler</h2>
-    <p class="tipp achtung">Endet dein Skript mit dem Code 1 statt 2, meldet Claude Code nur einen Fehler und hört trotzdem auf.</p>
-    <h2>Gut zu wissen</h2><ul class="liste"><li>Nach acht Ablehnungen in Folge ohne neuen Arbeitsschritt lässt Claude Code trotzdem aufhören.</li><li>Hooks führen Programme auf deinem Rechner aus. Lies jede fremde Vorlage, auch diese, bevor du sie benutzt.</li><li>Geprüft wird nur, was du festlegst. Ansehen musst du das Ergebnis weiter selbst.</li></ul>
-    <h2>Quellen</h2>
-    <ul class="liste"><li><a href="https://inkedadi.github.io/ki-agent-adi/stop-hook-vorlage.zip" target="_blank" rel="noopener">Vorlage herunterladen (ZIP)</a></li><li><a href="https://code.claude.com/docs/en/hooks-guide" target="_blank" rel="noopener">Anthropic: Hooks einrichten</a></li><li><a href="https://thenewstack.io/claude-opus-5-6-tested/" target="_blank" rel="noopener">The New Stack: Opus 5.6 im Test</a></li></ul>
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Endet dein Skript mit dem Code 1 statt 2, meldet Claude Code nur einen Fehler und hört trotzdem auf.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Nach acht Ablehnungen in Folge ohne neuen Arbeitsschritt lässt Claude Code trotzdem aufhören.</li><li>Hooks führen Programme auf deinem Rechner aus. Lies jede fremde Vorlage, auch diese, bevor du sie benutzt.</li><li>Geprüft wird nur, was du festlegst. Ansehen musst du das Ergebnis weiter selbst.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://inkedadi.github.io/ki-agent-adi/stop-hook-vorlage.zip" target="_blank" rel="noopener">Vorlage herunterladen (ZIP)</a></li><li><a href="https://code.claude.com/docs/en/hooks-guide" target="_blank" rel="noopener">Anthropic: Hooks einrichten</a></li><li><a href="https://thenewstack.io/claude-opus-5-6-tested/" target="_blank" rel="noopener">The New Stack: Opus 5.6 im Test</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
     <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
-    <p class="folgen">Neue Anleitungen folgen auf
-  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
-  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
-  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-claude-code-stop-hook-einrichten.html">https://inkedadi.github.io/ki-agent-adi/anleitung-claude-code-stop-hook-einrichten.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
   </div>
 </main>
 
@@ -80,7 +96,6 @@
   </div>
 </footer>
 
-<script src="matrix.js"></script>
 <script src="script.js"></script>
 <script src="anleitungen.js"></script>
 </body>

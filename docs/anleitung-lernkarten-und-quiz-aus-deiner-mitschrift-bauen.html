@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lernkarten und Quiz aus deiner Mitschrift bauen – KI-Agent Adi</title>
 <meta name="description" content="Du machst aus deiner eigenen Mitschrift Lernkarten und ein Quiz, ohne eine Karte selbst abzutippen.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lernkarten und Quiz aus deiner Mitschrift bauen">
+<meta property="og:description" content="Du machst aus deiner eigenen Mitschrift Lernkarten und ein Quiz, ohne eine Karte selbst abzutippen.">
+<meta property="og:image" content="https://inkedadi.github.io/ki-agent-adi/bilder/lernkarten-und-quiz-aus-deiner-mitschrift-bauen.jpg">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="anleitungen.css">
@@ -24,37 +28,49 @@
 </header>
 
 <main>
-  <div class="wrap seitenkopf anl-kopf">
+  <div class="wrap anl-kopf mit-cover">
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
-    <span class="status mono"><i></i> Gemini Notebook (früher NotebookLM) · Stand 22. Dezember 2026</span>
+    <figure class="cover"><img src="bilder/lernkarten-und-quiz-aus-deiner-mitschrift-bauen.jpg" alt="Titelbild des Reels"></figure>
+    <div class="kopf-marke"><span>Anleitung</span>Gemini Notebook (früher NotebookLM)</div>
     <h1>Lernkarten und Quiz aus deiner Mitschrift bauen</h1>
     <p class="lead">Du machst aus deiner eigenen Mitschrift Lernkarten und ein Quiz, ohne eine Karte selbst abzutippen.</p>
+    <ul class="fakten"><li>6 Schritte</li><li>kostenlos</li><li>Stand 22. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-lernkarten-und-quiz-aus-deiner-mitschrift-bauen.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
   </div>
   <div class="wrap anl">
     
-    <h2>Das kommt am Ende heraus</h2>
+    <section><h2>Das kommt am Ende heraus</h2>
     <p>Am Ende hast du einen Stapel Lernkarten aus deinem Material. Verpasste Karten kannst du noch einmal üben, die Karten lassen sich auch als CSV herunterladen.</p>
-    <h2>Das brauchst du</h2>
-    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein Google-Konto</span></li><li><span class="marke gut">kostenlos</span><span>Deine Mitschrift als Notiz, PDF oder Foto</span></li><li><span class="marke gut">kostenlos</span><span>Gemini Notebook im Browser oder als App</span></li></ul>
-    <h2>Schritt für Schritt</h2>
-    <ol class="projekt-schritte anl-schritte"><li>Lege in Gemini Notebook ein neues Notizbuch an. Lade deine Mitschrift als Quelle hoch, als Notiz, PDF oder Foto. Zum Erzeugen brauchst du Bearbeitungsrechte.</li><li>Öffne den Bereich Studio und wähle Lernkarten (Flashcards) oder Quiz (Quizzes). Falls die Funktion bei dir noch nicht da ist: Google schaltet sie nach und nach frei.</li><li>Tippe auf das Stiftsymbol. Dort stellst du die Schwierigkeit (leicht, mittel, schwer) und die Anzahl der Karten ein.</li><li>Schreibe in das Textfeld, worauf die Karten sich konzentrieren sollen. Du kannst Thema, Stil oder Zielgruppe nennen, zum Beispiel nur Jahreszahlen.</li><li>Geh die Karten durch. Markiere bei jeder, ob du sie gewusst hast oder nicht. Am Ende kannst du nur die verpassten Karten noch einmal üben.</li><li>Wenn du die Karten woanders brauchst, lade sie als CSV herunter. Bei Quizzen nennt die Hilfe keinen Download.</li></ol>
-    <h2>Dein Prompt</h2>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein Google-Konto</span></li><li><span class="marke gut">kostenlos</span><span>Deine Mitschrift als Notiz, PDF oder Foto</span></li><li><span class="marke gut">kostenlos</span><span>Gemini Notebook im Browser oder als App</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Lege in Gemini Notebook ein neues Notizbuch an. Lade deine Mitschrift als Quelle hoch, als Notiz, PDF oder Foto. Zum Erzeugen brauchst du Bearbeitungsrechte.</p></div></li><li><div class="schritt-inhalt"><p>Öffne den Bereich Studio und wähle Lernkarten (Flashcards) oder Quiz (Quizzes). Falls die Funktion bei dir noch nicht da ist: Google schaltet sie nach und nach frei.</p></div></li><li><div class="schritt-inhalt"><p>Tippe auf das Stiftsymbol. Dort stellst du die Schwierigkeit (leicht, mittel, schwer) und die Anzahl der Karten ein.</p></div></li><li><div class="schritt-inhalt"><p>Schreibe in das Textfeld, worauf die Karten sich konzentrieren sollen. Du kannst Thema, Stil oder Zielgruppe nennen, zum Beispiel nur Jahreszahlen.</p></div></li><li><div class="schritt-inhalt"><p>Geh die Karten durch. Markiere bei jeder, ob du sie gewusst hast oder nicht. Am Ende kannst du nur die verpassten Karten noch einmal üben.</p></div></li><li><div class="schritt-inhalt"><p>Wenn du die Karten woanders brauchst, lade sie als CSV herunter. Bei Quizzen nennt die Hilfe keinen Download.</p></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
     <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Erstelle Lernkarten ausschließlich aus meinen hochgeladenen Quellen. Konzentriere dich nur auf Jahreszahlen und die dazugehörigen Ereignisse. Jede Karte hat vorne eine kurze Frage, zum Beispiel &quot;Wann fiel die Mauer?&quot;, und hinten eine knappe Antwort mit Datum. Formuliere in einfacher Alltagssprache. Nimm nichts auf, was nicht in meiner Mitschrift steht. Stelle keine zwei Karten zum selben Ereignis.</pre>
-      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
     </div>
-    <p class="klein">Tausche &quot;Jahreszahlen und die dazugehörigen Ereignisse&quot; gegen dein Thema, etwa Fachbegriffe oder Formeln.</p>
+    <p class="klein">Tausche &quot;Jahreszahlen und die dazugehörigen Ereignisse&quot; gegen dein Thema, etwa Fachbegriffe oder Formeln.</p></section>
     
-    <h2>Häufiger Fehler</h2>
-    <p class="tipp achtung">Die KI kann sich irren. Prüfe die Karten kurz gegen deine Mitschrift. Stimmt eine Karte nicht, passe den Prompt an und erzeuge den Stapel neu. Bei Quellen aus Play-Books-E-Books kann der CSV-Download wegen Verlagsvorgaben fehlen.</p>
-    <h2>Gut zu wissen</h2><ul class="liste"><li>Im kostenlosen Tarif sind 100 Notizbücher mit je 50 Quellen möglich. Google kann diese Grenzen ändern.</li><li>Ob Lernkarten und Quiz im Gratis-Tarif voll laufen, nennt Google nicht.</li><li>Die Beispielnotizen im Reel sind nachgestellt.</li></ul>
-    <h2>Quellen</h2>
-    <ul class="liste"><li><a href="https://support.google.com/gemininotebook/answer/16958963" target="_blank" rel="noopener">Google-Hilfe: Flashcards oder Quizzes in Gemini Notebook</a></li><li><a href="https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html" target="_blank" rel="noopener">Workspace Updates, 24.11.2026</a></li><li><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026/" target="_blank" rel="noopener">Google Blog, 15.09.2026: neue Lerntools</a></li></ul>
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Die KI kann sich irren. Prüfe die Karten kurz gegen deine Mitschrift. Stimmt eine Karte nicht, passe den Prompt an und erzeuge den Stapel neu. Bei Quellen aus Play-Books-E-Books kann der CSV-Download wegen Verlagsvorgaben fehlen.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Im kostenlosen Tarif sind 100 Notizbücher mit je 50 Quellen möglich. Google kann diese Grenzen ändern.</li><li>Ob Lernkarten und Quiz im Gratis-Tarif voll laufen, nennt Google nicht.</li><li>Die Beispielnotizen im Reel sind nachgestellt.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://support.google.com/gemininotebook/answer/16958963" target="_blank" rel="noopener">Google-Hilfe: Flashcards oder Quizzes in Gemini Notebook</a></li><li><a href="https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html" target="_blank" rel="noopener">Workspace Updates, 24.11.2026</a></li><li><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026/" target="_blank" rel="noopener">Google Blog, 15.09.2026: neue Lerntools</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
     <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
-    <p class="folgen">Neue Anleitungen folgen auf
-  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
-  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
-  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-lernkarten-und-quiz-aus-deiner-mitschrift-bauen.html">https://inkedadi.github.io/ki-agent-adi/anleitung-lernkarten-und-quiz-aus-deiner-mitschrift-bauen.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
   </div>
 </main>
 
@@ -80,7 +96,6 @@
   </div>
 </footer>
 
-<script src="matrix.js"></script>
 <script src="script.js"></script>
 <script src="anleitungen.js"></script>
 </body>

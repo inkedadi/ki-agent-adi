@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mit fünf Claude-Skills die Reisekosten abrechnen – KI-Agent Adi</title>
 <meta name="description" content="Claude liest deine Belege, füllt das Formular aus und baut dazu eine Excel-Liste, einen Brief und drei Folien.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mit fünf Claude-Skills die Reisekosten abrechnen">
+<meta property="og:description" content="Claude liest deine Belege, füllt das Formular aus und baut dazu eine Excel-Liste, einen Brief und drei Folien.">
+<meta property="og:image" content="https://inkedadi.github.io/ki-agent-adi/bilder/claude-skills-reisekosten.jpg">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="anleitungen.css">
@@ -24,37 +28,49 @@
 </header>
 
 <main>
-  <div class="wrap seitenkopf anl-kopf">
+  <div class="wrap anl-kopf mit-cover">
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
-    <span class="status mono"><i></i> Claude · Stand 27. Dezember 2026</span>
+    <figure class="cover"><img src="bilder/claude-skills-reisekosten.jpg" alt="Titelbild des Reels"></figure>
+    <div class="kopf-marke"><span>Anleitung</span>Claude</div>
     <h1>Mit fünf Claude-Skills die Reisekosten abrechnen</h1>
     <p class="lead">Claude liest deine Belege, füllt das Formular aus und baut dazu eine Excel-Liste, einen Brief und drei Folien.</p>
+    <ul class="fakten"><li>5 Schritte</li><li>kostenlos</li><li>Stand 27. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-claude-skills-reisekosten.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
   </div>
   <div class="wrap anl">
     
-    <h2>Das kommt am Ende heraus</h2>
+    <section><h2>Das kommt am Ende heraus</h2>
     <p>Vier fertige Dateien aus einem Satz. Testbelege, Formular und ein fertiger Skill liegen als ZIP dabei.</p>
-    <h2>Das brauchst du</h2>
-    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Claude, der kostenlose Tarif reicht für die vier eingebauten Skills</span></li></ul>
-    <h2>Schritt für Schritt</h2>
-    <ol class="projekt-schritte anl-schritte"><li>Öffne in Claude die Einstellungen und dort Funktionen. „Code-Ausführung und Dateierstellung“ muss an sein. Im neuen Aufbau heißt es „Dateien erstellen und bearbeiten“.</li><li>Lade die beiden PDF aus dem Testpaket in einen neuen Chat und füg den Prompt unten ein.</li><li>Vergleich die Summe. Mit den Testbelegen muss 208,40 Euro herauskommen, weil eine Taxiquittung doppelt ist und das Kinoticket nicht dazugehört.</li><li>Öffne jede Datei selbst. Name und Reiseziel stehen auf keinem Beleg, die trägst du nach.</li><li>Passt alles, schreib: „Mach daraus einen Skill.“ Dann speichert der Skill Creator den Ablauf für den nächsten Monat. Meinen fertigen Skill findest du im Testpaket.</li></ol>
-    <h2>Dein Prompt</h2>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Claude, der kostenlose Tarif reicht für die vier eingebauten Skills</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne in Claude die Einstellungen und dort Funktionen. „Code-Ausführung und Dateierstellung“ muss an sein. Im neuen Aufbau heißt es „Dateien erstellen und bearbeiten“.</p></div></li><li><div class="schritt-inhalt"><p>Lade die beiden PDF aus dem Testpaket in einen neuen Chat und füg den Prompt unten ein.</p></div></li><li><div class="schritt-inhalt"><p>Vergleich die Summe. Mit den Testbelegen muss 208,40 Euro herauskommen, weil eine Taxiquittung doppelt ist und das Kinoticket nicht dazugehört.</p></div></li><li><div class="schritt-inhalt"><p>Öffne jede Datei selbst. Name und Reiseziel stehen auf keinem Beleg, die trägst du nach.</p></div></li><li><div class="schritt-inhalt"><p>Passt alles, schreib: „Mach daraus einen Skill.“ Dann speichert der Skill Creator den Ablauf für den nächsten Monat. Meinen fertigen Skill findest du im Testpaket.</p></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
     <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Füll das Formular mit meinen Belegen aus. Mach mir dazu eine Excel-Liste mit Formeln, einen kurzen Word-Brief an die Buchhaltung und eine PowerPoint mit drei Folien. Alles auf Deutsch.</pre>
-      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
     </div>
-    <p class="klein">Genau dieser Satz lief in meinem Test. Mit eigenen Belegen kannst du ihn unverändert übernehmen.</p>
+    <p class="klein">Genau dieser Satz lief in meinem Test. Mit eigenen Belegen kannst du ihn unverändert übernehmen.</p></section>
     
-    <h2>Häufiger Fehler</h2>
-    <p class="tipp achtung">Viele schicken die Datei ungesehen ab. Claude hat bei mir nur angenommen, dass das Kinoticket privat war.</p>
-    <h2>Gut zu wissen</h2><ul class="liste"><li>Auf Belegen stehen persönliche Daten. Überleg vorher, welche du hochladen willst, und frag bei Firmenbelegen im Betrieb nach.</li><li>Der fertige Skill ist nur auf seine Form geprüft. Probier ihn zuerst mit den Testbelegen aus.</li><li>Das ist keine Steuerberatung. Prüf jede Abrechnung, bevor du sie abgibst.</li></ul>
-    <h2>Quellen</h2>
-    <ul class="liste"><li><a href="https://inkedadi.github.io/ki-agent-adi/reisekosten-testpaket.zip" target="_blank" rel="noopener">Testpaket herunterladen (ZIP mit Belegen, Formular und Skill)</a></li><li><a href="https://support.claude.com/de/articles/12512180-use-skills-in-claude" target="_blank" rel="noopener">Anthropic: Skills in Claude verwenden</a></li><li><a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" target="_blank" rel="noopener">Anthropic: Dateien erstellen und bearbeiten</a></li></ul>
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Viele schicken die Datei ungesehen ab. Claude hat bei mir nur angenommen, dass das Kinoticket privat war.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Auf Belegen stehen persönliche Daten. Überleg vorher, welche du hochladen willst, und frag bei Firmenbelegen im Betrieb nach.</li><li>Der fertige Skill ist nur auf seine Form geprüft. Probier ihn zuerst mit den Testbelegen aus.</li><li>Das ist keine Steuerberatung. Prüf jede Abrechnung, bevor du sie abgibst.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://inkedadi.github.io/ki-agent-adi/reisekosten-testpaket.zip" target="_blank" rel="noopener">Testpaket herunterladen (ZIP mit Belegen, Formular und Skill)</a></li><li><a href="https://support.claude.com/de/articles/12512180-use-skills-in-claude" target="_blank" rel="noopener">Anthropic: Skills in Claude verwenden</a></li><li><a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" target="_blank" rel="noopener">Anthropic: Dateien erstellen und bearbeiten</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
     <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
-    <p class="folgen">Neue Anleitungen folgen auf
-  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
-  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
-  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-claude-skills-reisekosten.html">https://inkedadi.github.io/ki-agent-adi/anleitung-claude-skills-reisekosten.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
   </div>
 </main>
 
@@ -80,7 +96,6 @@
   </div>
 </footer>
 
-<script src="matrix.js"></script>
 <script src="script.js"></script>
 <script src="anleitungen.js"></script>
 </body>

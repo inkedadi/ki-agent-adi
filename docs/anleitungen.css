@@ -2,11 +2,11 @@
 .suchzeile { display: grid; gap: 8px; max-width: 34em; }
 .suchzeile input { font: inherit; font-size: 1.05rem; color: var(--text); padding: 14px 18px; border-radius: 14px; border: 1px solid var(--rand-2); background: var(--bg); width: 100%; }
 .suchzeile input::placeholder { color: var(--sehr-leise); }
-.suchzeile input:focus { outline: none; border-color: var(--neon); box-shadow: 0 0 0 4px rgba(60,255,122,.18); }
+.suchzeile input:focus { outline: none; border-color: var(--neon); box-shadow: 0 0 0 4px rgba(223,255,0,.18); }
 .filterzeile { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 10px; }
 .filter { font: inherit; font-size: .9rem; color: var(--leise); background: var(--flaeche); border: 1px solid var(--rand); border-radius: 999px; padding: 8px 16px; cursor: pointer; min-height: 40px; }
 .filter:hover { color: var(--text); border-color: var(--rand-2); }
-.filter[aria-pressed="true"] { color: #03140A; background: var(--neon); border-color: var(--neon); }
+.filter[aria-pressed="true"] { color: #14161C; background: var(--neon); border-color: var(--neon); }
 .treffer { margin: 6px 0 22px; }
 .anl-raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px; }
 .anl-karte { text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 10px; }
@@ -31,9 +31,6 @@
 .anl-schritte { gap: 14px; }
 .anl-schritte li { font-size: 1.02rem; color: #D4D4D8; grid-template-columns: 30px 1fr; }
 .anl-schritte li::before { height: 28px; font-size: .84rem; }
-.prompt-box { position: relative; }
-.prompt-box .prompt { padding-right: 16px; padding-bottom: 60px; overflow-wrap: anywhere; }
-.kopieren { position: absolute; right: 12px; bottom: 12px; cursor: pointer; border: 0; font: inherit; font-weight: 500; min-height: 40px; }
 .anl .tipp.ki-hinweis { margin-top: 0; }
 .anl .tipp.achtung::before { content: 'Achtung'; }
 .anl h2 + .tipp.achtung::before { content: 'Fehler'; }
@@ -43,6 +40,98 @@
   .brauchst li, .anl .tipp { grid-template-columns: 1fr; gap: 8px; }
   .brauchst .marke, .anl .tipp::before { justify-self: start; }
   .anl h2 { font-size: 1.3rem; margin-top: 32px; }
-  .kopieren { position: static; margin-top: 10px; width: 100%; }
-  .prompt-box .prompt { padding-bottom: 14px; }
+}
+
+/* Ausbau 27.12.2026: Look wie in den Reels (Anthrazit, Weiß, Neongelb, schräge Überschrift), Bilder, Druckansicht für die PDF */
+@font-face { font-family: 'Anton'; src: url('fonts/anton.woff2') format('woff2'); font-display: swap; }
+.anl-kopf, .seitenkopf { position: relative; padding: 56px 0 32px; }
+.anl-kopf h1, .seitenkopf h1 { font-family: 'Anton', Impact, sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(2.3rem, 1.5rem + 3.4vw, 4.2rem); line-height: 1.12; letter-spacing: .005em; transform: skewX(-7deg); transform-origin: 0 100%; margin: 18px 0 20px; max-width: 17em; text-wrap: balance; hyphens: manual; }
+.seitenkopf h1 mark { background: var(--neon); color: #14161C; -webkit-text-fill-color: #14161C; padding: 0 .16em; display: inline-block; }
+.kopf-marke { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: var(--text); }
+.kopf-marke span { background: var(--neon); color: #14161C; padding: 3px 12px; transform: skewX(-9deg); }
+.anl-kopf.mit-cover { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 270px); column-gap: 56px; align-items: start; }
+.anl-kopf.mit-cover > * { grid-column: 1; }
+.anl-kopf.mit-cover > .cover { grid-column: 2; grid-row: 1 / span 9; }
+.cover img { width: 100%; border-radius: 18px; border: 1px solid var(--rand-2); }
+.fakten { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.fakten li { border: 1px solid var(--rand-2); border-radius: 999px; padding: 5px 14px; font-size: .9rem; }
+.anl-kopf .knoepfe { margin-top: 24px; }
+.anl-kopf .btn:not(.hell), .folge-karte .btn:not(.hell), .prompt-kopf .btn { background: var(--neon); }
+.teilen[hidden] { display: none; }
+.sprung { display: inline-block; width: fit-content; margin-top: 20px; padding: 6px 0; color: var(--neon); }
+.anl section { padding: 0; }
+.anl h2 { scroll-margin-top: 100px; }
+.bild { margin-top: 16px; border-radius: 14px; overflow: hidden; border: 1px solid var(--rand-2); width: fit-content; max-width: 100%; background: #1A1D25; }
+.bild img { max-height: 560px; width: auto; }
+.fenster { width: 100%; max-width: 640px; }
+.fenster img { width: 100%; max-height: none; }
+.fenster figcaption { display: flex; align-items: center; gap: 7px; padding: 9px 14px; font-size: .82rem; color: var(--leise); }
+.fenster figcaption i { width: 9px; height: 9px; border-radius: 50%; background: #4A4F5C; }
+.fenster figcaption i:last-of-type { margin-right: 8px; }
+.anl-schritte { list-style: none; padding: 0; display: grid; gap: 16px; counter-reset: anl; }
+.anl .anl-schritte li { counter-increment: anl; display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 18px; padding: 22px; border: 1px solid var(--rand); border-radius: 18px; background: #1A1D25; }
+.anl .anl-schritte li::before { content: counter(anl); font-family: 'Anton', Impact, sans-serif; font-size: 1.35rem; color: #14161C; background: var(--neon); border: 0; border-radius: 0; width: 42px; height: 42px; display: grid; place-items: center; transform: skewX(-9deg); }
+.schritt-inhalt { min-width: 0; padding-top: 7px; }
+.schritt-inhalt > p { color: var(--text); }
+.prompt-box { border: 1px solid var(--rand-2); border-radius: 14px; overflow: hidden; background: #0F1116; margin-top: 16px; }
+.prompt-kopf { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 8px 8px 16px; border-bottom: 1px solid var(--rand); font-size: .88rem; color: var(--leise); }
+.kopieren { cursor: pointer; min-height: 44px; min-width: 112px; }
+.prompt-box .prompt { border: 0; border-radius: 0; background: none; padding: 16px; overflow-wrap: anywhere; margin: 0; }
+.folge-karte { margin-top: 48px; display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center; padding: 20px; border: 1px solid var(--rand-2); border-radius: 18px; background: #1A1D25; }
+.folge-karte img { border-radius: 50%; border: 3px solid var(--neon); }
+.folge-karte b { display: block; font-size: 1.1rem; }
+.folge-karte span { color: var(--leise); }
+.folge-karte nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.folge-karte .btn { min-height: 44px; }
+.nur-pdf { display: none; }
+.suchzeile input { min-height: 56px; border-width: 2px; }
+.karte-bild { width: calc(100% + 56px); max-width: none; margin: -28px -28px 6px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 100%; border-radius: 19px 19px 0 0; }
+.karte-kopf { display: flex; flex-wrap: wrap; gap: 8px; }
+.marke.wort { color: #14161C; background: var(--neon); font-weight: 500; }
+:focus-visible { outline: 3px solid var(--neon); outline-offset: 3px; }
+
+@media (max-width: 880px) {
+  .wrap { width: min(1520px, 100% - 36px); }
+  .anl-kopf, .seitenkopf { padding: 36px 0 20px; }
+  .anl-kopf.mit-cover { grid-template-columns: minmax(0, 1fr) 104px; column-gap: 16px; }
+  .anl-kopf.mit-cover > * { grid-column: 1 / -1; }
+  .anl-kopf.mit-cover > .zurueck, .anl-kopf.mit-cover > .kopf-marke { grid-column: 1; }
+  .anl-kopf.mit-cover > .cover { grid-column: 2; grid-row: 1 / span 2; }
+  .cover img { border-radius: 10px; }
+  .anl-kopf .btn { flex: 1 1 100%; min-height: 50px; }
+  .anl .anl-schritte li { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 16px; }
+  .folge-karte { grid-template-columns: auto 1fr; }
+  .folge-karte nav { grid-column: 1 / -1; }
+}
+
+/* PDF */
+@page { size: A4; margin: 14mm 15mm; }
+@media print {
+  html, body { background: #fff !important; color: #14161C !important; font-size: 10.5pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body::before, .kopf, .fuss, .zurueck, .knoepfe, .sprung, .kopieren, .folge-karte nav, .nicht-teilen { display: none !important; }
+  .wrap { width: 100%; }
+  .anl-kopf, .anl-kopf.mit-cover { background: #14161C; color: #fff; padding: 20px 24px; border-radius: 12px; display: grid; grid-template-columns: 1fr 125px; column-gap: 22px; }
+  .anl-kopf > *, .anl-kopf.mit-cover > * { grid-column: 1; }
+  .anl-kopf.mit-cover > .cover { grid-column: 2; grid-row: 1 / span 6; }
+  .anl-kopf h1 { font-size: 23pt; margin: 10px 0; }
+  .anl-kopf .lead { font-size: 10.5pt; color: #D4D4D8; line-height: 1.5; }
+  .fakten { margin-top: 12px; } .fakten li { font-size: 9pt; padding: 2px 10px; }
+  .anl { padding: 0; } .anl > * { max-width: none; }
+  .anl h2 { font-size: 14pt; margin: 20px 0 8px; break-after: avoid; }
+  .anl p, .anl li, .schritt-inhalt > p, .tipp { color: #22252E !important; }
+  .anl-schritte { gap: 10px; }
+  .anl .anl-schritte li { background: #F4F5F0; border-color: #DADCD2; padding: 12px 14px; break-inside: avoid; gap: 14px; grid-template-columns: 34px minmax(0, 1fr); }
+  .anl .anl-schritte li::before { width: 32px; height: 32px; font-size: 13pt; } .schritt-inhalt { padding-top: 5px; }
+  .brauchst li, .anl .tipp { grid-template-columns: auto 1fr; gap: 12px; }
+  .bild { break-inside: avoid; margin-top: 8px; border-color: #C9CBC2; } .bild img { max-height: 215px; }
+  .fenster { max-width: 370px; background: #1A1D25; } .fenster img { max-height: none; }
+  .prompt-box { background: #fff; border-color: #14161C; break-inside: avoid; margin-top: 8px; }
+  .prompt-kopf { background: #DFFF00; color: #14161C; padding: 5px 14px; border: 0; font-weight: 600; }
+  .prompt-box .prompt { color: #14161C; font-size: 9pt; padding: 10px 14px; line-height: 1.55; }
+  .marke.gut { color: #14161C; background: #DFFF00; } .marke.schlecht { color: #9F1239; background: #FFE4E6; }
+  .tipp, .tipp.achtung { background: #FFF1F2; border-color: #FDA4AF; padding: 10px 14px; margin: 6px 0 10px; break-inside: avoid; } .tipp::before { color: #14161C; }
+  .anl .klein, .folge-karte span { color: #52525B !important; }
+  .folge-karte { margin-top: 22px; background: #14161C; color: #fff; padding: 12px 16px; break-inside: avoid; } .folge-karte span { color: #D4D4D8 !important; } .folge-karte img { width: 52px; height: 52px; }
+  .nur-pdf { display: block; margin-top: 12px; font-size: 8.5pt; }
+  a { color: #14161C; }
 }

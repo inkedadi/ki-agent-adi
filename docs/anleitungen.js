@@ -1,4 +1,4 @@
-// Suche und Filter auf der Übersicht, Kopieren-Knopf auf den Anleitungen. Alles lokal, keine Cookies, keine fremden Dienste.
+// Suche und Filter auf der Übersicht, Kopieren und Teilen auf den Anleitungen. Alles lokal, keine Cookies, keine fremden Dienste.
 const suche = document.querySelector('#suche');
 if (suche) {
   const karten = [...document.querySelectorAll('.anl-karte')];
@@ -40,3 +40,10 @@ document.querySelectorAll('.kopieren').forEach(knopf => {
     setTimeout(() => { knopf.textContent = 'Kopieren'; }, 2000);
   });
 });
+
+// Teilen nur zeigen, wo das Gerät es kann (vor allem am Handy)
+const teilen = document.querySelector('.teilen');
+if (teilen && navigator.share) {
+  teilen.hidden = false;
+  teilen.addEventListener('click', () => navigator.share({ title: document.title, url: location.href }).catch(() => {}));
+}

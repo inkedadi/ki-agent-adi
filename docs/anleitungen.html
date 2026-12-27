@@ -25,158 +25,182 @@
 
 <main>
   <div class="wrap seitenkopf">
-    <span class="status mono"><i></i> Kostenlos, ohne Anmeldung</span>
-    <h1>Anleitungen, <mark>Schritt für Schritt.</mark></h1>
-    <p class="lead">Zu jedem Reel gibt es hier die Anleitung zum Nachmachen. Such nach einem Stichwort aus dem Video oder nach dem Programm.</p>
+    <div class="kopf-marke"><span>Kostenlos</span>ohne Anmeldung</div>
+    <h1>Zum Reel <mark>die Anleitung</mark></h1>
+    <p class="lead">Gib das Wort ein, das unter dem Reel steht. Du kannst auch nach dem Programm oder dem Thema suchen.</p>
   </div>
   <div class="wrap anl-liste">
     <div class="suchzeile">
-      <label for="suche" class="mono">Stichwort oder Programm</label>
-      <input id="suche" type="search" placeholder="zum Beispiel: Widget, Foto, Video" autocomplete="off">
+      <label for="suche" class="mono">Wort, Programm oder Thema</label>
+      <input id="suche" type="search" placeholder="zum Beispiel PINGUIN" autocomplete="off">
     </div>
-    <div class="filterzeile" role="group" aria-label="Nach Programm filtern"><button type="button" class="filter" data-programm="" aria-pressed="true">Alle</button><button type="button" class="filter" data-programm="ChatGPT" aria-pressed="false">ChatGPT</button><button type="button" class="filter" data-programm="Claude" aria-pressed="false">Claude</button><button type="button" class="filter" data-programm="Claude (Opus 5.6)" aria-pressed="false">Claude (Opus 5.6)</button><button type="button" class="filter" data-programm="Claude Code" aria-pressed="false">Claude Code</button><button type="button" class="filter" data-programm="Colibri" aria-pressed="false">Colibri</button><button type="button" class="filter" data-programm="Gemini" aria-pressed="false">Gemini</button><button type="button" class="filter" data-programm="Gemini Notebook (früher NotebookLM)" aria-pressed="false">Gemini Notebook (früher NotebookLM)</button><button type="button" class="filter" data-programm="Gmail und Gemini" aria-pressed="false">Gmail und Gemini</button><button type="button" class="filter" data-programm="Google Flow" aria-pressed="false">Google Flow</button><button type="button" class="filter" data-programm="HeyGen" aria-pressed="false">HeyGen</button><button type="button" class="filter" data-programm="Higgsfield" aria-pressed="false">Higgsfield</button><button type="button" class="filter" data-programm="Higgsfield mit Nano Banana 2" aria-pressed="false">Higgsfield mit Nano Banana 2</button></div>
+    <div class="filterzeile" role="group" aria-label="Nach Programm filtern"><button type="button" class="filter" data-programm="" aria-pressed="true">Alle</button><button type="button" class="filter" data-programm="Claude" aria-pressed="false">Claude</button><button type="button" class="filter" data-programm="ChatGPT" aria-pressed="false">ChatGPT</button><button type="button" class="filter" data-programm="Gemini" aria-pressed="false">Gemini</button><button type="button" class="filter" data-programm="Google Flow" aria-pressed="false">Google Flow</button><button type="button" class="filter" data-programm="Higgsfield" aria-pressed="false">Higgsfield</button><button type="button" class="filter" data-programm="HeyGen" aria-pressed="false">HeyGen</button><button type="button" class="filter" data-programm="Colibri" aria-pressed="false">Colibri</button></div>
     <p class="treffer mono" id="treffer" aria-live="polite">24 Anleitungen</p>
     <div class="anl-raster" id="raster">
-      <a class="karte anl-karte" href="anleitung-claude-3d-builds-taschenhaken.html" data-programm="Claude" data-suche="mit claude 3d builds ein teil für den 3d-drucker entwerfen claude du beschreibst einen gegenstand, claude baut das 3d-modell, und du lässt es rechnerisch belasten. claude 3d builds 3d-druck stl belastungstest">
-        <span class="marke gut">Claude</span>
+      <a class="karte anl-karte" href="anleitung-claude-3d-builds-taschenhaken.html" data-programm="Claude" data-suche="haken mit claude 3d builds ein teil für den 3d-drucker entwerfen claude du beschreibst einen gegenstand, claude baut das 3d-modell, und du lässt es rechnerisch belasten. claude 3d builds 3d-druck stl belastungstest">
+        <img class="karte-bild" src="bilder/claude-3d-builds-taschenhaken.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Claude</span><span class="marke wort">HAKEN</span></div>
         <h3>Mit Claude 3D Builds ein Teil für den 3D-Drucker entwerfen</h3>
         <p>Du beschreibst einen Gegenstand, Claude baut das 3D-Modell, und du lässt es rechnerisch belasten.</p>
         <ul class="chips"><li>claude</li><li>3d builds</li><li>3d-druck</li><li>stl</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-claude-3d-spiel-bauen.html" data-programm="Claude" data-suche="mit claude ein 3d-spiel bauen, ohne zu programmieren claude zwei eingaben, und claude schreibt dir ein spiel für den browser. mein pinguin-spiel aus dem reel kannst du hier gleich selbst spielen. claude spiel 3d browser bauen">
-        <span class="marke gut">Claude</span>
+      <a class="karte anl-karte" href="anleitung-claude-3d-spiel-bauen.html" data-programm="Claude" data-suche="abfahrt mit claude ein 3d-spiel bauen, ohne zu programmieren claude zwei eingaben, und claude schreibt dir ein spiel für den browser. mein pinguin-spiel aus dem reel kannst du hier gleich selbst spielen. claude spiel 3d browser bauen">
+        <img class="karte-bild" src="bilder/claude-3d-spiel-bauen.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Claude</span><span class="marke wort">ABFAHRT</span></div>
         <h3>Mit Claude ein 3D-Spiel bauen, ohne zu programmieren</h3>
         <p>Zwei Eingaben, und Claude schreibt dir ein Spiel für den Browser. Mein Pinguin-Spiel aus dem Reel kannst du hier gleich selbst spielen.</p>
         <ul class="chips"><li>claude</li><li>spiel</li><li>3d</li><li>browser</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-claude-fragt-dich-aus-bevor-es-deinen-plan-umsetzt.html" data-programm="Claude Code" data-suche="claude fragt dich aus, bevor es deinen plan umsetzt claude code du lässt claude zuerst fragen zu deinem plan stellen, damit nichts wichtiges fehlt. grill-me skill claude code plan fragen plugin mattpocock">
-        <span class="marke gut">Claude Code</span>
+      <a class="karte anl-karte" href="anleitung-claude-fragt-dich-aus-bevor-es-deinen-plan-umsetzt.html" data-programm="Claude" data-suche="ausfragen claude fragt dich aus, bevor es deinen plan umsetzt claude code du lässt claude zuerst fragen zu deinem plan stellen, damit nichts wichtiges fehlt. grill-me skill claude code plan fragen plugin mattpocock">
+        <img class="karte-bild" src="bilder/claude-fragt-dich-aus-bevor-es-deinen-plan-umsetzt.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Claude Code</span><span class="marke wort">AUSFRAGEN</span></div>
         <h3>Claude fragt dich aus, bevor es deinen Plan umsetzt</h3>
         <p>Du lässt Claude zuerst Fragen zu deinem Plan stellen, damit nichts Wichtiges fehlt.</p>
         <ul class="chips"><li>grill-me</li><li>skill</li><li>claude code</li><li>plan</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-claude-pdf-fehler-finden.html" data-programm="Claude" data-suche="mit claude fehler in einer pdf finden claude claude prüft einen bericht auf widersprüche und rechenfehler und nennt dir zu jedem fehler die seite. claude pdf fehler bericht prüfen">
-        <span class="marke gut">Claude</span>
+      <a class="karte anl-karte" href="anleitung-claude-pdf-fehler-finden.html" data-programm="Claude" data-suche="pdftest mit claude fehler in einer pdf finden claude claude prüft einen bericht auf widersprüche und rechenfehler und nennt dir zu jedem fehler die seite. claude pdf fehler bericht prüfen">
+        <img class="karte-bild" src="bilder/claude-pdf-fehler-finden.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Claude</span><span class="marke wort">PDFTEST</span></div>
         <h3>Mit Claude Fehler in einer PDF finden</h3>
         <p>Claude prüft einen Bericht auf Widersprüche und Rechenfehler und nennt dir zu jedem Fehler die Seite.</p>
         <ul class="chips"><li>claude</li><li>pdf</li><li>fehler</li><li>bericht</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-claude-skills-reisekosten.html" data-programm="Claude" data-suche="mit fünf claude-skills die reisekosten abrechnen claude claude liest deine belege, füllt das formular aus und baut dazu eine excel-liste, einen brief und drei folien. claude skills excel word pdf reisekosten">
-        <span class="marke gut">Claude</span>
+      <a class="karte anl-karte" href="anleitung-claude-skills-reisekosten.html" data-programm="Claude" data-suche="belege mit fünf claude-skills die reisekosten abrechnen claude claude liest deine belege, füllt das formular aus und baut dazu eine excel-liste, einen brief und drei folien. claude skills excel word pdf reisekosten">
+        <img class="karte-bild" src="bilder/claude-skills-reisekosten.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Claude</span><span class="marke wort">BELEGE</span></div>
         <h3>Mit fünf Claude-Skills die Reisekosten abrechnen</h3>
         <p>Claude liest deine Belege, füllt das Formular aus und baut dazu eine Excel-Liste, einen Brief und drei Folien.</p>
         <ul class="chips"><li>claude</li><li>skills</li><li>excel</li><li>word</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-eigene-ki-auf-dem-laptop-starten-mit-colibri.html" data-programm="Colibri" data-suche="eigene ki auf dem laptop starten mit colibri colibri du startest ein ki-modell auf deinem eigenen windows-rechner und chattest damit im browser, ohne abo. colibri lokale ki ki offline ki ohne abo ki ohne grafikkarte github windows">
-        <span class="marke gut">Colibri</span>
+      <a class="karte anl-karte" href="anleitung-eigene-ki-auf-dem-laptop-starten-mit-colibri.html" data-programm="Colibri" data-suche="colibri eigene ki auf dem laptop starten mit colibri colibri du startest ein ki-modell auf deinem eigenen windows-rechner und chattest damit im browser, ohne abo. colibri lokale ki ki offline ki ohne abo ki ohne grafikkarte github windows">
+        <img class="karte-bild" src="bilder/eigene-ki-auf-dem-laptop-starten-mit-colibri.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Colibri</span><span class="marke wort">COLIBRI</span></div>
         <h3>Eigene KI auf dem Laptop starten mit Colibri</h3>
         <p>Du startest ein KI-Modell auf deinem eigenen Windows-Rechner und chattest damit im Browser, ohne Abo.</p>
         <ul class="chips"><li>colibri</li><li>lokale ki</li><li>ki offline</li><li>ki ohne abo</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-gmail-gemini-schalter.html" data-programm="Gmail und Gemini" data-suche="gmail: was gemini mit deinen mails machen darf gmail und gemini drei schalter in gmail legen fest, wofür google deine mails nutzen darf. hier steht, wo sie sind und was wegfällt, wenn du sie ausschaltest. gmail gemini datenschutz smarte funktionen google">
-        <span class="marke gut">Gmail und Gemini</span>
+      <a class="karte anl-karte" href="anleitung-gmail-gemini-schalter.html" data-programm="Gemini" data-suche="schalter gmail: was gemini mit deinen mails machen darf gmail und gemini drei schalter in gmail legen fest, wofür google deine mails nutzen darf. hier steht, wo sie sind und was wegfällt, wenn du sie ausschaltest. gmail gemini datenschutz smarte funktionen google">
+        <img class="karte-bild" src="bilder/gmail-gemini-schalter.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Gmail und Gemini</span><span class="marke wort">SCHALTER</span></div>
         <h3>Gmail: Was Gemini mit deinen Mails machen darf</h3>
         <p>Drei Schalter in Gmail legen fest, wofür Google deine Mails nutzen darf. Hier steht, wo sie sind und was wegfällt, wenn du sie ausschaltest.</p>
         <ul class="chips"><li>gmail</li><li>gemini</li><li>datenschutz</li><li>smarte funktionen</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-5-befehle-fuer-claude-code-gegen-aufraeumarbeit.html" data-programm="Claude Code" data-suche="5 befehle für claude code gegen aufräumarbeit claude code du nutzt fünf eingebaute befehle in claude code und musst danach weniger hinterherräumen. claude code befehle doctor goal rewind insights btw">
-        <span class="marke gut">Claude Code</span>
+      <a class="karte anl-karte" href="anleitung-5-befehle-fuer-claude-code-gegen-aufraeumarbeit.html" data-programm="Claude" data-suche="befehle 5 befehle für claude code gegen aufräumarbeit claude code du nutzt fünf eingebaute befehle in claude code und musst danach weniger hinterherräumen. claude code befehle doctor goal rewind insights btw">
+        <img class="karte-bild" src="bilder/5-befehle-fuer-claude-code-gegen-aufraeumarbeit.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Claude Code</span><span class="marke wort">BEFEHLE</span></div>
         <h3>5 Befehle für Claude Code gegen Aufräumarbeit</h3>
         <p>Du nutzt fünf eingebaute Befehle in Claude Code und musst danach weniger hinterherräumen.</p>
         <ul class="chips"><li>claude code</li><li>befehle</li><li>doctor</li><li>goal</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-claude-code-stop-hook-einrichten.html" data-programm="Claude Code" data-suche="claude code hört erst auf, wenn deine prüfung besteht claude code du richtest eine prüfung ein, die claude bestehen muss, bevor es aufhört. claude code stop-hook hooks prüfung vorlage">
-        <span class="marke gut">Claude Code</span>
+      <a class="karte anl-karte" href="anleitung-claude-code-stop-hook-einrichten.html" data-programm="Claude" data-suche="stophook claude code hört erst auf, wenn deine prüfung besteht claude code du richtest eine prüfung ein, die claude bestehen muss, bevor es aufhört. claude code stop-hook hooks prüfung vorlage">
+        <img class="karte-bild" src="bilder/claude-code-stop-hook-einrichten.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Claude Code</span><span class="marke wort">STOPHOOK</span></div>
         <h3>Claude Code hört erst auf, wenn deine Prüfung besteht</h3>
         <p>Du richtest eine Prüfung ein, die Claude bestehen muss, bevor es aufhört.</p>
         <ul class="chips"><li>claude code</li><li>stop-hook</li><li>hooks</li><li>prüfung</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-fuenf-claude-skills-ausprobieren-und-sicher-einbau.html" data-programm="Claude" data-suche="fünf claude-skills ausprobieren und sicher einbauen claude du baust fünf skills in claude ein und holst damit mehr aus ihm heraus. claude skills find skills grill me agent browser hyperframes frontend design">
-        <span class="marke gut">Claude</span>
+      <a class="karte anl-karte" href="anleitung-fuenf-claude-skills-ausprobieren-und-sicher-einbau.html" data-programm="Claude" data-suche="skills fünf claude-skills ausprobieren und sicher einbauen claude du baust fünf skills in claude ein und holst damit mehr aus ihm heraus. claude skills find skills grill me agent browser hyperframes frontend design">
+        <img class="karte-bild" src="bilder/fuenf-claude-skills-ausprobieren-und-sicher-einbau.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Claude</span><span class="marke wort">SKILLS</span></div>
         <h3>Fünf Claude-Skills ausprobieren und sicher einbauen</h3>
         <p>Du baust fünf Skills in Claude ein und holst damit mehr aus ihm heraus.</p>
         <ul class="chips"><li>claude</li><li>skills</li><li>find skills</li><li>grill me</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-claude-opus-5-6-grafik-besser-machen-mit-einem-sat.html" data-programm="Claude (Opus 5.6)" data-suche="claude opus 5.6: grafik besser machen mit einem satz claude (opus 5.6) du holst aus claude opus 5.6 schönere grafiken und vollständigere antworten heraus, indem du zwei kurze zusätze an deinen auftrag hängst. claude opus 5.6 grafik 3d-szene prompt neuerungen make visuals look better">
-        <span class="marke gut">Claude (Opus 5.6)</span>
+      <a class="karte anl-karte" href="anleitung-claude-opus-5-6-grafik-besser-machen-mit-einem-sat.html" data-programm="Claude" data-suche="grafik claude opus 5.6: grafik besser machen mit einem satz claude (opus 5.6) du holst aus claude opus 5.6 schönere grafiken und vollständigere antworten heraus, indem du zwei kurze zusätze an deinen auftrag hängst. claude opus 5.6 grafik 3d-szene prompt neuerungen make visuals look better">
+        <img class="karte-bild" src="bilder/claude-opus-5-6-grafik-besser-machen-mit-einem-sat.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Claude (Opus 5.6)</span><span class="marke wort">GRAFIK</span></div>
         <h3>Claude Opus 5.6: Grafik besser machen mit einem Satz</h3>
         <p>Du holst aus Claude Opus 5.6 schönere Grafiken und vollständigere Antworten heraus, indem du zwei kurze Zusätze an deinen Auftrag hängst.</p>
         <ul class="chips"><li>claude</li><li>opus 5.6</li><li>grafik</li><li>3d-szene</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-gratis-claude-im-test-angebot-und-rechnung-pruefen.html" data-programm="Claude" data-suche="gratis-claude im test: angebot und rechnung prüfen lassen claude du lässt das kostenlose claude ein angebot auf fehler prüfen und merkst selbst, ob du dafür ein bezahl-abo brauchst. claude gratis sonnet opus modellvergleich angebot prüfen kontoauszug rechenfehler">
-        <span class="marke gut">Claude</span>
+      <a class="karte anl-karte" href="anleitung-gratis-claude-im-test-angebot-und-rechnung-pruefen.html" data-programm="Claude" data-suche="modelltest gratis-claude im test: angebot und rechnung prüfen lassen claude du lässt das kostenlose claude ein angebot auf fehler prüfen und merkst selbst, ob du dafür ein bezahl-abo brauchst. claude gratis sonnet opus modellvergleich angebot prüfen kontoauszug rechenfehler">
+        <img class="karte-bild" src="bilder/gratis-claude-im-test-angebot-und-rechnung-pruefen.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Claude</span><span class="marke wort">MODELLTEST</span></div>
         <h3>Gratis-Claude im Test: Angebot und Rechnung prüfen lassen</h3>
         <p>Du lässt das kostenlose Claude ein Angebot auf Fehler prüfen und merkst selbst, ob du dafür ein Bezahl-Abo brauchst.</p>
         <ul class="chips"><li>claude gratis</li><li>sonnet</li><li>opus</li><li>modellvergleich</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-bewerbung-excel-amtsbrief-drei-prompts-zum-kopiere.html" data-programm="ChatGPT" data-suche="bewerbung, excel, amtsbrief: drei prompts zum kopieren chatgpt drei fertige texte für chatgpt, mit denen du bewerbung, kaputte formel und behördenbrief schneller vom tisch kriegst. chatgpt bewerbung excel formel amtsbrief prompt">
-        <span class="marke gut">ChatGPT</span>
+      <a class="karte anl-karte" href="anleitung-bewerbung-excel-amtsbrief-drei-prompts-zum-kopiere.html" data-programm="ChatGPT" data-suche="klammer bewerbung, excel, amtsbrief: drei prompts zum kopieren chatgpt drei fertige texte für chatgpt, mit denen du bewerbung, kaputte formel und behördenbrief schneller vom tisch kriegst. chatgpt bewerbung excel formel amtsbrief prompt">
+        
+        <div class="karte-kopf"><span class="marke gut">ChatGPT</span><span class="marke wort">KLAMMER</span></div>
         <h3>Bewerbung, Excel, Amtsbrief: drei Prompts zum Kopieren</h3>
         <p>Drei fertige Texte für ChatGPT, mit denen du Bewerbung, kaputte Formel und Behördenbrief schneller vom Tisch kriegst.</p>
         <ul class="chips"><li>chatgpt</li><li>bewerbung</li><li>excel</li><li>formel</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-ki-film-mit-eigenen-figuren-in-higgsfield-drehen.html" data-programm="Higgsfield" data-suche="ki-film mit eigenen figuren in higgsfield drehen higgsfield so drehst du mit higgsfield eine kurze szene, in der deine figuren gleich aussehen und sprechen. higgsfield muse video ki film ki video figurenblatt drehbuch prompt">
-        <span class="marke gut">Higgsfield</span>
+      <a class="karte anl-karte" href="anleitung-ki-film-mit-eigenen-figuren-in-higgsfield-drehen.html" data-programm="Higgsfield" data-suche="drehbuch ki-film mit eigenen figuren in higgsfield drehen higgsfield so drehst du mit higgsfield eine kurze szene, in der deine figuren gleich aussehen und sprechen. higgsfield muse video ki film ki video figurenblatt drehbuch prompt">
+        
+        <div class="karte-kopf"><span class="marke gut">Higgsfield</span><span class="marke wort">DREHBUCH</span></div>
         <h3>KI-Film mit eigenen Figuren in Higgsfield drehen</h3>
         <p>So drehst du mit Higgsfield eine kurze Szene, in der deine Figuren gleich aussehen und sprechen.</p>
         <ul class="chips"><li>higgsfield</li><li>muse video</li><li>ki film</li><li>ki video</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-aus-deinem-foto-wird-eine-filmszene-in-google-flow.html" data-programm="Google Flow" data-suche="aus deinem foto wird eine filmszene in google flow google flow du machst aus einem eigenen foto und einem text eine kurze filmszene, ohne zu filmen. google flow foto zu video filmszene bildelemente ki video prompt">
-        <span class="marke gut">Google Flow</span>
+      <a class="karte anl-karte" href="anleitung-aus-deinem-foto-wird-eine-filmszene-in-google-flow.html" data-programm="Google Flow" data-suche="filmszene aus deinem foto wird eine filmszene in google flow google flow du machst aus einem eigenen foto und einem text eine kurze filmszene, ohne zu filmen. google flow foto zu video filmszene bildelemente ki video prompt">
+        <img class="karte-bild" src="bilder/aus-deinem-foto-wird-eine-filmszene-in-google-flow.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Google Flow</span><span class="marke wort">FILMSZENE</span></div>
         <h3>Aus deinem Foto wird eine Filmszene in Google Flow</h3>
         <p>Du machst aus einem eigenen Foto und einem Text eine kurze Filmszene, ohne zu filmen.</p>
         <ul class="chips"><li>google flow</li><li>foto zu video</li><li>filmszene</li><li>bildelemente</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-chatgpt-gedaechtnis-in-claude-uebernehmen.html" data-programm="Claude" data-suche="chatgpt-gedächtnis in claude übernehmen claude du nimmst das, was chatgpt über dich gespeichert hat, mit zu claude und musst dich nicht neu vorstellen. chatgpt claude gedächtnis importieren wechseln erinnerungen umzug">
-        <span class="marke gut">Claude</span>
+      <a class="karte anl-karte" href="anleitung-chatgpt-gedaechtnis-in-claude-uebernehmen.html" data-programm="Claude" data-suche="wechsel chatgpt-gedächtnis in claude übernehmen claude du nimmst das, was chatgpt über dich gespeichert hat, mit zu claude und musst dich nicht neu vorstellen. chatgpt claude gedächtnis importieren wechseln erinnerungen umzug">
+        <img class="karte-bild" src="bilder/chatgpt-gedaechtnis-in-claude-uebernehmen.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Claude</span><span class="marke wort">WECHSEL</span></div>
         <h3>ChatGPT-Gedächtnis in Claude übernehmen</h3>
         <p>Du nimmst das, was ChatGPT über dich gespeichert hat, mit zu Claude und musst dich nicht neu vorstellen.</p>
         <ul class="chips"><li>chatgpt</li><li>claude</li><li>gedächtnis</li><li>importieren</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-groesse-im-ki-bild-testen-bevor-du-einen-film-mach.html" data-programm="Higgsfield" data-suche="größe im ki-bild testen, bevor du einen film machst higgsfield du prüfst mit einem testbild, ob die ki die größe richtig versteht, bevor du geld für einen ganzen film ausgibst. higgsfield nano banana 2 ki bild größe prompt vergleich">
-        <span class="marke gut">Higgsfield</span>
+      <a class="karte anl-karte" href="anleitung-groesse-im-ki-bild-testen-bevor-du-einen-film-mach.html" data-programm="Higgsfield" data-suche="pinguin größe im ki-bild testen, bevor du einen film machst higgsfield du prüfst mit einem testbild, ob die ki die größe richtig versteht, bevor du geld für einen ganzen film ausgibst. higgsfield nano banana 2 ki bild größe prompt vergleich">
+        <img class="karte-bild" src="bilder/groesse-im-ki-bild-testen-bevor-du-einen-film-mach.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Higgsfield</span><span class="marke wort">PINGUIN</span></div>
         <h3>Größe im KI-Bild testen, bevor du einen Film machst</h3>
         <p>Du prüfst mit einem Testbild, ob die KI die Größe richtig versteht, bevor du Geld für einen ganzen Film ausgibst.</p>
         <ul class="chips"><li>higgsfield</li><li>nano banana 2</li><li>ki bild</li><li>größe</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-teste-die-groesse-mit-einem-bild-bevor-du-ein-vide.html" data-programm="Higgsfield mit Nano Banana 2" data-suche="teste die größe mit einem bild, bevor du ein video machst higgsfield mit nano banana 2 du prüfst mit einem einzelnen bild, ob die ki die größe richtig versteht, bevor du ein ganzes video erzeugst. ki bild größe vergleich prompt higgsfield nano banana 2 video vorbereiten">
-        <span class="marke gut">Higgsfield mit Nano Banana 2</span>
+      <a class="karte anl-karte" href="anleitung-teste-die-groesse-mit-einem-bild-bevor-du-ein-vide.html" data-programm="Higgsfield" data-suche="groesse teste die größe mit einem bild, bevor du ein video machst higgsfield mit nano banana 2 du prüfst mit einem einzelnen bild, ob die ki die größe richtig versteht, bevor du ein ganzes video erzeugst. ki bild größe vergleich prompt higgsfield nano banana 2 video vorbereiten">
+        
+        <div class="karte-kopf"><span class="marke gut">Higgsfield mit Nano Banana 2</span><span class="marke wort">GROESSE</span></div>
         <h3>Teste die Größe mit einem Bild, bevor du ein Video machst</h3>
         <p>Du prüfst mit einem einzelnen Bild, ob die KI die Größe richtig versteht, bevor du ein ganzes Video erzeugst.</p>
         <ul class="chips"><li>ki bild</li><li>größe</li><li>vergleich</li><li>prompt</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-lernkarten-und-quiz-aus-deiner-mitschrift-bauen.html" data-programm="Gemini Notebook (früher NotebookLM)" data-suche="lernkarten und quiz aus deiner mitschrift bauen gemini notebook (früher notebooklm) du machst aus deiner eigenen mitschrift lernkarten und ein quiz, ohne eine karte selbst abzutippen. lernkarten karteikarten quiz mitschrift gemini notebook notebooklm lernen">
-        <span class="marke gut">Gemini Notebook (früher NotebookLM)</span>
+      <a class="karte anl-karte" href="anleitung-lernkarten-und-quiz-aus-deiner-mitschrift-bauen.html" data-programm="Gemini" data-suche="lernkarten lernkarten und quiz aus deiner mitschrift bauen gemini notebook (früher notebooklm) du machst aus deiner eigenen mitschrift lernkarten und ein quiz, ohne eine karte selbst abzutippen. lernkarten karteikarten quiz mitschrift gemini notebook notebooklm lernen">
+        <img class="karte-bild" src="bilder/lernkarten-und-quiz-aus-deiner-mitschrift-bauen.jpg" alt="" loading="lazy">
+        <div class="karte-kopf"><span class="marke gut">Gemini Notebook (früher NotebookLM)</span><span class="marke wort">LERNKARTEN</span></div>
         <h3>Lernkarten und Quiz aus deiner Mitschrift bauen</h3>
         <p>Du machst aus deiner eigenen Mitschrift Lernkarten und ein Quiz, ohne eine Karte selbst abzutippen.</p>
         <ul class="chips"><li>lernkarten</li><li>karteikarten</li><li>quiz</li><li>mitschrift</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-rechnung-vergleichen.html" data-programm="Claude" data-suche="angebot und rechnung mit claude vergleichen claude zwei fotos, eine frage: claude zeigt dir, wo die rechnung vom angebot abweicht. claude rechnung angebot vergleichen foto skill">
-        <span class="marke gut">Claude</span>
+      <a class="karte anl-karte" href="anleitung-rechnung-vergleichen.html" data-programm="Claude" data-suche=" angebot und rechnung mit claude vergleichen claude zwei fotos, eine frage: claude zeigt dir, wo die rechnung vom angebot abweicht. claude rechnung angebot vergleichen foto skill">
+        
+        <div class="karte-kopf"><span class="marke gut">Claude</span></div>
         <h3>Angebot und Rechnung mit Claude vergleichen</h3>
         <p>Zwei Fotos, eine Frage: Claude zeigt dir, wo die Rechnung vom Angebot abweicht.</p>
         <ul class="chips"><li>claude</li><li>rechnung</li><li>angebot</li><li>vergleichen</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-chatgpt-erst-nachfragen-lassen.html" data-programm="ChatGPT" data-suche="chatgpt erst nachfragen lassen: ein satz im prompt chatgpt du hängst einen satz an deine bitte, und chatgpt fragt erst nach, statt zu raten. chatgpt rückfragen nachfragen prompt feier mail kontext">
-        <span class="marke gut">ChatGPT</span>
+      <a class="karte anl-karte" href="anleitung-chatgpt-erst-nachfragen-lassen.html" data-programm="ChatGPT" data-suche=" chatgpt erst nachfragen lassen: ein satz im prompt chatgpt du hängst einen satz an deine bitte, und chatgpt fragt erst nach, statt zu raten. chatgpt rückfragen nachfragen prompt feier mail kontext">
+        
+        <div class="karte-kopf"><span class="marke gut">ChatGPT</span></div>
         <h3>ChatGPT erst nachfragen lassen: ein Satz im Prompt</h3>
         <p>Du hängst einen Satz an deine Bitte, und ChatGPT fragt erst nach, statt zu raten.</p>
         <ul class="chips"><li>chatgpt</li><li>rückfragen</li><li>nachfragen</li><li>prompt</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-pinguin-im-kuehlschrank.html" data-programm="HeyGen" data-suche="so entstand der pinguin im kühlschrank heygen ein 12-sekunden-clip, komplett von ki erzeugt. hier steht der prompt, mit dem er entstanden ist. ki-video pinguin kühlschrank seedance prompt szene ki-kino">
-        <span class="marke gut">HeyGen</span>
+      <a class="karte anl-karte" href="anleitung-pinguin-im-kuehlschrank.html" data-programm="HeyGen" data-suche=" so entstand der pinguin im kühlschrank heygen ein 12-sekunden-clip, komplett von ki erzeugt. hier steht der prompt, mit dem er entstanden ist. ki-video pinguin kühlschrank seedance prompt szene ki-kino">
+        
+        <div class="karte-kopf"><span class="marke gut">HeyGen</span></div>
         <h3>So entstand der Pinguin im Kühlschrank</h3>
         <p>Ein 12-Sekunden-Clip, komplett von KI erzeugt. Hier steht der Prompt, mit dem er entstanden ist.</p>
         <ul class="chips"><li>ki-video</li><li>pinguin</li><li>kühlschrank</li><li>seedance</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-claude-widget-startbildschirm.html" data-programm="Claude" data-suche="ein widget für deinen startbildschirm, gebaut von claude claude du schreibst einen satz, claude baut daraus ein widget für dein handy. widget startbildschirm countdown handy iphone android">
-        <span class="marke gut">Claude</span>
+      <a class="karte anl-karte" href="anleitung-claude-widget-startbildschirm.html" data-programm="Claude" data-suche=" ein widget für deinen startbildschirm, gebaut von claude claude du schreibst einen satz, claude baut daraus ein widget für dein handy. widget startbildschirm countdown handy iphone android">
+        
+        <div class="karte-kopf"><span class="marke gut">Claude</span></div>
         <h3>Ein Widget für deinen Startbildschirm, gebaut von Claude</h3>
         <p>Du schreibst einen Satz, Claude baut daraus ein Widget für dein Handy.</p>
         <ul class="chips"><li>widget</li><li>startbildschirm</li><li>countdown</li><li>handy</li></ul>
       </a>
-      <a class="karte anl-karte" href="anleitung-gemini-foto-detail-aendern.html" data-programm="Gemini" data-suche="nur ein detail im foto ändern, der rest bleibt gemini du färbst zum beispiel nur das sofa um, und der rest des fotos bleibt stehen. foto bild bearbeiten sofa nano banana objekt farbe">
-        <span class="marke gut">Gemini</span>
+      <a class="karte anl-karte" href="anleitung-gemini-foto-detail-aendern.html" data-programm="Gemini" data-suche=" nur ein detail im foto ändern, der rest bleibt gemini du färbst zum beispiel nur das sofa um, und der rest des fotos bleibt stehen. foto bild bearbeiten sofa nano banana objekt farbe">
+        
+        <div class="karte-kopf"><span class="marke gut">Gemini</span></div>
         <h3>Nur ein Detail im Foto ändern, der Rest bleibt</h3>
         <p>Du färbst zum Beispiel nur das Sofa um, und der Rest des Fotos bleibt stehen.</p>
         <ul class="chips"><li>foto</li><li>bild</li><li>bearbeiten</li><li>sofa</li></ul>
@@ -212,7 +236,6 @@
   </div>
 </footer>
 
-<script src="matrix.js"></script>
 <script src="script.js"></script>
 <script src="anleitungen.js"></script>
 </body>

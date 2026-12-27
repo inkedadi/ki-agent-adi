@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mit Claude Fehler in einer PDF finden – KI-Agent Adi</title>
 <meta name="description" content="Claude prüft einen Bericht auf Widersprüche und Rechenfehler und nennt dir zu jedem Fehler die Seite.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mit Claude Fehler in einer PDF finden">
+<meta property="og:description" content="Claude prüft einen Bericht auf Widersprüche und Rechenfehler und nennt dir zu jedem Fehler die Seite.">
+<meta property="og:image" content="https://inkedadi.github.io/ki-agent-adi/bilder/claude-pdf-fehler-finden.jpg">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="anleitungen.css">
@@ -24,37 +28,49 @@
 </header>
 
 <main>
-  <div class="wrap seitenkopf anl-kopf">
+  <div class="wrap anl-kopf mit-cover">
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
-    <span class="status mono"><i></i> Claude · Stand 27. Dezember 2026</span>
+    <figure class="cover"><img src="bilder/claude-pdf-fehler-finden.jpg" alt="Titelbild des Reels"></figure>
+    <div class="kopf-marke"><span>Anleitung</span>Claude</div>
     <h1>Mit Claude Fehler in einer PDF finden</h1>
     <p class="lead">Claude prüft einen Bericht auf Widersprüche und Rechenfehler und nennt dir zu jedem Fehler die Seite.</p>
+    <ul class="fakten"><li>4 Schritte</li><li>kostenlos</li><li>Stand 27. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-claude-pdf-fehler-finden.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
   </div>
   <div class="wrap anl">
     
-    <h2>Das kommt am Ende heraus</h2>
+    <section><h2>Das kommt am Ende heraus</h2>
     <p>Eine Liste mit Seitenzahlen und kurzer Rechnung. Mein Testbericht mit fünf versteckten Fehlern liegt als ZIP dabei.</p>
-    <h2>Das brauchst du</h2>
-    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein Konto bei Claude. Getestet habe ich mit Opus 5.6 und Sonnet 5.6 im bezahlten Tarif, der kostenlose ist nicht getestet</span></li></ul>
-    <h2>Schritt für Schritt</h2>
-    <ol class="projekt-schritte anl-schritte"><li>Öffne claude.ai und lade die PDF über das Plus im Eingabefeld hoch. Zum Üben nimm den Testbericht.</li><li>Füg den Prompt unten ein und schick ihn ab.</li><li>Schlag jede genannte Seite selbst nach. Beim Testbericht müssen es die Seiten 4, 7, 10 und 11 sein, auf Seite 10 stecken zwei Fehler.</li><li>Widersprechen sich zwei Angaben, weiß Claude nicht, welche stimmt. Das klärst du mit dem, der den Bericht geschrieben hat.</li></ol>
-    <h2>Dein Prompt</h2>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein Konto bei Claude. Getestet habe ich mit Opus 5.6 und Sonnet 5.6 im bezahlten Tarif, der kostenlose ist nicht getestet</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne claude.ai und lade die PDF über das Plus im Eingabefeld hoch. Zum Üben nimm den Testbericht.</p></div></li><li><div class="schritt-inhalt"><p>Füg den Prompt unten ein und schick ihn ab.</p></div></li><li><div class="schritt-inhalt"><p>Schlag jede genannte Seite selbst nach. Beim Testbericht müssen es die Seiten 4, 7, 10 und 11 sein, auf Seite 10 stecken zwei Fehler.</p></div></li><li><div class="schritt-inhalt"><p>Widersprechen sich zwei Angaben, weiß Claude nicht, welche stimmt. Das klärst du mit dem, der den Bericht geschrieben hat.</p></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
     <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Prüfe diesen Bericht auf Widersprüche und Rechenfehler. Nenne jeden Fehler mit Seitenzahl und rechne kurz vor.</pre>
-      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
     </div>
-    <p class="klein">Mit diesem Prompt hat Claude Opus 5.6 in meinem Test alle fünf Fehler gefunden. Für eigene Berichte kannst du ihn unverändert übernehmen.</p>
+    <p class="klein">Mit diesem Prompt hat Claude Opus 5.6 in meinem Test alle fünf Fehler gefunden. Für eigene Berichte kannst du ihn unverändert übernehmen.</p></section>
     
-    <h2>Häufiger Fehler</h2>
-    <p class="tipp achtung">Viele laden sehr lange Dateien hoch und fragen nach Diagrammen. Über 100 Seiten liest Claude nur noch den Text.</p>
-    <h2>Gut zu wissen</h2><ul class="liste"><li>Lade keine vertraulichen Unterlagen hoch, wenn du es nicht darfst. Frag im Betrieb vorher nach.</li><li>Mein Test war ein kleiner, sauber geschriebener Bericht. Bei Scans oder langen Dokumenten kann Claude etwas übersehen.</li><li>Der Verein und alle Zahlen im Testbericht sind erfunden.</li></ul>
-    <h2>Quellen</h2>
-    <ul class="liste"><li><a href="https://inkedadi.github.io/ki-agent-adi/testbericht-mit-fuenf-fehlern.zip" target="_blank" rel="noopener">Testbericht herunterladen (ZIP mit PDF und Lösung)</a></li><li><a href="https://support.claude.com/en/articles/8241126-uploading-files-to-claude" target="_blank" rel="noopener">Anthropic: Dateien in Claude hochladen</a></li></ul>
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Viele laden sehr lange Dateien hoch und fragen nach Diagrammen. Über 100 Seiten liest Claude nur noch den Text.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Lade keine vertraulichen Unterlagen hoch, wenn du es nicht darfst. Frag im Betrieb vorher nach.</li><li>Mein Test war ein kleiner, sauber geschriebener Bericht. Bei Scans oder langen Dokumenten kann Claude etwas übersehen.</li><li>Der Verein und alle Zahlen im Testbericht sind erfunden.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://inkedadi.github.io/ki-agent-adi/testbericht-mit-fuenf-fehlern.zip" target="_blank" rel="noopener">Testbericht herunterladen (ZIP mit PDF und Lösung)</a></li><li><a href="https://support.claude.com/en/articles/8241126-uploading-files-to-claude" target="_blank" rel="noopener">Anthropic: Dateien in Claude hochladen</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
     <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
-    <p class="folgen">Neue Anleitungen folgen auf
-  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
-  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
-  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-claude-pdf-fehler-finden.html">https://inkedadi.github.io/ki-agent-adi/anleitung-claude-pdf-fehler-finden.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
   </div>
 </main>
 
@@ -80,7 +96,6 @@
   </div>
 </footer>
 
-<script src="matrix.js"></script>
 <script src="script.js"></script>
 <script src="anleitungen.js"></script>
 </body>

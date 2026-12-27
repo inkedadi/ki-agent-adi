@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eigene KI auf dem Laptop starten mit Colibri – KI-Agent Adi</title>
 <meta name="description" content="Du startest ein KI-Modell auf deinem eigenen Windows-Rechner und chattest damit im Browser, ohne Abo.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Eigene KI auf dem Laptop starten mit Colibri">
+<meta property="og:description" content="Du startest ein KI-Modell auf deinem eigenen Windows-Rechner und chattest damit im Browser, ohne Abo.">
+<meta property="og:image" content="https://inkedadi.github.io/ki-agent-adi/bilder/eigene-ki-auf-dem-laptop-starten-mit-colibri.jpg">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="anleitungen.css">
@@ -24,37 +28,49 @@
 </header>
 
 <main>
-  <div class="wrap seitenkopf anl-kopf">
+  <div class="wrap anl-kopf mit-cover">
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
-    <span class="status mono"><i></i> Colibri · Stand 27. Dezember 2026</span>
+    <figure class="cover"><img src="bilder/eigene-ki-auf-dem-laptop-starten-mit-colibri.jpg" alt="Titelbild des Reels"></figure>
+    <div class="kopf-marke"><span>Anleitung</span>Colibri</div>
     <h1>Eigene KI auf dem Laptop starten mit Colibri</h1>
     <p class="lead">Du startest ein KI-Modell auf deinem eigenen Windows-Rechner und chattest damit im Browser, ohne Abo.</p>
+    <ul class="fakten"><li>4 Schritte</li><li>kostenlos</li><li>Stand 27. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-eigene-ki-auf-dem-laptop-starten-mit-colibri.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
   </div>
   <div class="wrap anl">
     
-    <h2>Das kommt am Ende heraus</h2>
+    <section><h2>Das kommt am Ende heraus</h2>
     <p>Colibri läuft auf deinem Rechner und schlägt dir ein Modell vor, das zu deiner Hardware passt. Du chattest im Browser, gerechnet wird bei dir zu Hause.</p>
-    <h2>Das brauchst du</h2>
-    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Einen Windows-Rechner mit mindestens 8 GB Arbeitsspeicher</span></li><li><span class="marke gut">kostenlos</span><span>Rund 22 GB freien Speicherplatz auf der Festplatte</span></li><li><span class="marke gut">kostenlos</span><span>Einen Browser und eine Internetverbindung für den Download</span></li><li><span class="marke gut">kostenlos</span><span>Colibri selbst (offenes Programm, Lizenz Apache 2.0)</span></li></ul>
-    <h2>Schritt für Schritt</h2>
-    <ol class="projekt-schritte anl-schritte"><li>Öffne im Browser die Seite github.com/JustVugg/colibri. Das ist die Originalseite des Projekts.</li><li>Klicke auf Code und dann auf Download ZIP. Entpacke die Datei danach.</li><li>Klicke doppelt auf START-HERE.bat. Die Einrichtung misst deinen Rechner und schlägt ein Modell vor.</li><li>Übernimm den Vorschlag mit Enter. Dann öffnet sich der Chat im Browser und du kannst loslegen.</li></ol>
-    <h2>Dein Prompt</h2>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Einen Windows-Rechner mit mindestens 8 GB Arbeitsspeicher</span></li><li><span class="marke gut">kostenlos</span><span>Rund 22 GB freien Speicherplatz auf der Festplatte</span></li><li><span class="marke gut">kostenlos</span><span>Einen Browser und eine Internetverbindung für den Download</span></li><li><span class="marke gut">kostenlos</span><span>Colibri selbst (offenes Programm, Lizenz Apache 2.0)</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne im Browser die Seite github.com/JustVugg/colibri. Das ist die Originalseite des Projekts.</p></div></li><li><div class="schritt-inhalt"><p>Klicke auf Code und dann auf Download ZIP. Entpacke die Datei danach.</p></div></li><li><div class="schritt-inhalt"><p>Klicke doppelt auf START-HERE.bat. Die Einrichtung misst deinen Rechner und schlägt ein Modell vor.</p></div></li><li><div class="schritt-inhalt"><p>Übernimm den Vorschlag mit Enter. Dann öffnet sich der Chat im Browser und du kannst loslegen.</p></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
     <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Ich möchte das kostenlose Programm Colibri auf meinem Windows-Rechner ausprobieren. Es empfiehlt mindestens 8 GB Arbeitsspeicher und 22 GB freien Platz. Stell mir nacheinander kurze Fragen zu meinem Rechner, zum Beispiel zu Arbeitsspeicher und freiem Speicherplatz. Sag mir danach in einfachen Worten, ob mein Rechner dafür reicht und ob ich eher ein kleines Modell nehmen sollte. Erkläre jedes Fachwort in einem Satz.</pre>
-      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
     </div>
-    <p class="klein">Du kannst den Prompt an Claude oder ein anderes Chat-Programm geben und am Ende deine eigenen Rechnerdaten ergänzen.</p>
+    <p class="klein">Du kannst den Prompt an Claude oder ein anderes Chat-Programm geben und am Ende deine eigenen Rechnerdaten ergänzen.</p></section>
     
-    <h2>Häufiger Fehler</h2>
-    <p class="tipp achtung">Das große Modell GLM-5.2 hat 429 GB und läuft auf einem Laptop mit 25 GB Arbeitsspeicher sehr langsam: 0,05 bis 0,1 Tokens pro Sekunde, also 10 bis 20 Sekunden für ein Wortstück. Nimm lieber ein kleines Modell, das die Einrichtung vorschlägt.</p>
-    <h2>Gut zu wissen</h2><ul class="liste"><li>Ein Beispiel für ein kleines Modell ist Ternary-Bonsai-2-9B mit 2,6 GB. Laut Projekt schafft es 21 bis 23 Tokens pro Sekunde ohne Grafikkarte, gemessen auf dem Testrechner des Projekts. Dein Rechner kann langsamer sein.</li><li>Colibri ist fremde Software. Lade sie nur von der Originalseite des Projekts.</li><li>Alle Zahlen stammen aus der Projektbeschreibung, Stand 26.12.2026, und wurden nicht selbst gemessen.</li></ul>
-    <h2>Quellen</h2>
-    <ul class="liste"><li><a href="https://github.com/JustVugg/colibri" target="_blank" rel="noopener">Colibri auf GitHub</a></li><li><a href="https://github.com/JustVugg/colibri/blob/main/README.de.md" target="_blank" rel="noopener">Colibri README (Deutsch)</a></li></ul>
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Das große Modell GLM-5.2 hat 429 GB und läuft auf einem Laptop mit 25 GB Arbeitsspeicher sehr langsam: 0,05 bis 0,1 Tokens pro Sekunde, also 10 bis 20 Sekunden für ein Wortstück. Nimm lieber ein kleines Modell, das die Einrichtung vorschlägt.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Ein Beispiel für ein kleines Modell ist Ternary-Bonsai-2-9B mit 2,6 GB. Laut Projekt schafft es 21 bis 23 Tokens pro Sekunde ohne Grafikkarte, gemessen auf dem Testrechner des Projekts. Dein Rechner kann langsamer sein.</li><li>Colibri ist fremde Software. Lade sie nur von der Originalseite des Projekts.</li><li>Alle Zahlen stammen aus der Projektbeschreibung, Stand 26.12.2026, und wurden nicht selbst gemessen.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://github.com/JustVugg/colibri" target="_blank" rel="noopener">Colibri auf GitHub</a></li><li><a href="https://github.com/JustVugg/colibri/blob/main/README.de.md" target="_blank" rel="noopener">Colibri README (Deutsch)</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
     <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
-    <p class="folgen">Neue Anleitungen folgen auf
-  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
-  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
-  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-eigene-ki-auf-dem-laptop-starten-mit-colibri.html">https://inkedadi.github.io/ki-agent-adi/anleitung-eigene-ki-auf-dem-laptop-starten-mit-colibri.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
   </div>
 </main>
 
@@ -80,7 +96,6 @@
   </div>
 </footer>
 
-<script src="matrix.js"></script>
 <script src="script.js"></script>
 <script src="anleitungen.js"></script>
 </body>

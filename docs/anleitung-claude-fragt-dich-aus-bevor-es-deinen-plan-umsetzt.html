@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude fragt dich aus, bevor es deinen Plan umsetzt – KI-Agent Adi</title>
 <meta name="description" content="Du lässt Claude zuerst Fragen zu deinem Plan stellen, damit nichts Wichtiges fehlt.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude fragt dich aus, bevor es deinen Plan umsetzt">
+<meta property="og:description" content="Du lässt Claude zuerst Fragen zu deinem Plan stellen, damit nichts Wichtiges fehlt.">
+<meta property="og:image" content="https://inkedadi.github.io/ki-agent-adi/bilder/claude-fragt-dich-aus-bevor-es-deinen-plan-umsetzt.jpg">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="anleitungen.css">
@@ -24,37 +28,49 @@
 </header>
 
 <main>
-  <div class="wrap seitenkopf anl-kopf">
+  <div class="wrap anl-kopf mit-cover">
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
-    <span class="status mono"><i></i> Claude Code · Stand 27. Dezember 2026</span>
+    <figure class="cover"><img src="bilder/claude-fragt-dich-aus-bevor-es-deinen-plan-umsetzt.jpg" alt="Titelbild des Reels"></figure>
+    <div class="kopf-marke"><span>Anleitung</span>Claude Code</div>
     <h1>Claude fragt dich aus, bevor es deinen Plan umsetzt</h1>
     <p class="lead">Du lässt Claude zuerst Fragen zu deinem Plan stellen, damit nichts Wichtiges fehlt.</p>
+    <ul class="fakten"><li>5 Schritte</li><li>teils bezahlt</li><li>Stand 27. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-claude-fragt-dich-aus-bevor-es-deinen-plan-umsetzt.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
   </div>
   <div class="wrap anl">
     
-    <h2>Das kommt am Ende heraus</h2>
+    <section><h2>Das kommt am Ende heraus</h2>
     <p>Am Ende hast du einen zusammengefassten Plan. Claude fragt dann noch, ob es ihn bauen soll.</p>
-    <h2>Das brauchst du</h2>
-    <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Claude Code, geöffnet auf deinem Rechner</span></li><li><span class="marke gut">kostenlos</span><span>Der Skill grill-me aus der Erweiterung mattpocock-skills</span></li><li><span class="marke gut">kostenlos</span><span>Eine Idee oder ein Plan in ein bis zwei Sätzen</span></li></ul>
-    <h2>Schritt für Schritt</h2>
-    <ol class="projekt-schritte anl-schritte"><li>Öffne Claude Code, tipp /plugin und drück Enter.</li><li>Such nach mattpocock und öffne mattpocock-skills mit Enter.</li><li>Wähl „Für dich installieren (Install for you)“.</li><li>Tipp /grill, wähl grill-me aus und schreib deinen Plan direkt dahinter.</li><li>Beantworte die Fragen der Reihe nach. Passt die Empfehlung zu einer Frage, antwortest du einfach mit Ja.</li></ol>
-    <h2>Dein Prompt</h2>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Claude Code, geöffnet auf deinem Rechner</span></li><li><span class="marke gut">kostenlos</span><span>Der Skill grill-me aus der Erweiterung mattpocock-skills</span></li><li><span class="marke gut">kostenlos</span><span>Eine Idee oder ein Plan in ein bis zwei Sätzen</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne Claude Code, tipp /plugin und drück Enter.</p></div></li><li><div class="schritt-inhalt"><p>Such nach mattpocock und öffne mattpocock-skills mit Enter.</p></div></li><li><div class="schritt-inhalt"><p>Wähl „Für dich installieren (Install for you)“.</p></div></li><li><div class="schritt-inhalt"><p>Tipp /grill, wähl grill-me aus und schreib deinen Plan direkt dahinter.</p></div></li><li><div class="schritt-inhalt"><p>Beantworte die Fragen der Reihe nach. Passt die Empfehlung zu einer Frage, antwortest du einfach mit Ja.</p></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
     <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">/grill Ich will eine App, die mich an offene Rechnungen erinnert. Bitte stell mir deine Fragen auf Deutsch, eine Runde nach der anderen. Gib zu jeder Frage eine Empfehlung, damit ich nur zustimmen muss, wenn sie passt. Bau noch nichts. Fass am Ende den Plan zusammen und frag mich, ob du ihn bauen sollst.</pre>
-      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
     </div>
-    <p class="klein">Ersetz den Satz über die Rechnungs-App durch deinen eigenen Plan und lass den Rest stehen.</p>
+    <p class="klein">Ersetz den Satz über die Rechnungs-App durch deinen eigenen Plan und lass den Rest stehen.</p></section>
     
-    <h2>Häufiger Fehler</h2>
-    <p class="tipp achtung">Die Fragen kommen auf Englisch, wenn du nichts anderes schreibst. Dann schreib in deinen Plan dazu, dass Claude auf Deutsch fragen soll.</p>
-    <h2>Gut zu wissen</h2><ul class="liste"><li>Die Erweiterung bringt 27 Skills mit, nicht nur grill-me. Ihre Kurzbeschreibungen kosten laut Claude Code rund 1.650 Tokens je Sitzung.</li><li>Erweiterungen können Programme auf deinem Rechner ausführen. Installier nur, was du dir vorher angesehen hast.</li></ul>
-    <h2>Quellen</h2>
-    <ul class="liste"><li><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills auf GitHub</a></li><li><a href="https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md" target="_blank" rel="noopener">SKILL.md von grill-me auf GitHub</a></li></ul>
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Die Fragen kommen auf Englisch, wenn du nichts anderes schreibst. Dann schreib in deinen Plan dazu, dass Claude auf Deutsch fragen soll.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Die Erweiterung bringt 27 Skills mit, nicht nur grill-me. Ihre Kurzbeschreibungen kosten laut Claude Code rund 1.650 Tokens je Sitzung.</li><li>Erweiterungen können Programme auf deinem Rechner ausführen. Installier nur, was du dir vorher angesehen hast.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills auf GitHub</a></li><li><a href="https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md" target="_blank" rel="noopener">SKILL.md von grill-me auf GitHub</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
     <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
-    <p class="folgen">Neue Anleitungen folgen auf
-  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
-  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
-  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-claude-fragt-dich-aus-bevor-es-deinen-plan-umsetzt.html">https://inkedadi.github.io/ki-agent-adi/anleitung-claude-fragt-dich-aus-bevor-es-deinen-plan-umsetzt.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
   </div>
 </main>
 
@@ -80,7 +96,6 @@
   </div>
 </footer>
 
-<script src="matrix.js"></script>
 <script src="script.js"></script>
 <script src="anleitungen.js"></script>
 </body>
