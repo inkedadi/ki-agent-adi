@@ -24,10 +24,26 @@
  ],
  "schritte": [
   "Öffne Claude und schalte in den Einstellungen bei Fähigkeiten das Erstellen von Dateien ein.",
-  "Miss nach, bevor du schreibst: Wie dick ist die Platte, wie schwer die Tasche, wie breit der Griff? Füg dann den Prompt unten ein.",
-  "Der erste Entwurf braucht mehrere Minuten. Dreh ihn im Editor. Stimmt etwas nicht, klick auf „Ändern“, wähl die Stelle aus und schreib, was anders werden soll.",
-  "Sieh dir den Belastungstest an. Wichtig sind der Sicherheitsfaktor und die Durchbiegung. Steht dort „Zu schwach“, bitte Claude um eine stärkere Fassung.",
-  "Unter „Bauen“ lädst du die Datei herunter. 3MF behält Farben und Druckeinstellungen, STL liest fast jeder Drucker, STEP ist für CAD-Programme."
+  {
+   "text": "Miss nach, bevor du schreibst: Wie dick ist die Platte, wie schwer die Tasche, wie breit der Griff? Füg dann den Prompt unten ein.",
+   "bild": "claude-3d-builds-taschenhaken-2.jpg",
+   "url": "claude.ai"
+  },
+  {
+   "text": "Der erste Entwurf braucht mehrere Minuten. Dreh ihn im Editor. Stimmt etwas nicht, klick auf „Ändern“, wähl die Stelle aus und schreib, was anders werden soll.",
+   "bild": "claude-3d-builds-taschenhaken-3.jpg",
+   "url": "Claude 3D Builds"
+  },
+  {
+   "text": "Sieh dir den Belastungstest an. Wichtig sind der Sicherheitsfaktor und die Durchbiegung. Steht dort „Zu schwach“, bitte Claude um eine stärkere Fassung.",
+   "bild": "claude-3d-builds-taschenhaken-4.jpg",
+   "url": "Claude 3D Builds"
+  },
+  {
+   "text": "Unter „Bauen“ lädst du die Datei herunter. 3MF behält Farben und Druckeinstellungen, STL liest fast jeder Drucker, STEP ist für CAD-Programme.",
+   "bild": "claude-3d-builds-taschenhaken-5.jpg",
+   "url": "Claude 3D Builds"
+  }
  ],
  "prompt": "Nutze 3D Builds und entwirf [Gegenstand] für den 3D-Drucker. Maße: [Maße in mm]. Er soll [Gewicht] kg tragen, Material PETG. Er soll sich ohne Stützen drucken lassen. Mach danach einen Belastungstest mit diesem Gewicht über zwei Jahre und einer Sicherheit von mindestens 3. Fällt der Entwurf durch, verbessere ihn und zeig mir vorher und nachher.",
  "prompt_hinweis": "Ersetze die Angaben in den eckigen Klammern. Je genauer die Maße, desto weniger musst du nachbessern.",
@@ -51,5 +67,10 @@
    "url": "https://support.claude.com/en/articles/19151300"
   }
  ],
- "cover": "claude-3d-builds-taschenhaken.jpg"
+ "cover": "claude-3d-builds-taschenhaken.jpg",
+ "bild": "claude-3d-builds-taschenhaken-ergebnis.jpg",
+ "extra": {
+  "text": "Meine Druckdatei laden (ZIP)",
+  "url": "https://inkedadi.github.io/ki-agent-adi/taschenhaken-3d.zip"
+ }
 }

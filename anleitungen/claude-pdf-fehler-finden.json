@@ -19,9 +19,21 @@
   }
  ],
  "schritte": [
-  "Öffne claude.ai und lade die PDF über das Plus im Eingabefeld hoch. Zum Üben nimm den Testbericht.",
-  "Füg den Prompt unten ein und schick ihn ab.",
-  "Schlag jede genannte Seite selbst nach. Beim Testbericht müssen es die Seiten 4, 7, 10 und 11 sein, auf Seite 10 stecken zwei Fehler.",
+  {
+   "text": "Öffne claude.ai und lade die PDF über das Plus im Eingabefeld hoch. Zum Üben nimm den Testbericht.",
+   "bild": "claude-pdf-fehler-finden-1.jpg",
+   "url": "claude.ai"
+  },
+  {
+   "text": "Füg den Prompt unten ein und schick ihn ab.",
+   "bild": "claude-pdf-fehler-finden-2.jpg",
+   "url": "claude.ai"
+  },
+  {
+   "text": "Schlag jede genannte Seite selbst nach. Beim Testbericht müssen es die Seiten 4, 7, 10 und 11 sein, auf Seite 10 stecken zwei Fehler.",
+   "bild": "claude-pdf-fehler-finden-3.jpg",
+   "url": "Antwort von Claude"
+  },
   "Widersprechen sich zwei Angaben, weiß Claude nicht, welche stimmt. Das klärst du mit dem, der den Bericht geschrieben hat."
  ],
  "prompt": "Prüfe diesen Bericht auf Widersprüche und Rechenfehler. Nenne jeden Fehler mit Seitenzahl und rechne kurz vor.",
@@ -42,5 +54,9 @@
    "url": "https://support.claude.com/en/articles/8241126-uploading-files-to-claude"
   }
  ],
- "cover": "claude-pdf-fehler-finden.jpg"
+ "cover": "claude-pdf-fehler-finden.jpg",
+ "extra": {
+  "text": "Testbericht laden (ZIP)",
+  "url": "https://inkedadi.github.io/ki-agent-adi/testbericht-mit-fuenf-fehlern.zip"
+ }
 }
