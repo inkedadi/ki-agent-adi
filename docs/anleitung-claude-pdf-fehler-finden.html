@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mit Claude Fehler in einer PDF finden – KI-Agent Adi</title>
+<meta name="description" content="Claude prüft einen Bericht auf Widersprüche und Rechenfehler und nennt dir zu jedem Fehler die Seite.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap seitenkopf anl-kopf">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    <span class="status mono"><i></i> Claude · Stand 27. Dezember 2026</span>
+    <h1>Mit Claude Fehler in einer PDF finden</h1>
+    <p class="lead">Claude prüft einen Bericht auf Widersprüche und Rechenfehler und nennt dir zu jedem Fehler die Seite.</p>
+  </div>
+  <div class="wrap anl">
+    
+    <h2>Das kommt am Ende heraus</h2>
+    <p>Eine Liste mit Seitenzahlen und kurzer Rechnung. Mein Testbericht mit fünf versteckten Fehlern liegt als ZIP dabei.</p>
+    <h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein Konto bei Claude. Getestet habe ich mit Opus 5.6 und Sonnet 5.6 im bezahlten Tarif, der kostenlose ist nicht getestet</span></li></ul>
+    <h2>Schritt für Schritt</h2>
+    <ol class="projekt-schritte anl-schritte"><li>Öffne claude.ai und lade die PDF über das Plus im Eingabefeld hoch. Zum Üben nimm den Testbericht.</li><li>Füg den Prompt unten ein und schick ihn ab.</li><li>Schlag jede genannte Seite selbst nach. Beim Testbericht müssen es die Seiten 4, 7, 10 und 11 sein, auf Seite 10 stecken zwei Fehler.</li><li>Widersprechen sich zwei Angaben, weiß Claude nicht, welche stimmt. Das klärst du mit dem, der den Bericht geschrieben hat.</li></ol>
+    <h2>Dein Prompt</h2>
+    <div class="prompt-box">
+      <pre class="prompt" id="prompt">Prüfe diesen Bericht auf Widersprüche und Rechenfehler. Nenne jeden Fehler mit Seitenzahl und rechne kurz vor.</pre>
+      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
+    </div>
+    <p class="klein">Mit diesem Prompt hat Claude Opus 5.6 in meinem Test alle fünf Fehler gefunden. Für eigene Berichte kannst du ihn unverändert übernehmen.</p>
+    
+    <h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Viele laden sehr lange Dateien hoch und fragen nach Diagrammen. Über 100 Seiten liest Claude nur noch den Text.</p>
+    <h2>Gut zu wissen</h2><ul class="liste"><li>Lade keine vertraulichen Unterlagen hoch, wenn du es nicht darfst. Frag im Betrieb vorher nach.</li><li>Mein Test war ein kleiner, sauber geschriebener Bericht. Bei Scans oder langen Dokumenten kann Claude etwas übersehen.</li><li>Der Verein und alle Zahlen im Testbericht sind erfunden.</li></ul>
+    <h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://inkedadi.github.io/ki-agent-adi/testbericht-mit-fuenf-fehlern.zip" target="_blank" rel="noopener">Testbericht herunterladen (ZIP mit PDF und Lösung)</a></li><li><a href="https://support.claude.com/en/articles/8241126-uploading-files-to-claude" target="_blank" rel="noopener">Anthropic: Dateien in Claude hochladen</a></li></ul>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="folgen">Neue Anleitungen folgen auf
+  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
+  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
+  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="matrix.js"></script>
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+{
+ "stand": "2026-12-27",
+ "stichwort": "PDFTEST",
+ "titel": "Mit Claude Fehler in einer PDF finden",
+ "programm": "Claude",
+ "stichworte": [
+  "claude",
+  "pdf",
+  "fehler",
+  "bericht",
+  "prüfen"
+ ],
+ "kurz": "Claude prüft einen Bericht auf Widersprüche und Rechenfehler und nennt dir zu jedem Fehler die Seite.",
+ "ergebnis": "Eine Liste mit Seitenzahlen und kurzer Rechnung. Mein Testbericht mit fünf versteckten Fehlern liegt als ZIP dabei.",
+ "brauchst": [
+  {
+   "text": "Ein Konto bei Claude. Getestet habe ich mit Opus 5.6 und Sonnet 5.6 im bezahlten Tarif, der kostenlose ist nicht getestet",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Öffne claude.ai und lade die PDF über das Plus im Eingabefeld hoch. Zum Üben nimm den Testbericht.",
+  "Füg den Prompt unten ein und schick ihn ab.",
+  "Schlag jede genannte Seite selbst nach. Beim Testbericht müssen es die Seiten 4, 7, 10 und 11 sein, auf Seite 10 stecken zwei Fehler.",
+  "Widersprechen sich zwei Angaben, weiß Claude nicht, welche stimmt. Das klärst du mit dem, der den Bericht geschrieben hat."
+ ],
+ "prompt": "Prüfe diesen Bericht auf Widersprüche und Rechenfehler. Nenne jeden Fehler mit Seitenzahl und rechne kurz vor.",
+ "prompt_hinweis": "Mit diesem Prompt hat Claude Opus 5.6 in meinem Test alle fünf Fehler gefunden. Für eigene Berichte kannst du ihn unverändert übernehmen.",
+ "fehler": "Viele laden sehr lange Dateien hoch und fragen nach Diagrammen. Über 100 Seiten liest Claude nur noch den Text.",
+ "hinweise": [
+  "Lade keine vertraulichen Unterlagen hoch, wenn du es nicht darfst. Frag im Betrieb vorher nach.",
+  "Mein Test war ein kleiner, sauber geschriebener Bericht. Bei Scans oder langen Dokumenten kann Claude etwas übersehen.",
+  "Der Verein und alle Zahlen im Testbericht sind erfunden."
+ ],
+ "quellen": [
+  {
+   "titel": "Testbericht herunterladen (ZIP mit PDF und Lösung)",
+   "url": "https://inkedadi.github.io/ki-agent-adi/testbericht-mit-fuenf-fehlern.zip"
+  },
+  {
+   "titel": "Anthropic: Dateien in Claude hochladen",
+   "url": "https://support.claude.com/en/articles/8241126-uploading-files-to-claude"
+  }
+ ]
+}
