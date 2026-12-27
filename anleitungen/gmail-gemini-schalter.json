@@ -1,0 +1,48 @@
+{
+ "stand": "2026-12-27",
+ "stichwort": "SCHALTER",
+ "titel": "Gmail: Was Gemini mit deinen Mails machen darf",
+ "programm": "Gmail und Gemini",
+ "stichworte": [
+  "gmail",
+  "gemini",
+  "datenschutz",
+  "smarte funktionen",
+  "google"
+ ],
+ "kurz": "Drei Schalter in Gmail legen fest, wofür Google deine Mails nutzen darf. Hier steht, wo sie sind und was wegfällt, wenn du sie ausschaltest.",
+ "ergebnis": "Du weißt, welche Schalter bei dir an sind, und hast sie so gestellt, wie du es willst.",
+ "brauchst": [
+  {
+   "text": "Ein Gmail-Konto und einen Browser am Computer. Bei Firmenkonten kann die Verwaltung die Einstellungen vorgeben",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Öffne Gmail am Computer, klick oben rechts aufs Zahnrad und dann auf „Alle Einstellungen aufrufen“.",
+  "Scroll im Reiter „Allgemein“ zu „Smarte Funktionen“. Der Haken dort gilt für Gmail, Google Chat und Google Meet.",
+  "Klick direkt darunter auf „Einstellungen für smarte Funktionen in Workspace verwalten“.",
+  "Der obere Schalter heißt „Smarte Funktionen in Google Workspace“. Ist er an, kann Gemini Inhalte zusammenfassen, Entwürfe erstellen und wichtige Informationen finden.",
+  "Der untere Schalter heißt „Smarte Funktionen in anderen Google-Produkten“ und betrifft zum Beispiel Maps und Wallet.",
+  "Stell die Schalter um und klick auf „Speichern“."
+ ],
+ "prompt": "Liste alle Termine und Fristen aus meinen Mails der letzten sieben Tage auf. Nenne zu jedem Eintrag den Absender, das Datum der Mail und den Satz, aus dem der Termin stammt. Findest du nichts, schreib das dazu.",
+ "prompt_hinweis": "Nur falls du den Workspace-Schalter anlässt und Gemini in deinem Gmail verfügbar ist: Damit siehst du an deinen eigenen Mails, was Gemini findet. Diese Eingabe habe ich nicht selbst getestet.",
+ "fehler": "Viele nehmen nur den ersten Haken raus. Der Workspace-Schalter bleibt davon unberührt, die Einstellungen gelten unabhängig voneinander.",
+ "hinweise": [
+  "Ohne den Workspace-Schalter landen Termine aus Gmail, zum Beispiel Flüge, nicht mehr automatisch im Google Kalender.",
+  "Ohne den ersten Haken fehlen unter anderem „Intelligentes Schreiben“ und Infokarten, und Mails werden eventuell nicht mehr in Reiter wie „Werbung“ sortiert.",
+  "Laut Google sind die Schalter im Europäischen Wirtschaftsraum, in der Schweiz, im Vereinigten Königreich und in Japan standardmäßig deaktiviert. Sind sie an, wurde wahrscheinlich irgendwann zugestimmt.",
+  "Google hat im November 2025 erklärt, Gmail-Inhalte nicht zum Trainieren von Gemini zu nutzen. Laut Hilfeseite können Daten aber zur Verbesserung der smarten Funktionen verwendet werden."
+ ],
+ "quellen": [
+  {
+   "titel": "Gmail-Hilfe: Smarte Funktionen und Einstellungen",
+   "url": "https://support.google.com/mail/answer/15604322?hl=de"
+  },
+  {
+   "titel": "GoogleWatchBlog: Google bestreitet Nutzung von E-Mails für KI-Training",
+   "url": "https://www.googlewatchblog.de/2025/11/gmail-gemini-google-bestreitet-nutzung-von-e-mails-fuer-ki-training-kursierende-berichte-sind-wohl-falsch/"
+  }
+ ]
+}
