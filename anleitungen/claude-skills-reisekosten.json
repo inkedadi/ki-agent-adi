@@ -1,0 +1,51 @@
+{
+ "stand": "2026-12-27",
+ "stichwort": "BELEGE",
+ "titel": "Mit fünf Claude-Skills die Reisekosten abrechnen",
+ "programm": "Claude",
+ "stichworte": [
+  "claude",
+  "skills",
+  "excel",
+  "word",
+  "pdf",
+  "reisekosten"
+ ],
+ "kurz": "Claude liest deine Belege, füllt das Formular aus und baut dazu eine Excel-Liste, einen Brief und drei Folien.",
+ "ergebnis": "Vier fertige Dateien aus einem Satz. Testbelege, Formular und ein fertiger Skill liegen als ZIP dabei.",
+ "brauchst": [
+  {
+   "text": "Claude, der kostenlose Tarif reicht für die vier eingebauten Skills",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Öffne in Claude die Einstellungen und dort Funktionen. „Code-Ausführung und Dateierstellung“ muss an sein. Im neuen Aufbau heißt es „Dateien erstellen und bearbeiten“.",
+  "Lade die beiden PDF aus dem Testpaket in einen neuen Chat und füg den Prompt unten ein.",
+  "Vergleich die Summe. Mit den Testbelegen muss 208,40 Euro herauskommen, weil eine Taxiquittung doppelt ist und das Kinoticket nicht dazugehört.",
+  "Öffne jede Datei selbst. Name und Reiseziel stehen auf keinem Beleg, die trägst du nach.",
+  "Passt alles, schreib: „Mach daraus einen Skill.“ Dann speichert der Skill Creator den Ablauf für den nächsten Monat. Meinen fertigen Skill findest du im Testpaket."
+ ],
+ "prompt": "Füll das Formular mit meinen Belegen aus. Mach mir dazu eine Excel-Liste mit Formeln, einen kurzen Word-Brief an die Buchhaltung und eine PowerPoint mit drei Folien. Alles auf Deutsch.",
+ "prompt_hinweis": "Genau dieser Satz lief in meinem Test. Mit eigenen Belegen kannst du ihn unverändert übernehmen.",
+ "fehler": "Viele schicken die Datei ungesehen ab. Claude hat bei mir nur angenommen, dass das Kinoticket privat war.",
+ "hinweise": [
+  "Auf Belegen stehen persönliche Daten. Überleg vorher, welche du hochladen willst, und frag bei Firmenbelegen im Betrieb nach.",
+  "Der fertige Skill ist nur auf seine Form geprüft. Probier ihn zuerst mit den Testbelegen aus.",
+  "Das ist keine Steuerberatung. Prüf jede Abrechnung, bevor du sie abgibst."
+ ],
+ "quellen": [
+  {
+   "titel": "Testpaket herunterladen (ZIP mit Belegen, Formular und Skill)",
+   "url": "https://inkedadi.github.io/ki-agent-adi/reisekosten-testpaket.zip"
+  },
+  {
+   "titel": "Anthropic: Skills in Claude verwenden",
+   "url": "https://support.claude.com/de/articles/12512180-use-skills-in-claude"
+  },
+  {
+   "titel": "Anthropic: Dateien erstellen und bearbeiten",
+   "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+  }
+ ]
+}
