@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mit Claude ein 3D-Spiel bauen, ohne zu programmieren – KI-Agent Adi</title>
+<meta name="description" content="Zwei Eingaben, und Claude schreibt dir ein Spiel für den Browser. Mein Pinguin-Spiel aus dem Reel kannst du hier gleich selbst spielen.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap seitenkopf anl-kopf">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    <span class="status mono"><i></i> Claude · Stand 27. Dezember 2026</span>
+    <h1>Mit Claude ein 3D-Spiel bauen, ohne zu programmieren</h1>
+    <p class="lead">Zwei Eingaben, und Claude schreibt dir ein Spiel für den Browser. Mein Pinguin-Spiel aus dem Reel kannst du hier gleich selbst spielen.</p>
+  </div>
+  <div class="wrap anl">
+    
+    <h2>Das kommt am Ende heraus</h2>
+    <p>Eine einzige Datei, die du im Browser öffnest und spielst.</p>
+    <h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein Konto bei Claude. Gebaut habe ich mit Sonnet 5.6, dem Standardmodell im kostenlosen Tarif, selbst aber in einem bezahlten Konto</span></li></ul>
+    <h2>Schritt für Schritt</h2>
+    <ol class="projekt-schritte anl-schritte"><li>Öffne claude.ai und schick den ersten Prompt unten ab. Tausch vorher Figur und Ort gegen deine eigene Idee.</li><li>Speichere die Datei, die Claude dir gibt, mit der Endung .html und öffne sie per Doppelklick. Du brauchst dabei Internet, weil die 3D-Bibliothek online geladen wird.</li><li>Spiel ein paar Runden und achte darauf, was nervt.</li><li>Schick den zweiten Satz hinterher: Läuft sofort, super. Mach es jetzt schöner: Polarlicht am Himmel, Schneestaub hinter dem Pinguin und Schanzen, über die er mit einem Salto springt. Es soll auch auf dem Handy im Hochformat gut aussehen. Gib mir wieder die ganze Datei.</li><li>Sag danach immer genau, was dich stört, zum Beispiel: Die Felsen kommen nach einer Minute zu dicht, mach die Lücken größer.</li></ol>
+    <h2>Dein Prompt</h2>
+    <div class="prompt-box">
+      <pre class="prompt" id="prompt">Bau mir ein 3D-Spiel für den Browser: Ein Pinguin rutscht nachts auf dem Bauch einen verschneiten Berg hinunter, weicht Tannen und Felsen aus und sammelt Fische. Es wird immer schneller. Steuerung mit den Pfeiltasten und am Handy durch Tippen links oder rechts. Alles in einer einzigen HTML-Datei, auf Deutsch.</pre>
+      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
+    </div>
+    <p class="klein">Mit genau diesem Prompt hat Claude Sonnet 5.6 in meinem Test 57 Sekunden gebraucht. Bei dir kann es länger dauern und das Spiel anders aussehen.</p>
+    
+    <h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Viele schreiben nur „mach es besser“. Dann rät Claude. Nenn eine Sache, die dich stört, und wie es sein soll.</p>
+    <h2>Gut zu wissen</h2><ul class="liste"><li>Claude hat das Spiel nicht selbst gespielt und schreibt das auch dazu. Das Ausprobieren bleibt bei dir.</li><li>Ich habe je Eingabe einen Durchlauf gemacht, kein Dauertest.</li></ul>
+    <h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://inkedadi.github.io/ki-agent-adi/pinguin-abfahrt.html" target="_blank" rel="noopener">Mein Pinguin-Spiel im Browser spielen</a></li><li><a href="https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them" target="_blank" rel="noopener">Anthropic: Was sind Artefakte und wie nutze ich sie</a></li></ul>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="folgen">Neue Anleitungen folgen auf
+  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
+  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
+  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="matrix.js"></script>
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>

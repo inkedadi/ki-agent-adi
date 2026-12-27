@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Pinguin-Abfahrt</title>
+<style>
+  html, body { margin:0; height:100%; overflow:hidden; background:#07122b; font-family:system-ui, sans-serif; color:#fff;
+    touch-action:none; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; -webkit-tap-highlight-color:transparent; }
+  canvas { display:block; }
+  #anzeige { position:fixed; top:calc(10px + env(safe-area-inset-top)); left:8px; right:8px; display:flex; justify-content:center; gap:8px;
+    pointer-events:none; }
+  #anzeige span { background:rgba(8,20,48,.55); border:1px solid rgba(160,200,255,.25); border-radius:30px; padding:6px 13px;
+    font-size:clamp(13px, 3.8vw, 18px); white-space:nowrap; }
+  #menue { position:fixed; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; padding:24px; background:rgba(5,12,32,.45); }
+  #menue h1 { font-size:clamp(30px, 10vw, 54px); margin:0 0 12px; text-shadow:0 0 24px #35ffb0; }
+  #menue p { margin:6px 0; font-size:clamp(15px, 4.3vw, 19px); text-shadow:0 2px 6px #000; }
+  button { margin-top:22px; padding:16px 42px; font-size:21px; font-weight:700; border:0; border-radius:40px;
+    background:#ffb02e; color:#1b1b1b; cursor:pointer; box-shadow:0 6px 24px rgba(255,176,46,.45); }
+  #ruf { position:fixed; top:24%; left:0; right:0; text-align:center; font-size:clamp(28px, 9vw, 48px); font-weight:800;
+    color:#ffd45c; text-shadow:0 3px 12px #000; opacity:0; transition:opacity .25s; pointer-events:none; }
+</style>
+</head>
+<body>
+<div id="anzeige">
+  <span><b id="meter">0</b> m</span>
+  <span>Fische <b id="fische">0</b></span>
+  <span>Saltos <b id="saltos">0</b></span>
+  <span><b id="tempo">0</b> km/h</span>
+</div>
+<div id="ruf">Salto! +50</div>
+<div id="menue">
+  <h1 id="titel">Pinguin-Abfahrt</h1>
+  <p id="text">Weiche Tannen und Felsen aus, sammle Fische und nimm die Schanzen.</p>
+  <p>Pfeiltasten oder links/rechts tippen</p>
+  <button id="start" disabled>Lädt …</button>
+</div>
+
+<script>
+  setTimeout(() => {
+    if (!window.spielBereit) document.getElementById('text').textContent =
+      'Die 3D-Bibliothek konnte nicht geladen werden. Bitte Internet prüfen und neu laden.';
+  }, 8000);
+</script>
+
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+
+const $ = id => document.getElementById(id);
+const zufall = (a, b) => a + Math.random() * (b - a);
+
+// ---------- Szene ----------
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+document.body.prepend(renderer.domElement);
+
+const szene = new THREE.Scene();
+szene.background = new THREE.Color(0x07122b);
+szene.fog = new THREE.Fog(0x0c2040, 40, 120);
+const kamera = new THREE.PerspectiveCamera(65, 1, 0.1, 600);
+let hochformat = false;
+
+function groesse() {
+  renderer.setSize(innerWidth, innerHeight);
+  kamera.aspect = innerWidth / innerHeight;
+  hochformat = kamera.aspect < 1;
+  kamera.fov = hochformat ? 80 : 65;
+  kamera.updateProjectionMatrix();
+}
+addEventListener('resize', groesse);
+groesse();
+
+szene.add(new THREE.HemisphereLight(0x9bd4ff, 0x26314f, 1.6));
+const mondlicht = new THREE.DirectionalLight(0xdbe8ff, 1.5);
+mondlicht.position.set(8, 12, 4);
+szene.add(mondlicht);
+
+// Der Hang: alles darin liegt schräg bergab
+const hang = new THREE.Group();
+hang.rotation.x = -0.22;
+szene.add(hang);
+
+const mat = (farbe, extra = {}) => new THREE.MeshLambertMaterial({ color: farbe, ...extra });
+function teil(eltern, geo, material, x = 0, y = 0, z = 0) {
+  const m = new THREE.Mesh(geo, material);
+  m.position.set(x, y, z);
+  eltern.add(m);
+  return m;
+}
+
+const boden = teil(hang, new THREE.PlaneGeometry(300, 320), mat(0xb9cdee), 0, 0, -130);
+boden.rotation.x = -Math.PI / 2;
+
+// ---------- Himmel ----------
+const ohneNebel = farbe => new THREE.MeshBasicMaterial({ color: farbe, fog: false });
+teil(szene, new THREE.SphereGeometry(5, 24, 24), ohneNebel(0xfff4cf), 30, 18, -160);
+
+const sternPos = [];
+for (let i = 0; i < 900; i++) sternPos.push(zufall(-300, 300), zufall(-5, 180), -230);
+const sternGeo = new THREE.BufferGeometry();
+sternGeo.setAttribute('position', new THREE.Float32BufferAttribute(sternPos, 3));
+szene.add(new THREE.Points(sternGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 1.6, sizeAttenuation: false, fog: false })));
+
+// Polarlicht: drei wehende Vorhänge
+const lichtZeit = { value: 0 };
+teil(szene, new THREE.PlaneGeometry(520, 110), new THREE.ShaderMaterial({
+  uniforms: { t: lichtZeit },
+  transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+  vertexShader: `
+    varying vec2 v;
+    void main() {
+      v = uv;
+      gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+    }`,
+  fragmentShader: `
+    uniform float t;
+    varying vec2 v;
+    vec3 vorhang(float basis, float phase, vec3 unten, vec3 oben) {
+      float welle = sin(v.x * 13.0 + t * 0.25 + phase) * 0.06 + sin(v.x * 29.0 - t * 0.4 + phase * 2.0) * 0.025;
+      float d = v.y - basis - welle;
+      float glanz = smoothstep(-0.025, 0.01, d) * exp(-max(d, 0.0) * 7.0);
+      float strahlen = 0.65 + 0.35 * sin(v.x * 190.0 + sin(v.x * 31.0 + t * 0.7 + phase) * 4.0);
+      float atmen = 0.7 + 0.3 * sin(v.x * 7.0 - t * 0.35 + phase);
+      return mix(unten, oben, smoothstep(0.0, 0.22, d)) * glanz * strahlen * atmen;
+    }
+    void main() {
+      vec3 f = vorhang(0.24, 0.0, vec3(0.1, 1.0, 0.55), vec3(0.1, 0.35, 0.8))
+             + vorhang(0.40, 2.1, vec3(0.1, 0.8, 0.8), vec3(0.6, 0.15, 0.8)) * 0.8
+             + vorhang(0.54, 4.4, vec3(0.2, 0.9, 0.4), vec3(0.7, 0.1, 0.5)) * 0.55;
+      float rand = smoothstep(0.0, 0.12, v.x) * smoothstep(1.0, 0.88, v.x) * smoothstep(1.0, 0.75, v.y);
+      gl_FragColor = vec4(f * rand, 1.0);
+    }`
+}), 0, 40, -210);
+
+for (let x = -240; x <= 240; x += 32) {
+  const h = zufall(30, 50);
+  teil(szene, new THREE.ConeGeometry(h * 0.8, h, 5), ohneNebel(0x14264d), x, -45 + h / 2, -185);
+  teil(szene, new THREE.ConeGeometry(h * 0.2, h * 0.25, 5), ohneNebel(0x7fa9c9), x, -45 + h * 0.877, -184.5);
+}
+
+// ---------- Pinguin ----------
+const pinguin = new THREE.Group();
+const schwarz = mat(0x151b2b), weiss = mat(0xf5f7ff), orange = mat(0xff9a1f), rot = mat(0xe5383b);
+const kugel = new THREE.SphereGeometry(1, 20, 16);
+teil(pinguin, kugel, schwarz, 0, 0.08, 0).scale.set(0.6, 0.48, 0.95);
+teil(pinguin, kugel, weiss, 0, -0.08, -0.08).scale.set(0.56, 0.38, 0.9);
+teil(pinguin, kugel, schwarz, 0, 0.35, -0.9).scale.setScalar(0.4);
+teil(pinguin, new THREE.TorusGeometry(0.36, 0.09, 8, 20), rot, 0, 0.27, -0.66);
+const schal = teil(pinguin, new THREE.BoxGeometry(0.2, 0.07, 0.8), rot, 0.25, 0.6, -0.25);
+const fluegel = [];
+for (const s of [-1, 1]) {
+  teil(pinguin, kugel, weiss, s * 0.18, 0.47, -1.22).scale.setScalar(0.1);
+  teil(pinguin, kugel, schwarz, s * 0.18, 0.48, -1.31).scale.setScalar(0.05);
+  const f = teil(pinguin, kugel, schwarz, s * 0.68, 0, 0);
+  f.scale.set(0.38, 0.08, 0.22);
+  fluegel.push({ f, s });
+  teil(pinguin, kugel, orange, s * 0.25, -0.2, 0.95).scale.set(0.17, 0.08, 0.3);
+}
+teil(pinguin, new THREE.ConeGeometry(0.14, 0.38, 10), orange, 0, 0.3, -1.4).rotation.x = -Math.PI / 2;
+hang.add(pinguin);
+
+const schatten = teil(hang, new THREE.CircleGeometry(0.8, 20),
+  new THREE.MeshBasicMaterial({ color: 0x1a2a50, transparent: true, opacity: 0.35, depthWrite: false }), 0, 0.02, 0);
+schatten.rotation.x = -Math.PI / 2;
+
+// ---------- Schneestaub ----------
+const STAUB = 260;
+const staubNetz = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.13, 0),
+  new THREE.MeshBasicMaterial({ color: 0xeef6ff, transparent: true, opacity: 0.8, depthWrite: false }), STAUB);
+staubNetz.frustumCulled = false;
+hang.add(staubNetz);
+const staub = Array.from({ length: STAUB }, () => ({ p: new THREE.Vector3(), v: new THREE.Vector3(), leben: 0, dauer: 1 }));
+const hilfe = new THREE.Object3D();
+let staubNr = 0, staubRest = 0;
+
+function wirbeln(anzahl, x, breite, wucht) {
+  for (let i = 0; i < anzahl; i++) {
+    const s = staub[staubNr++ % STAUB];
+    s.p.set(x + zufall(-0.45, 0.45), 0.15, zufall(0.6, 1.1));
+    s.v.set(zufall(-breite, breite), zufall(0.5, wucht), zufall(3, 9));
+    s.dauer = s.leben = zufall(0.3, 0.65);
+  }
+}
+function staubBewegen(dt) {
+  staub.forEach((s, i) => {
+    if (s.leben > 0) {
+      s.leben -= dt;
+      s.v.y -= 7 * dt;
+      s.p.addScaledVector(s.v, dt);
+    }
+    hilfe.position.copy(s.p);
+    hilfe.scale.setScalar(Math.max(0, s.leben / s.dauer) * 1.3);
+    hilfe.updateMatrix();
+    staubNetz.setMatrixAt(i, hilfe.matrix);
+  });
+  staubNetz.instanceMatrix.needsUpdate = true;
+}
+
+// ---------- Hindernisse, Fische, Schanzen ----------
+const gruen = mat(0x1f5a4a), holz = mat(0x5b3a26), stein = mat(0x59627a, { flatShading: true });
+const fischfarbe = mat(0xffc93c, { emissive: 0x8a5a00 });
+const eis = mat(0x58c8ff, { emissive: 0x0b3b66 });
+const geoStamm = new THREE.CylinderGeometry(0.18, 0.22, 0.8, 8);
+const geoAst = new THREE.ConeGeometry(1, 1.3, 9);
+const geoFels = new THREE.DodecahedronGeometry(0.85);
+const geoSchwanz = new THREE.ConeGeometry(0.28, 0.4, 4);
+
+const keil = new THREE.Shape();
+keil.moveTo(0, 0);
+keil.lineTo(2.6, 0);
+keil.lineTo(2.6, 0.9);
+const geoSchanze = new THREE.ExtrudeGeometry(keil, { depth: 2.4, bevelEnabled: false });
+geoSchanze.translate(-1.3, 0, -1.2);
+geoSchanze.rotateY(Math.PI / 2);
+const geoKante = new THREE.BoxGeometry(2.5, 0.14, 0.2);
+const geoStange = new THREE.CylinderGeometry(0.05, 0.05, 1.8, 6);
+const geoFahne = new THREE.BoxGeometry(0.55, 0.35, 0.05);
+
+function tanne() {
+  const g = new THREE.Group();
+  teil(g, geoStamm, holz, 0, 0.4, 0);
+  [[1.0, 1.25], [0.78, 1.95], [0.55, 2.6]].forEach(([breite, y]) => {
+    teil(g, geoAst, gruen, 0, y, 0).scale.set(breite, 1, breite);
+    teil(g, geoAst, weiss, 0, y + 0.45, 0).scale.set(breite * 0.35, 0.33, breite * 0.35);
+  });
+  return g;
+}
+function fels() {
+  const g = new THREE.Group();
+  teil(g, geoFels, stein, 0, 0.45, 0).scale.set(1, 0.8, 0.9);
+  teil(g, kugel, weiss, 0, 1.0, 0).scale.set(0.55, 0.18, 0.5);
+  g.rotation.y = zufall(-0.5, 0.5);
+  return g;
+}
+function fisch(y = 0.7) {
+  const g = new THREE.Group();
+  teil(g, kugel, fischfarbe).scale.set(0.45, 0.25, 0.14);
+  teil(g, geoSchwanz, fischfarbe, -0.55, 0, 0).rotation.z = -Math.PI / 2;
+  teil(g, kugel, schwarz, 0.25, 0.06, 0.13).scale.setScalar(0.05);
+  g.position.y = y;
+  return g;
+}
+function schanze() {
+  const g = new THREE.Group();
+  teil(g, geoSchanze, eis);
+  teil(g, geoKante, rot, 0, 0.9, -1.3);
+  for (const s of [-1, 1]) {
+    teil(g, geoStange, holz, s * 1.4, 0.9, -1.3);
+    teil(g, geoFahne, orange, s * 1.65, 1.6, -1.3);
+  }
+  return g;
+}
+
+let objekte = [];
+function setze(obj, art, x, z) {
+  obj.position.x = x;
+  obj.position.z = z;
+  hang.add(obj);
+  objekte.push({ obj, art, z });
+}
+
+const SPUREN = [-5, -2.5, 0, 2.5, 5];
+const FLUGZEIT = 1.15, FLUGHOEHE = 3.8;
+let freieSpur = 2, bisSchanze = 3, leerVon = 0, leerBis = 0;
+
+// In jeder Reihe bleibt eine Spur frei, sie wandert höchstens um eins
+function reihe(z) {
+  freieSpur = Math.max(0, Math.min(4, freieSpur + Math.floor(zufall(-1, 2))));
+  const ort = strecke - z;
+  // Im Landebereich nach einer Schanze steht nichts
+  if (ort > leerVon && ort < leerBis) return;
+
+  if (--bisSchanze <= 0 && ort > leerBis + 30) {
+    const x = SPUREN[freieSpur], v = tempo + 1.5, weite = v * FLUGZEIT;
+    setze(schanze(), 'schanze', x, z);
+    for (const f of [0.25, 0.45, 0.65]) setze(fisch(0.55 + 4 * FLUGHOEHE * f * (1 - f)), 'fisch', x, z - weite * f);
+    leerVon = ort + weite * 0.75;
+    leerBis = ort + weite + v * 0.5;
+    bisSchanze = Math.floor(zufall(5, 9));
+    return;
+  }
+
+  const andere = [0, 1, 2, 3, 4].filter(i => i !== freieSpur).sort(() => Math.random() - 0.5);
+  const anzahl = 1 + Math.floor(Math.random() * Math.min(3, 1.6 + zeit / 25));
+  for (let i = 0; i < anzahl; i++) {
+    const baum = Math.random() < 0.6;
+    setze(baum ? tanne() : fels(), 'hindernis', SPUREN[andere[i]], z + zufall(-0.8, 0.8));
+  }
+  if (ort > leerBis && Math.random() < 0.6) setze(fisch(), 'fisch', SPUREN[freieSpur], z);
+}
+function randbaum(z) {
+  for (const s of [-1, 1]) {
+    const t = tanne();
+    t.scale.setScalar(zufall(1, 1.9));
+    setze(t, 'deko', s * zufall(7.8, 16), z + zufall(-3, 3));
+  }
+}
+
+// Spurrillen und Schneefall, damit man das Tempo sieht
+const rillen = [];
+const geoRille = new THREE.PlaneGeometry(0.12, 2.2);
+const matRille = mat(0x8faad8);
+for (let i = 0; i < 90; i++) {
+  const r = teil(hang, geoRille, matRille, zufall(-14, 14), 0.01, zufall(-110, 10));
+  r.rotation.x = -Math.PI / 2;
+  rillen.push(r);
+}
+const flocken = new Float32Array(500 * 3);
+for (let i = 0; i < 500; i++) flocken.set([zufall(-20, 20), zufall(-8, 14), zufall(-45, 8)], i * 3);
+const flockenGeo = new THREE.BufferGeometry();
+flockenGeo.setAttribute('position', new THREE.BufferAttribute(flocken, 3));
+szene.add(new THREE.Points(flockenGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 0.09, transparent: true, opacity: 0.8 })));
+
+// ---------- Ton ----------
+let audio;
+function ton(f1, f2, dauer, art = 'sine') {
+  if (!audio) return;
+  const o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime;
+  o.type = art;
+  o.frequency.setValueAtTime(f1, t);
+  o.frequency.exponentialRampToValueAtTime(f2, t + dauer);
+  g.gain.setValueAtTime(0.15, t);
+  g.gain.exponentialRampToValueAtTime(0.001, t + dauer);
+  o.connect(g).connect(audio.destination);
+  o.start(t);
+  o.stop(t + dauer);
+}
+
+// ---------- Spielzustand ----------
+let laeuft = false, zeit = 0, tempo = 0, strecke = 0, fische = 0, saltos = 0, vx = 0;
+let bisReihe = 0, bisBaum = 0, endeUm = 0, rekord = 0, flug = -1, rufUhr;
+try { rekord = +localStorage.getItem('pinguinRekord') || 0; } catch {}
+
+function anzeigen() {
+  $('meter').textContent = Math.floor(strecke);
+  $('fische').textContent = fische;
+  $('saltos').textContent = saltos;
+  $('tempo').textContent = Math.round(tempo * 2.5);
+}
+function neu() {
+  objekte.forEach(o => hang.remove(o.obj));
+  objekte = [];
+  staub.forEach(s => s.leben = 0);
+  zeit = strecke = fische = saltos = vx = leerVon = leerBis = 0;
+  tempo = 14;
+  flug = -1;
+  freieSpur = 2;
+  bisSchanze = 3;
+  bisReihe = 14;
+  bisBaum = 7;
+  pinguin.position.set(0, 0.48, 0);
+  pinguin.rotation.set(0, 0, 0);
+  $('ruf').style.opacity = 0;
+  for (let z = -40; z >= -110; z -= 14) reihe(z);
+  for (let z = -5; z >= -110; z -= 7) randbaum(z);
+  anzeigen();
+}
+function starten() {
+  try { audio ||= new AudioContext(); audio.resume(); } catch {}
+  neu();
+  gehalten.clear();
+  stossBis = 0;
+  laeuft = true;
+  $('menue').style.display = 'none';
+  $('start').blur();
+}
+function ende() {
+  laeuft = false;
+  endeUm = performance.now();
+  ton(220, 50, 0.5, 'sawtooth');
+  wirbeln(90, pinguin.position.x, 5, 6);
+  const punkte = Math.floor(strecke) + fische * 10 + saltos * 50;
+  const neuerRekord = punkte > rekord;
+  if (neuerRekord) {
+    rekord = punkte;
+    try { localStorage.setItem('pinguinRekord', rekord); } catch {}
+  }
+  $('titel').textContent = 'Bumm!';
+  $('text').innerHTML = `${Math.floor(strecke)} m, ${fische} Fische, ${saltos} Saltos<br><b>${punkte} Punkte</b><br>` +
+    (neuerRekord ? 'Neuer Rekord!' : `Rekord: ${rekord}`);
+  $('start').textContent = 'Nochmal';
+  $('menue').style.display = 'flex';
+}
+function landen() {
+  flug = -1;
+  saltos++;
+  wirbeln(70, pinguin.position.x, 4, 4);
+  ton(160, 70, 0.2, 'triangle');
+  $('ruf').style.opacity = 1;
+  clearTimeout(rufUhr);
+  rufUhr = setTimeout(() => $('ruf').style.opacity = 0, 900);
+}
+
+// ---------- Steuerung ----------
+const gehalten = new Map();   // Taste oder Finger -> Richtung
+let stossRichtung = 0, stossBis = 0;
+function druecken(id, richtung) {
+  gehalten.delete(id);
+  gehalten.set(id, richtung);
+  stossRichtung = richtung;
+  stossBis = performance.now() + 180;   // auch kurzes Tippen wirkt
+}
+const TASTEN = { ArrowLeft: -1, ArrowRight: 1, a: -1, d: 1 };
+addEventListener('keydown', e => {
+  if (e.key in TASTEN) { e.preventDefault(); if (!e.repeat) druecken(e.key, TASTEN[e.key]); }
+  if ((e.key === 'Enter' || e.key === ' ') && !laeuft && performance.now() - endeUm > 600) {
+    e.preventDefault();
+    starten();
+  }
+});
+addEventListener('keyup', e => gehalten.delete(e.key));
+addEventListener('pointerdown', e => { if (laeuft) druecken(e.pointerId, e.clientX < innerWidth / 2 ? -1 : 1); });
+addEventListener('pointerup', e => gehalten.delete(e.pointerId));
+addEventListener('pointercancel', e => gehalten.delete(e.pointerId));
+addEventListener('blur', () => gehalten.clear());
+addEventListener('contextmenu', e => e.preventDefault());
+$('start').addEventListener('click', () => { if (performance.now() - endeUm > 600) starten(); });
+
+// ---------- Schleife ----------
+const uhr = new THREE.Clock();
+function bild() {
+  const dt = Math.min(uhr.getDelta(), 0.05);
+  const jetzt = performance.now();
+  lichtZeit.value += dt;
+
+  if (laeuft) {
+    zeit += dt;
+    tempo = Math.min(14 + zeit * 0.6, 55);
+    const weg = tempo * dt;
+    strecke += weg;
+
+    const richtung = gehalten.size ? [...gehalten.values()].pop() : (jetzt < stossBis ? stossRichtung : 0);
+    vx += (richtung * 12 - vx) * Math.min(1, dt * 14);
+    pinguin.position.x = Math.max(-6, Math.min(6, pinguin.position.x + vx * dt));
+    pinguin.rotation.z = -vx * 0.025;
+    pinguin.rotation.y = -vx * 0.03;
+
+    if (flug >= 0) {
+      flug += dt;
+      const f = Math.min(1, flug / FLUGZEIT);
+      pinguin.position.y = 0.48 + 4 * FLUGHOEHE * f * (1 - f);
+      pinguin.rotation.x = -Math.PI * 2 * f * f * (3 - 2 * f);   // ein voller Salto
+      if (f >= 1) { pinguin.rotation.x = 0; landen(); }
+    } else {
+      pinguin.position.y = 0.48 + Math.abs(Math.sin(zeit * 14)) * 0.04;
+      staubRest += dt * (50 + tempo + Math.abs(vx) * 8);
+      const n = Math.floor(staubRest);
+      staubRest -= n;
+      wirbeln(n, pinguin.position.x, 1.3 + Math.abs(vx) * 0.2, 2.4);
+    }
+
+    if ((bisReihe -= weg) <= 0) { reihe(-115); bisReihe += Math.max(13, tempo * 0.5); }
+    if ((bisBaum -= weg) <= 0) { randbaum(-115); bisBaum += 7; }
+
+    let crash = false;
+    objekte = objekte.filter(o => {
+      const vorher = o.z;
+      o.z += weg;
+      o.obj.position.z = o.z;
+      const dx = Math.abs(o.obj.position.x - pinguin.position.x);
+      if (o.art === 'fisch') {
+        o.obj.rotation.y += dt * 4;
+        const dy = Math.abs(o.obj.position.y - pinguin.position.y);
+        if (o.z > -1.3 && vorher < 1.3 && dx < 1.1 && dy < 1.5) {
+          fische++;
+          ton(600, 1300, 0.15);
+          hang.remove(o.obj);
+          return false;
+        }
+      } else if (flug < 0) {
+        if (o.art === 'schanze' && o.z > -1.3 && vorher < 1.3 && dx < 1.5) {
+          flug = 0;
+          ton(250, 900, 0.45, 'triangle');
+          wirbeln(40, pinguin.position.x, 3, 4);
+        } else if (o.art === 'hindernis' && o.z > -1.1 && vorher < 1.1 && dx < 1.15) crash = true;
+      }
+      if (o.z > 14) { hang.remove(o.obj); return false; }
+      return true;
+    });
+
+    for (const r of rillen) {
+      r.position.z += weg;
+      if (r.position.z > 10) { r.position.z -= 120; r.position.x = zufall(-14, 14); }
+    }
+    anzeigen();
+    if (crash) ende();
+  }
+
+  // Flügel schlagen im Flug, der Schal flattert
+  for (const { f, s } of fluegel)
+    f.rotation.z = flug >= 0 ? s * Math.sin(lichtZeit.value * 30) * 0.7 : -s * 0.3;
+  schal.rotation.y = Math.sin(lichtZeit.value * 17) * 0.25;
+  staubBewegen(dt);
+
+  for (let i = 0; i < flocken.length; i += 3) {
+    flocken[i + 1] -= dt * 2;
+    flocken[i + 2] += dt * (laeuft ? tempo * 0.6 : 0.5);
+    if (flocken[i + 1] < -8) flocken[i + 1] = 14;
+    if (flocken[i + 2] > 8) flocken[i + 2] -= 53;
+  }
+  flockenGeo.attributes.position.needsUpdate = true;
+
+  const hoehe = pinguin.position.y - 0.48;
+  schatten.position.x = pinguin.position.x;
+  const s = 1 - hoehe / 8;
+  schatten.scale.set(s, s * 1.6, 1);
+
+  // Im Hochformat etwas höher, weiter weg und enger am Pinguin
+  const kx = pinguin.position.x * (hochformat ? 0.82 : 0.7);
+  kamera.position.set(kx, (hochformat ? 6.2 : 5) + hoehe * 0.35, hochformat ? 9.5 : 8);
+  kamera.lookAt(kx, -1 + hoehe * 0.3, hochformat ? -9 : -8);
+  renderer.render(szene, kamera);
+}
+
+neu();
+renderer.setAnimationLoop(bild);
+window.spielBereit = true;
+$('start').disabled = false;
+$('start').textContent = 'Losrutschen';
+</script>
+</body>
+</html>

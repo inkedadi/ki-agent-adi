@@ -1,0 +1,45 @@
+{
+ "stand": "2026-12-27",
+ "stichwort": "PINGUIN",
+ "titel": "Mit Claude ein 3D-Spiel bauen, ohne zu programmieren",
+ "programm": "Claude",
+ "stichworte": [
+  "claude",
+  "spiel",
+  "3d",
+  "browser",
+  "bauen"
+ ],
+ "kurz": "Zwei Eingaben, und Claude schreibt dir ein Spiel für den Browser. Mein Pinguin-Spiel aus dem Reel kannst du hier gleich selbst spielen.",
+ "ergebnis": "Eine einzige Datei, die du im Browser öffnest und spielst.",
+ "brauchst": [
+  {
+   "text": "Ein Konto bei Claude. Gebaut habe ich mit Sonnet 5.6, dem Standardmodell im kostenlosen Tarif, selbst aber in einem bezahlten Konto",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  "Öffne claude.ai und schick den ersten Prompt unten ab. Tausch vorher Figur und Ort gegen deine eigene Idee.",
+  "Speichere die Datei, die Claude dir gibt, mit der Endung .html und öffne sie per Doppelklick. Du brauchst dabei Internet, weil die 3D-Bibliothek online geladen wird.",
+  "Spiel ein paar Runden und achte darauf, was nervt.",
+  "Schick den zweiten Satz hinterher: Läuft sofort, super. Mach es jetzt schöner: Polarlicht am Himmel, Schneestaub hinter dem Pinguin und Schanzen, über die er mit einem Salto springt. Es soll auch auf dem Handy im Hochformat gut aussehen. Gib mir wieder die ganze Datei.",
+  "Sag danach immer genau, was dich stört, zum Beispiel: Die Felsen kommen nach einer Minute zu dicht, mach die Lücken größer."
+ ],
+ "prompt": "Bau mir ein 3D-Spiel für den Browser: Ein Pinguin rutscht nachts auf dem Bauch einen verschneiten Berg hinunter, weicht Tannen und Felsen aus und sammelt Fische. Es wird immer schneller. Steuerung mit den Pfeiltasten und am Handy durch Tippen links oder rechts. Alles in einer einzigen HTML-Datei, auf Deutsch.",
+ "prompt_hinweis": "Mit genau diesem Prompt hat Claude Sonnet 5.6 in meinem Test 57 Sekunden gebraucht. Bei dir kann es länger dauern und das Spiel anders aussehen.",
+ "fehler": "Viele schreiben nur „mach es besser“. Dann rät Claude. Nenn eine Sache, die dich stört, und wie es sein soll.",
+ "hinweise": [
+  "Claude hat das Spiel nicht selbst gespielt und schreibt das auch dazu. Das Ausprobieren bleibt bei dir.",
+  "Ich habe je Eingabe einen Durchlauf gemacht, kein Dauertest."
+ ],
+ "quellen": [
+  {
+   "titel": "Mein Pinguin-Spiel im Browser spielen",
+   "url": "https://inkedadi.github.io/ki-agent-adi/pinguin-abfahrt.html"
+  },
+  {
+   "titel": "Anthropic: Was sind Artefakte und wie nutze ich sie",
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them"
+  }
+ ]
+}
