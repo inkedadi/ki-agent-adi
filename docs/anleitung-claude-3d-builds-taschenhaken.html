@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mit Claude 3D Builds ein Teil für den 3D-Drucker entwerfen – KI-Agent Adi</title>
+<meta name="description" content="Du beschreibst einen Gegenstand, Claude baut das 3D-Modell, und du lässt es rechnerisch belasten.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap seitenkopf anl-kopf">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    <span class="status mono"><i></i> Claude · Stand 27. Dezember 2026</span>
+    <h1>Mit Claude 3D Builds ein Teil für den 3D-Drucker entwerfen</h1>
+    <p class="lead">Du beschreibst einen Gegenstand, Claude baut das 3D-Modell, und du lässt es rechnerisch belasten.</p>
+  </div>
+  <div class="wrap anl">
+    
+    <h2>Das kommt am Ende heraus</h2>
+    <p>Eine Druckdatei, die du ansehen, ändern und weitergeben kannst. Mein Taschenhaken liegt als Beispiel dabei.</p>
+    <h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Claude im Tarif Pro, Max oder Ultra</span></li><li><span class="marke schlecht">bezahlt</span><span>3D-Drucker oder ein Druckdienst, nur zum Drucken</span></li></ul>
+    <h2>Schritt für Schritt</h2>
+    <ol class="projekt-schritte anl-schritte"><li>Öffne Claude und schalte in den Einstellungen bei Fähigkeiten das Erstellen von Dateien ein.</li><li>Miss nach, bevor du schreibst: Wie dick ist die Platte, wie schwer die Tasche, wie breit der Griff? Füg dann den Prompt unten ein.</li><li>Der erste Entwurf braucht mehrere Minuten. Dreh ihn im Editor. Stimmt etwas nicht, klick auf „Ändern“, wähl die Stelle aus und schreib, was anders werden soll.</li><li>Sieh dir den Belastungstest an. Wichtig sind der Sicherheitsfaktor und die Durchbiegung. Steht dort „Zu schwach“, bitte Claude um eine stärkere Fassung.</li><li>Unter „Bauen“ lädst du die Datei herunter. 3MF behält Farben und Druckeinstellungen, STL liest fast jeder Drucker, STEP ist für CAD-Programme.</li></ol>
+    <h2>Dein Prompt</h2>
+    <div class="prompt-box">
+      <pre class="prompt" id="prompt">Nutze 3D Builds und entwirf [Gegenstand] für den 3D-Drucker. Maße: [Maße in mm]. Er soll [Gewicht] kg tragen, Material PETG. Er soll sich ohne Stützen drucken lassen. Mach danach einen Belastungstest mit diesem Gewicht über zwei Jahre und einer Sicherheit von mindestens 3. Fällt der Entwurf durch, verbessere ihn und zeig mir vorher und nachher.</pre>
+      <button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button>
+    </div>
+    <p class="klein">Ersetze die Angaben in den eckigen Klammern. Je genauer die Maße, desto weniger musst du nachbessern.</p>
+    
+    <h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Ohne Maße rät Claude. Dann sieht das Teil gut aus und passt trotzdem nicht.</p>
+    <h2>Gut zu wissen</h2><ul class="liste"><li>Der Belastungstest ist laut Anthropic nur eine Schätzung. Wärme, Rucke, eine nachgiebige Tischplatte und schlechte Druckqualität rechnet er nicht mit.</li><li>Mein Haken ist für eine 25 mm dicke Platte und 5 kg gedacht. Ich habe ihn nicht gedruckt und nicht echt belastet. Lass ihn vor dem Gebrauch von jemandem prüfen, der sich auskennt, und häng nichts Zerbrechliches daran.</li><li>Ein Entwurf verbraucht mehr von deinem Nutzungslimit als ein normaler Chat.</li></ul>
+    <h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://inkedadi.github.io/ki-agent-adi/taschenhaken-3d.zip" target="_blank" rel="noopener">Taschenhaken herunterladen (ZIP mit STL und STEP)</a></li><li><a href="https://claude.com/changelog/design-3d-parts-in-claude" target="_blank" rel="noopener">Anthropic: Ankündigung 3D Builds</a></li><li><a href="https://support.claude.com/en/articles/19151300" target="_blank" rel="noopener">Anthropic: Hilfeseite zu 3D Builds</a></li></ul>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="folgen">Neue Anleitungen folgen auf
+  <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>,
+  <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a> und
+  <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>.</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="matrix.js"></script>
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>

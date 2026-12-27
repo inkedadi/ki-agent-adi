@@ -1,0 +1,54 @@
+{
+ "stand": "2026-12-27",
+ "stichwort": "HAKEN",
+ "titel": "Mit Claude 3D Builds ein Teil für den 3D-Drucker entwerfen",
+ "programm": "Claude",
+ "stichworte": [
+  "claude",
+  "3d builds",
+  "3d-druck",
+  "stl",
+  "belastungstest"
+ ],
+ "kurz": "Du beschreibst einen Gegenstand, Claude baut das 3D-Modell, und du lässt es rechnerisch belasten.",
+ "ergebnis": "Eine Druckdatei, die du ansehen, ändern und weitergeben kannst. Mein Taschenhaken liegt als Beispiel dabei.",
+ "brauchst": [
+  {
+   "text": "Claude im Tarif Pro, Max oder Ultra",
+   "kosten": "bezahlt"
+  },
+  {
+   "text": "3D-Drucker oder ein Druckdienst, nur zum Drucken",
+   "kosten": "bezahlt"
+  }
+ ],
+ "schritte": [
+  "Öffne Claude und schalte in den Einstellungen bei Fähigkeiten das Erstellen von Dateien ein.",
+  "Miss nach, bevor du schreibst: Wie dick ist die Platte, wie schwer die Tasche, wie breit der Griff? Füg dann den Prompt unten ein.",
+  "Der erste Entwurf braucht mehrere Minuten. Dreh ihn im Editor. Stimmt etwas nicht, klick auf „Ändern“, wähl die Stelle aus und schreib, was anders werden soll.",
+  "Sieh dir den Belastungstest an. Wichtig sind der Sicherheitsfaktor und die Durchbiegung. Steht dort „Zu schwach“, bitte Claude um eine stärkere Fassung.",
+  "Unter „Bauen“ lädst du die Datei herunter. 3MF behält Farben und Druckeinstellungen, STL liest fast jeder Drucker, STEP ist für CAD-Programme."
+ ],
+ "prompt": "Nutze 3D Builds und entwirf [Gegenstand] für den 3D-Drucker. Maße: [Maße in mm]. Er soll [Gewicht] kg tragen, Material PETG. Er soll sich ohne Stützen drucken lassen. Mach danach einen Belastungstest mit diesem Gewicht über zwei Jahre und einer Sicherheit von mindestens 3. Fällt der Entwurf durch, verbessere ihn und zeig mir vorher und nachher.",
+ "prompt_hinweis": "Ersetze die Angaben in den eckigen Klammern. Je genauer die Maße, desto weniger musst du nachbessern.",
+ "fehler": "Ohne Maße rät Claude. Dann sieht das Teil gut aus und passt trotzdem nicht.",
+ "hinweise": [
+  "Der Belastungstest ist laut Anthropic nur eine Schätzung. Wärme, Rucke, eine nachgiebige Tischplatte und schlechte Druckqualität rechnet er nicht mit.",
+  "Mein Haken ist für eine 25 mm dicke Platte und 5 kg gedacht. Ich habe ihn nicht gedruckt und nicht echt belastet. Lass ihn vor dem Gebrauch von jemandem prüfen, der sich auskennt, und häng nichts Zerbrechliches daran.",
+  "Ein Entwurf verbraucht mehr von deinem Nutzungslimit als ein normaler Chat."
+ ],
+ "quellen": [
+  {
+   "titel": "Taschenhaken herunterladen (ZIP mit STL und STEP)",
+   "url": "https://inkedadi.github.io/ki-agent-adi/taschenhaken-3d.zip"
+  },
+  {
+   "titel": "Anthropic: Ankündigung 3D Builds",
+   "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+  },
+  {
+   "titel": "Anthropic: Hilfeseite zu 3D Builds",
+   "url": "https://support.claude.com/en/articles/19151300"
+  }
+ ]
+}
