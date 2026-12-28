@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unbekannte Geräte im eigenen WLAN finden – KI-Agent Adi</title>
+<meta name="description" content="Ein Befehl für Windows holt dir die Geräteliste aus deinem Netz, Claude ordnet sie zu. Dein Router-Passwort brauchst du dafür nicht.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Unbekannte Geräte im eigenen WLAN finden">
+<meta property="og:description" content="Ein Befehl für Windows holt dir die Geräteliste aus deinem Netz, Claude ordnet sie zu. Dein Router-Passwort brauchst du dafür nicht.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap anl-kopf">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    
+    <div class="kopf-marke"><span>Anleitung</span>Claude</div>
+    <h1>Unbekannte Geräte im eigenen WLAN finden</h1>
+    <p class="lead">Ein Befehl für Windows holt dir die Geräteliste aus deinem Netz, Claude ordnet sie zu. Dein Router-Passwort brauchst du dafür nicht.</p>
+    <ul class="fakten"><li>6 Schritte</li><li>kostenlos</li><li>Stand 27. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-wlan-geraete-mit-claude-pruefen.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
+  </div>
+  <div class="wrap anl">
+    
+    <section><h2>Das kommt am Ende heraus</h2>
+    <p>Du weißt bei jedem Eintrag, was es wahrscheinlich ist, und welche du noch prüfen musst.</p>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Einen Windows-Rechner, der in deinem eigenen WLAN angemeldet ist</span></li><li><span class="marke gut">kostenlos</span><span>Ein Konto bei Claude. Getestet habe ich mit Sonnet 5.6</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Drück die Windows-Taste, tipp PowerShell und drück Enter. Kopier dann alle drei Zeilen, füg sie ein und drück noch einmal Enter. Der Befehl fragt nur, wer im Netz antwortet, und ändert nichts. Bei mir dauerte das rund 14 Sekunden.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Windows PowerShell</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-1.jpg" alt="Bild zu Schritt 1"></figure><div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt-1">Kopieren</button></div>
+      <pre class="prompt" id="prompt-1">$k=@(Get-NetIPConfiguration|? IPv4DefaultGateway)[0]; $n=@($k.IPv4Address)[0].IPAddress -replace &#x27;\d+$&#x27;
+$p=1..254|%{(New-Object Net.NetworkInformation.Ping).SendPingAsync(&quot;$n$_&quot;,3000)}; $ok=$p.Result|? Status -eq Success|%{&quot;$($_.Address)&quot;}
+Get-NetNeighbor &quot;$n*&quot;|? {$_.IPAddress -in $ok -or $_.State -eq &#x27;Reachable&#x27;}|%{&quot;$(@((Resolve-DnsName $_.IPAddress -QuickTimeout -ea 0).NameHost)[0]) | $($_.LinkLayerAddress)&quot;}</pre>
+    </div></div></li><li><div class="schritt-inhalt"><p>Jetzt steht da je Zeile der Name und die Geräteadresse. Manche Geräte haben keinen Namen, das ist normal. Markier die Liste und kopier sie.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Windows PowerShell</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-2.jpg" alt="Bild zu Schritt 2"></figure></div></li><li><div class="schritt-inhalt"><p>Öffne claude.ai, füg den Prompt von unten ein und direkt darunter deine Liste.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-3.jpg" alt="Bild zu Schritt 3"></figure></div></li><li><div class="schritt-inhalt"><p>Geh die Antwort durch. Bei mir waren sechs von elf Einträgen klar, fünf hat Claude als unklar markiert.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-4.jpg" alt="Bild zu Schritt 4"></figure></div></li><li><div class="schritt-inhalt"><p>Zieh die unklaren Kandidaten einzeln vom Strom, warte ein, zwei Minuten und starte den Befehl noch einmal. Fehlt ein Eintrag, hast du das Gerät gefunden.</p></div></li><li><div class="schritt-inhalt"><p>Bleibt einer übrig, den niemand kennt, ändere dein WLAN-Passwort. Bei der FRITZ!Box steht das unter WLAN, Sicherheit, Verschlüsselung. Danach meldest du deine eigenen Geräte neu an.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>fritz.com</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-5.jpg" alt="Bild zu Schritt 6"></figure></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <pre class="prompt" id="prompt">Das ist die Geräteliste aus meinem eigenen WLAN. Sag mir bei jedem Gerät, was es wahrscheinlich ist und woran du das erkennst. Markiere alles, was du nicht zuordnen kannst, und sag mir, wie ich es herausfinde.</pre>
+    </div>
+    <p class="klein">Mit diesem Wortlaut hat Claude Sonnet 5.6 bei mir 18 Sekunden gebraucht.</p></section>
+    
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Gib Claude nicht dein Router-Passwort. Für die Zuordnung reichen Name und Geräteadresse.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Prüf nur dein eigenes Netz.</li><li>Handys und Tablets melden sich oft mit einer zufälligen Adresse, damit man sie nicht verfolgen kann. Den Hersteller erkennt Claude dann nicht. Vergleich die Adresse in den WLAN-Einstellungen des Geräts.</li><li>Geräte, die schlafen oder aus sind, fehlen in der Liste. Manche Rechner antworten auch gar nicht. Die vollständige Liste zeigt dein Router, bei der FRITZ!Box unter Heimnetz, Netzwerk.</li><li>Claude rät anhand von Namen und Adressen und kann falsch liegen. Zwei Einträge können auch dasselbe Gerät sein, bei mir war das der Repeater.</li><li>Der Rechner, auf dem du den Befehl startest, steht selbst nicht in der Liste.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://fritz.com/apps/knowledge-base/FRITZ-Box-7510/3453_Unbekannte-Gerate-in-der-Mesh-Ubersicht" target="_blank" rel="noopener">FRITZ!: Unbekannte Geräte in der Mesh-Übersicht</a></li><li><a href="https://support.apple.com/en-us/102509" target="_blank" rel="noopener">Apple: Private WLAN-Adressen verwenden</a></li><li><a href="https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Router-WLAN-VPN/router-wlan-vpn_node.html" target="_blank" rel="noopener">BSI: Router, WLAN und VPN sicher einrichten</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-wlan-geraete-mit-claude-pruefen.html">https://inkedadi.github.io/ki-agent-adi/anleitung-wlan-geraete-mit-claude-pruefen.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>

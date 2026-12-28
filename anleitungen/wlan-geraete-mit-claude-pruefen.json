@@ -1,0 +1,81 @@
+{
+ "stand": "2026-12-27",
+ "stichwort": "WLAN",
+ "titel": "Unbekannte Geräte im eigenen WLAN finden",
+ "programm": "Claude",
+ "stichworte": [
+  "claude",
+  "wlan",
+  "heimnetz",
+  "sicherheit",
+  "router",
+  "powershell"
+ ],
+ "kurz": "Ein Befehl für Windows holt dir die Geräteliste aus deinem Netz, Claude ordnet sie zu. Dein Router-Passwort brauchst du dafür nicht.",
+ "ergebnis": "Du weißt bei jedem Eintrag, was es wahrscheinlich ist, und welche du noch prüfen musst.",
+ "brauchst": [
+  {
+   "text": "Einen Windows-Rechner, der in deinem eigenen WLAN angemeldet ist",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Ein Konto bei Claude. Getestet habe ich mit Sonnet 5.6",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  {
+   "text": "Drück die Windows-Taste, tipp PowerShell und drück Enter. Kopier dann alle drei Zeilen, füg sie ein und drück noch einmal Enter. Der Befehl fragt nur, wer im Netz antwortet, und ändert nichts. Bei mir dauerte das rund 14 Sekunden.",
+   "bild": "wlan-geraete-mit-claude-pruefen-1.jpg",
+   "url": "Windows PowerShell",
+   "prompt": "$k=@(Get-NetIPConfiguration|? IPv4DefaultGateway)[0]; $n=@($k.IPv4Address)[0].IPAddress -replace '\\d+$'\n$p=1..254|%{(New-Object Net.NetworkInformation.Ping).SendPingAsync(\"$n$_\",3000)}; $ok=$p.Result|? Status -eq Success|%{\"$($_.Address)\"}\nGet-NetNeighbor \"$n*\"|? {$_.IPAddress -in $ok -or $_.State -eq 'Reachable'}|%{\"$(@((Resolve-DnsName $_.IPAddress -QuickTimeout -ea 0).NameHost)[0]) | $($_.LinkLayerAddress)\"}"
+  },
+  {
+   "text": "Jetzt steht da je Zeile der Name und die Geräteadresse. Manche Geräte haben keinen Namen, das ist normal. Markier die Liste und kopier sie.",
+   "bild": "wlan-geraete-mit-claude-pruefen-2.jpg",
+   "url": "Windows PowerShell"
+  },
+  {
+   "text": "Öffne claude.ai, füg den Prompt von unten ein und direkt darunter deine Liste.",
+   "bild": "wlan-geraete-mit-claude-pruefen-3.jpg",
+   "url": "claude.ai"
+  },
+  {
+   "text": "Geh die Antwort durch. Bei mir waren sechs von elf Einträgen klar, fünf hat Claude als unklar markiert.",
+   "bild": "wlan-geraete-mit-claude-pruefen-4.jpg",
+   "url": "claude.ai"
+  },
+  {
+   "text": "Zieh die unklaren Kandidaten einzeln vom Strom, warte ein, zwei Minuten und starte den Befehl noch einmal. Fehlt ein Eintrag, hast du das Gerät gefunden."
+  },
+  {
+   "text": "Bleibt einer übrig, den niemand kennt, ändere dein WLAN-Passwort. Bei der FRITZ!Box steht das unter WLAN, Sicherheit, Verschlüsselung. Danach meldest du deine eigenen Geräte neu an.",
+   "bild": "wlan-geraete-mit-claude-pruefen-5.jpg",
+   "url": "fritz.com"
+  }
+ ],
+ "prompt": "Das ist die Geräteliste aus meinem eigenen WLAN. Sag mir bei jedem Gerät, was es wahrscheinlich ist und woran du das erkennst. Markiere alles, was du nicht zuordnen kannst, und sag mir, wie ich es herausfinde.",
+ "prompt_hinweis": "Mit diesem Wortlaut hat Claude Sonnet 5.6 bei mir 18 Sekunden gebraucht.",
+ "fehler": "Gib Claude nicht dein Router-Passwort. Für die Zuordnung reichen Name und Geräteadresse.",
+ "hinweise": [
+  "Prüf nur dein eigenes Netz.",
+  "Handys und Tablets melden sich oft mit einer zufälligen Adresse, damit man sie nicht verfolgen kann. Den Hersteller erkennt Claude dann nicht. Vergleich die Adresse in den WLAN-Einstellungen des Geräts.",
+  "Geräte, die schlafen oder aus sind, fehlen in der Liste. Manche Rechner antworten auch gar nicht. Die vollständige Liste zeigt dein Router, bei der FRITZ!Box unter Heimnetz, Netzwerk.",
+  "Claude rät anhand von Namen und Adressen und kann falsch liegen. Zwei Einträge können auch dasselbe Gerät sein, bei mir war das der Repeater.",
+  "Der Rechner, auf dem du den Befehl startest, steht selbst nicht in der Liste."
+ ],
+ "quellen": [
+  {
+   "titel": "FRITZ!: Unbekannte Geräte in der Mesh-Übersicht",
+   "url": "https://fritz.com/apps/knowledge-base/FRITZ-Box-7510/3453_Unbekannte-Gerate-in-der-Mesh-Ubersicht"
+  },
+  {
+   "titel": "Apple: Private WLAN-Adressen verwenden",
+   "url": "https://support.apple.com/en-us/102509"
+  },
+  {
+   "titel": "BSI: Router, WLAN und VPN sicher einrichten",
+   "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Router-WLAN-VPN/router-wlan-vpn_node.html"
+  }
+ ]
+}
