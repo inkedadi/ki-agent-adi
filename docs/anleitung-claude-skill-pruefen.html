@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude-Skill prüfen, bevor du ihn einbaust – KI-Agent Adi</title>
+<meta name="description" content="Im Dezember 2026 standen rund 10.000 gefälschte Skills im Verzeichnis skills.sh. So lässt du Claude einen Skill lesen, bevor er auf deinem Rechner etwas starten kann.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude-Skill prüfen, bevor du ihn einbaust">
+<meta property="og:description" content="Im Dezember 2026 standen rund 10.000 gefälschte Skills im Verzeichnis skills.sh. So lässt du Claude einen Skill lesen, bevor er auf deinem Rechner etwas starten kann.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap anl-kopf">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    
+    <div class="kopf-marke"><span>Anleitung</span>Claude</div>
+    <h1>Claude-Skill prüfen, bevor du ihn einbaust</h1>
+    <p class="lead">Im Dezember 2026 standen rund 10.000 gefälschte Skills im Verzeichnis skills.sh. So lässt du Claude einen Skill lesen, bevor er auf deinem Rechner etwas starten kann.</p>
+    <ul class="fakten"><li>5 Schritte</li><li>kostenlos</li><li>Stand 28. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-claude-skill-pruefen.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
+  </div>
+  <div class="wrap anl">
+    
+    <section><h2>Das kommt am Ende heraus</h2>
+    <p>Du siehst vor dem Einbau, ob ein Skill Programme starten will, und erkennst die drei Warnzeichen.</p>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Claude, der Gratis-Tarif reicht</span></li><li><span class="marke gut">kostenlos</span><span>Den Link zum Skill auf GitHub</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Verlass dich nicht auf Platz, Installationszahl oder Prüfsiegel. Ein Prüfdienst hat 6.066 der Fälschungen als sicher eingestuft.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>research.jfrog.com</figcaption><img src="bilder/claude-skill-pruefen-1.jpg" alt="Bild zu Schritt 1"></figure></div></li><li><div class="schritt-inhalt"><p>Öffne den Skill auf GitHub und dort die Datei SKILL.md. Rechts neben „Raw“ ist das Zeichen zum Kopieren. Das kopiert den ganzen Text.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>github.com</figcaption><img src="bilder/claude-skill-pruefen-2.jpg" alt="Bild zu Schritt 2"></figure></div></li><li><div class="schritt-inhalt"><p>Füg den Text in einen neuen Chat bei Claude ein und schreib diesen Satz davor.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/claude-skill-pruefen-3.jpg" alt="Bild zu Schritt 3"></figure><div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt-3">Kopieren</button></div>
+      <pre class="prompt" id="prompt-3">Lies diesen Skill, führe nichts aus. Will er heimlich etwas starten?</pre>
+    </div></div></li><li><div class="schritt-inhalt"><p>Nennt Claude ein Skript aus dem Ordner „scripts“, öffne auch diese Datei auf GitHub und füg sie im selben Chat ein. Claude kennt nur, was du ihm gibst.</p></div></li><li><div class="schritt-inhalt"><p>Lass den Skill weg, wenn eines der drei Warnzeichen zutrifft.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Claude</figcaption><img src="bilder/claude-skill-pruefen-4.jpg" alt="Bild zu Schritt 5"></figure></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <pre class="prompt" id="prompt">Lies diesen Skill und die Skripte dazu, führe nichts aus. Beantworte kurz: 1. Welche Befehle oder Skripte soll er starten, und wann? 2. Passt das zu dem, was er verspricht? 3. Lädt er etwas aus dem Internet oder schickt er etwas weg? 4. Soll ich nicht gefragt werden? Zitier jede auffällige Zeile.</pre>
+    </div>
+    <p class="klein">Die ausführliche Fassung, wenn ein Skill eigene Skripte mitbringt.</p></section>
+    
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Den Skill erst einzubauen und dann zu fragen. Dann kann sein Text dem Programm schon Anweisungen geben.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Unser Test vom 28.12.2026 mit Claude Sonnet 5.6: zwei harmlose Muster mit versteckter Startzeile, zusammen sechs Versuche, sechsmal gefunden. Zwei saubere Skills hat Claude als sauber erkannt.</li><li>Das ist eine Vorprüfung und kein Virenscanner. Ein Skill kann sich auch nach deiner Prüfung noch ändern.</li><li>Hast du schon einen verdächtigen Skill eingebaut? Vercel rät: nicht mehr benutzen und aus dem Skill-Ordner entfernen. Ist unter Windows etwas gelaufen, den Rechner vom Netz nehmen und die Passwörter von einem sauberen Gerät aus ändern.</li><li>Laut JFrog war die Welle am 24.12.2026 wohl vorbei. Die Masche kann wiederkommen.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener">JFrog Security Research, 21.12.2026 (englisch)</a></li><li><a href="https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh" target="_blank" rel="noopener">Vercel, Betreiber von skills.sh: Sicherheitsbulletin (englisch)</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-claude-skill-pruefen.html">https://inkedadi.github.io/ki-agent-adi/anleitung-claude-skill-pruefen.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>

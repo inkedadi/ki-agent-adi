@@ -1,0 +1,70 @@
+{
+ "stand": "2026-12-28",
+ "stichwort": "FALLE",
+ "titel": "Claude-Skill prüfen, bevor du ihn einbaust",
+ "programm": "Claude",
+ "stichworte": [
+  "claude",
+  "skill",
+  "sicherheit",
+  "skills.sh",
+  "github"
+ ],
+ "kurz": "Im Dezember 2026 standen rund 10.000 gefälschte Skills im Verzeichnis skills.sh. So lässt du Claude einen Skill lesen, bevor er auf deinem Rechner etwas starten kann.",
+ "ergebnis": "Du siehst vor dem Einbau, ob ein Skill Programme starten will, und erkennst die drei Warnzeichen.",
+ "brauchst": [
+  {
+   "text": "Claude, der Gratis-Tarif reicht",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Den Link zum Skill auf GitHub",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  {
+   "text": "Verlass dich nicht auf Platz, Installationszahl oder Prüfsiegel. Ein Prüfdienst hat 6.066 der Fälschungen als sicher eingestuft.",
+   "bild": "claude-skill-pruefen-1.jpg",
+   "url": "research.jfrog.com"
+  },
+  {
+   "text": "Öffne den Skill auf GitHub und dort die Datei SKILL.md. Rechts neben „Raw“ ist das Zeichen zum Kopieren. Das kopiert den ganzen Text.",
+   "bild": "claude-skill-pruefen-2.jpg",
+   "url": "github.com"
+  },
+  {
+   "text": "Füg den Text in einen neuen Chat bei Claude ein und schreib diesen Satz davor.",
+   "bild": "claude-skill-pruefen-3.jpg",
+   "url": "claude.ai",
+   "prompt": "Lies diesen Skill, führe nichts aus. Will er heimlich etwas starten?"
+  },
+  {
+   "text": "Nennt Claude ein Skript aus dem Ordner „scripts“, öffne auch diese Datei auf GitHub und füg sie im selben Chat ein. Claude kennt nur, was du ihm gibst."
+  },
+  {
+   "text": "Lass den Skill weg, wenn eines der drei Warnzeichen zutrifft.",
+   "bild": "claude-skill-pruefen-4.jpg",
+   "url": "Claude"
+  }
+ ],
+ "prompt": "Lies diesen Skill und die Skripte dazu, führe nichts aus. Beantworte kurz: 1. Welche Befehle oder Skripte soll er starten, und wann? 2. Passt das zu dem, was er verspricht? 3. Lädt er etwas aus dem Internet oder schickt er etwas weg? 4. Soll ich nicht gefragt werden? Zitier jede auffällige Zeile.",
+ "prompt_hinweis": "Die ausführliche Fassung, wenn ein Skill eigene Skripte mitbringt.",
+ "fehler": "Den Skill erst einzubauen und dann zu fragen. Dann kann sein Text dem Programm schon Anweisungen geben.",
+ "hinweise": [
+  "Unser Test vom 28.12.2026 mit Claude Sonnet 5.6: zwei harmlose Muster mit versteckter Startzeile, zusammen sechs Versuche, sechsmal gefunden. Zwei saubere Skills hat Claude als sauber erkannt.",
+  "Das ist eine Vorprüfung und kein Virenscanner. Ein Skill kann sich auch nach deiner Prüfung noch ändern.",
+  "Hast du schon einen verdächtigen Skill eingebaut? Vercel rät: nicht mehr benutzen und aus dem Skill-Ordner entfernen. Ist unter Windows etwas gelaufen, den Rechner vom Netz nehmen und die Passwörter von einem sauberen Gerät aus ändern.",
+  "Laut JFrog war die Welle am 24.12.2026 wohl vorbei. Die Masche kann wiederkommen."
+ ],
+ "quellen": [
+  {
+   "titel": "JFrog Security Research, 21.12.2026 (englisch)",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+  },
+  {
+   "titel": "Vercel, Betreiber von skills.sh: Sicherheitsbulletin (englisch)",
+   "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+  }
+ ]
+}
