@@ -1,0 +1,78 @@
+{
+ "stand": "2026-12-28",
+ "stichwort": "FABLE",
+ "titel": "Claude Fable auswählen und nicht unbemerkt verlieren",
+ "programm": "Claude",
+ "stichworte": [
+  "claude",
+  "mythos",
+  "fable",
+  "opus",
+  "modellauswahl"
+ ],
+ "kurz": "Claude Mythos bekommen nur geprüfte Organisationen. Dasselbe Grundmodell kannst du als Fable 5.2 nutzen. Hier steht, wo du es einstellst, was es kostet und wann Claude auf ein älteres Modell wechselt.",
+ "ergebnis": "Du weißt, welches Modell dir gerade antwortet, und holst Fable mit zwei Klicks zurück.",
+ "brauchst": [
+  {
+   "text": "Einen Bezahl-Tarif von Claude. Im Gratis-Tarif gibt es Fable nicht",
+   "kosten": "bezahlt"
+  }
+ ],
+ "schritte": [
+  {
+   "text": "Öffne claude.ai oder die Claude-App und klick beim Eingabefeld auf den Modellnamen, zum Beispiel „Opus 5.6“."
+  },
+  {
+   "text": "Wähl Fable 5.2. Claude beschreibt es selbst mit „Für deine schwierigsten Herausforderungen“.",
+   "bild": "claude-fable-statt-mythos-1.jpg",
+   "url": "claude.ai"
+  },
+  {
+   "text": "Behalte den Modellnamen im Blick. Bei heiklen Themen wie Hackerangriffen oder biologischer Forschung antwortet stattdessen ein älteres Opus. Claude zeigt dazu einen Hinweis.",
+   "bild": "claude-fable-statt-mythos-2.jpg",
+   "url": "support.claude.com"
+  },
+  {
+   "text": "Nach so einem Wechsel bleibt der ganze Chat beim älteren Modell. Geht es wieder um etwas anderes, wähl Fable selbst wieder aus. Schaltet Claude noch einmal um, steht die heikle Frage noch im Verlauf. Dann fang einen neuen Chat an.",
+   "bild": "claude-fable-statt-mythos-3.jpg",
+   "url": "claude.ai"
+  },
+  {
+   "text": "Schau nach, was dein Tarif erlaubt. Bei Pro bezahlst du Fable über Guthaben. Bei Max und Ultra darfst du bis zur Hälfte deines Wochenlimits dafür verbrauchen.",
+   "bild": "claude-fable-statt-mythos-4.jpg",
+   "url": "support.claude.com"
+  },
+  {
+   "text": "Fang mit Opus an und nimm Fable erst, wenn Opus nicht reicht. So rät es auch Anthropic für die meisten Aufgaben.",
+   "bild": "claude-fable-statt-mythos-5.jpg",
+   "url": "claude.ai"
+  }
+ ],
+ "prompt": "Ich habe diese Aufgabe: [Aufgabe beschreiben]. Lös sie so weit, wie du sicher bist. Sag mir danach ehrlich, an welchen Stellen du unsicher bist und ob sich dafür ein stärkeres Modell lohnt.",
+ "prompt_hinweis": "Damit fängst du bei Opus an. Fable nimmst du nur für die Stellen, die offen bleiben.",
+ "fehler": "Fable für jede Kleinigkeit einzustellen. Es verbraucht dein Limit schneller als die anderen Modelle.",
+ "hinweise": [
+  "Dasselbe Grundmodell heißt nicht, dass du alles bekommst. Bei Fable sind Sperren für Computerangriffe und Biologie eingebaut, die Mythos in diesen Bereichen nicht hat.",
+  "Mythos 5.2 können Organisationen beantragen, die beruflich in der Computersicherheit oder in der biologischen Forschung arbeiten.",
+  "Die Angaben stammen von Anthropic, Stand 28.12.2026. Einen eigenen Vergleich mit Fable habe ich für dieses Reel nicht gemacht.",
+  "Tarife und Grenzen ändern sich oft. Sieh vor dem Bezahlen in der Claude-Hilfe nach."
+ ],
+ "quellen": [
+  {
+   "titel": "Anthropic: Fable 5.2 und Mythos 5.2 (englisch)",
+   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  },
+  {
+   "titel": "Anthropic: Projekt Glasswing (englisch)",
+   "url": "https://www.anthropic.com/glasswing"
+  },
+  {
+   "titel": "Claude-Hilfe: Fable in deinem Tarif",
+   "url": "https://support.claude.com/de/articles/15424964"
+  },
+  {
+   "titel": "Claude-Hilfe: Warum Claude das Modell wechselt",
+   "url": "https://support.claude.com/de/articles/15363606"
+  }
+ ]
+}
