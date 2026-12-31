@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mit Claude eine Wohnung in Blender bauen – KI-Agent Adi</title>
+<meta name="description" content="Claude kann das kostenlose 3D-Programm Blender bedienen. Hier stehen die Einrichtung und die Eingaben, mit denen aus Maßen ein Raum wird.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mit Claude eine Wohnung in Blender bauen">
+<meta property="og:description" content="Claude kann das kostenlose 3D-Programm Blender bedienen. Hier stehen die Einrichtung und die Eingaben, mit denen aus Maßen ein Raum wird.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap anl-kopf">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    
+    <div class="kopf-marke"><span>Anleitung</span>Claude</div>
+    <h1>Mit Claude eine Wohnung in Blender bauen</h1>
+    <p class="lead">Claude kann das kostenlose 3D-Programm Blender bedienen. Hier stehen die Einrichtung und die Eingaben, mit denen aus Maßen ein Raum wird.</p>
+    <ul class="fakten"><li>6 Schritte</li><li>kostenlos</li><li>Stand 29. Dezember 2026</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-claude-wohnung-in-blender.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
+  </div>
+  <div class="wrap anl">
+    
+    <section><h2>Das kommt am Ende heraus</h2>
+    <p>Claude ist mit Blender verbunden, und du hast einen ersten Raum nach deinen eigenen Maßen.</p>
+    </section>
+    <section><h2>Das brauchst du</h2>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Claude-App für den Computer, der Gratis-Tarif reicht</span></li><li><span class="marke gut">kostenlos</span><span>Blender ab Version 4.2 von blender.org</span></li><li><span class="marke gut">kostenlos</span><span>Die Maße deines Raums in Metern</span></li></ul></section>
+    <section class="lang"><h2>Schritt für Schritt</h2>
+    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne die Claude-App auf dem Computer und dort die Konnektoren (Connectors). Such nach „Blender“ und füg ihn hinzu. Im Browser geht das nicht, Claude und Blender müssen auf demselben Rechner laufen.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/claude-wohnung-in-blender-1.jpg" alt="Bild zu Schritt 1"></figure></div></li><li><div class="schritt-inhalt"><p>Öffne im Browser die Seite „Blender MCP Server“ und zieh den Installationslink mit der Maus in das Blender-Fenster. Blender fragt, ob es das Verzeichnis „lab“ hinzufügen soll. Zieh den Link danach ein zweites Mal hinein, dann wird die Erweiterung installiert.</p></div></li><li><div class="schritt-inhalt"><p>Öffne in Blender die Einstellungen (Edit, Preferences, Add-ons), dort BlenderMCP, und klick auf „start MCP server“. Das ist jedes Mal nötig, wenn du Blender neu startest.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>academy.claude.com</figcaption><img src="bilder/claude-wohnung-in-blender-2.jpg" alt="Bild zu Schritt 3"></figure></div></li><li><div class="schritt-inhalt"><p>Beschreib Claude den Raum. Je genauer die Maße, desto besser.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Blender</figcaption><img src="bilder/claude-wohnung-in-blender-3.jpg" alt="Bild zu Schritt 4"></figure><div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt-4">Kopieren</button></div>
+      <pre class="prompt" id="prompt-4">Bau in Blender einen Raum mit 5 mal 4 Metern, 2,50 Meter hoch. An der langen Seite ein Fenster, 2 Meter breit. Gib allen Teilen deutsche Namen und sag mir, was du angelegt hast.</pre>
+    </div></div></li><li><div class="schritt-inhalt"><p>Ändere immer nur eine Sache auf einmal und sieh sie dir an, bevor du weitermachst.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Blender</figcaption><img src="bilder/claude-wohnung-in-blender-4.jpg" alt="Bild zu Schritt 5"></figure><div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt-5">Kopieren</button></div>
+      <pre class="prompt" id="prompt-5">Mach das Sofa grün. Ändere sonst nichts.</pre>
+    </div></div></li><li><div class="schritt-inhalt"><p>Speichere in Blender. Bis dahin gibt es die Änderungen nur in der laufenden Sitzung.</p></div></li></ol></section>
+    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <div class="prompt-box">
+      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <pre class="prompt" id="prompt">Prüf den Raum in Blender, ändere noch nichts. 1. Schwebt etwas oder steckt etwas in einem anderen Teil? 2. Stimmen die Maße mit meinen Angaben überein? 3. Welche Möbel haben eine unrealistische Größe? Nenn mir jedes Teil mit Namen und dem Maß, das nicht passt.</pre>
+    </div>
+    <p class="klein">Damit suchst du Fehler, bevor du ein Bild rechnen lässt. Bei mir schwebte zuerst eine Schale über dem Tisch.</p></section>
+    
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Alles in einen einzigen Satz zu packen. Dann merkst du nicht, welche Änderung schiefgegangen ist.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Meine Wohnung aus dem Reel hat Claude Opus 5.6 über Claude Code gebaut, mit Skripten für Blender 5.3. Den Konnektor beschreibe ich nach der Anleitung von Anthropic, selbst eingerichtet habe ich ihn noch nicht.</li><li>Mit einem Satz entsteht noch keine fertige Wohnung. An meiner habe ich viele Runden nachgebessert, vor allem bei Licht und Stoffen.</li><li>Möbelmodelle und Oberflächen kommen zum Teil von Poly Haven, sie sind frei nutzbar (CC0).</li><li>Das ist ein Entwurf zum Anschauen und ersetzt keine Planung durch Architekten oder Handwerker.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://claude.com/resources/tutorials/using-the-blender-connector-in-claude" target="_blank" rel="noopener">Anthropic: Using the Blender Connector in Claude (englisch)</a></li><li><a href="https://polyhaven.com" target="_blank" rel="noopener">Poly Haven, freie 3D-Modelle und Oberflächen (englisch)</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-claude-wohnung-in-blender.html">https://inkedadi.github.io/ki-agent-adi/anleitung-claude-wohnung-in-blender.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>

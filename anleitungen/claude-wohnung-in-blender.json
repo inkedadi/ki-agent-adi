@@ -1,0 +1,79 @@
+{
+ "stand": "2026-12-29",
+ "stichwort": "WOHNUNG",
+ "titel": "Mit Claude eine Wohnung in Blender bauen",
+ "programm": "Claude",
+ "stichworte": [
+  "claude",
+  "blender",
+  "3d",
+  "wohnung",
+  "grundriss"
+ ],
+ "kurz": "Claude kann das kostenlose 3D-Programm Blender bedienen. Hier stehen die Einrichtung und die Eingaben, mit denen aus Maßen ein Raum wird.",
+ "ergebnis": "Claude ist mit Blender verbunden, und du hast einen ersten Raum nach deinen eigenen Maßen.",
+ "brauchst": [
+  {
+   "text": "Claude-App für den Computer, der Gratis-Tarif reicht",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Blender ab Version 4.2 von blender.org",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Die Maße deines Raums in Metern",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  {
+   "text": "Öffne die Claude-App auf dem Computer und dort die Konnektoren (Connectors). Such nach „Blender“ und füg ihn hinzu. Im Browser geht das nicht, Claude und Blender müssen auf demselben Rechner laufen.",
+   "bild": "claude-wohnung-in-blender-1.jpg",
+   "url": "claude.ai"
+  },
+  {
+   "text": "Öffne im Browser die Seite „Blender MCP Server“ und zieh den Installationslink mit der Maus in das Blender-Fenster. Blender fragt, ob es das Verzeichnis „lab“ hinzufügen soll. Zieh den Link danach ein zweites Mal hinein, dann wird die Erweiterung installiert.",
+   "url": "blender.org/lab/mcp-server"
+  },
+  {
+   "text": "Öffne in Blender die Einstellungen (Edit, Preferences, Add-ons), dort BlenderMCP, und klick auf „start MCP server“. Das ist jedes Mal nötig, wenn du Blender neu startest.",
+   "bild": "claude-wohnung-in-blender-2.jpg",
+   "url": "academy.claude.com"
+  },
+  {
+   "text": "Beschreib Claude den Raum. Je genauer die Maße, desto besser.",
+   "bild": "claude-wohnung-in-blender-3.jpg",
+   "url": "Blender",
+   "prompt": "Bau in Blender einen Raum mit 5 mal 4 Metern, 2,50 Meter hoch. An der langen Seite ein Fenster, 2 Meter breit. Gib allen Teilen deutsche Namen und sag mir, was du angelegt hast."
+  },
+  {
+   "text": "Ändere immer nur eine Sache auf einmal und sieh sie dir an, bevor du weitermachst.",
+   "bild": "claude-wohnung-in-blender-4.jpg",
+   "url": "Blender",
+   "prompt": "Mach das Sofa grün. Ändere sonst nichts."
+  },
+  {
+   "text": "Speichere in Blender. Bis dahin gibt es die Änderungen nur in der laufenden Sitzung."
+  }
+ ],
+ "prompt": "Prüf den Raum in Blender, ändere noch nichts. 1. Schwebt etwas oder steckt etwas in einem anderen Teil? 2. Stimmen die Maße mit meinen Angaben überein? 3. Welche Möbel haben eine unrealistische Größe? Nenn mir jedes Teil mit Namen und dem Maß, das nicht passt.",
+ "prompt_hinweis": "Damit suchst du Fehler, bevor du ein Bild rechnen lässt. Bei mir schwebte zuerst eine Schale über dem Tisch.",
+ "fehler": "Alles in einen einzigen Satz zu packen. Dann merkst du nicht, welche Änderung schiefgegangen ist.",
+ "hinweise": [
+  "Meine Wohnung aus dem Reel hat Claude Opus 5.6 über Claude Code gebaut, mit Skripten für Blender 5.3. Den Konnektor beschreibe ich nach der Anleitung von Anthropic, selbst eingerichtet habe ich ihn noch nicht.",
+  "Mit einem Satz entsteht noch keine fertige Wohnung. An meiner habe ich viele Runden nachgebessert, vor allem bei Licht und Stoffen.",
+  "Möbelmodelle und Oberflächen kommen zum Teil von Poly Haven, sie sind frei nutzbar (CC0).",
+  "Das ist ein Entwurf zum Anschauen und ersetzt keine Planung durch Architekten oder Handwerker."
+ ],
+ "quellen": [
+  {
+   "titel": "Anthropic: Using the Blender Connector in Claude (englisch)",
+   "url": "https://claude.com/resources/tutorials/using-the-blender-connector-in-claude"
+  },
+  {
+   "titel": "Poly Haven, freie 3D-Modelle und Oberflächen (englisch)",
+   "url": "https://polyhaven.com"
+  }
+ ]
+}
