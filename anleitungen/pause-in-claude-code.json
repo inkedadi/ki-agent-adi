@@ -1,0 +1,86 @@
+{
+ "stand": "2027-01-01",
+ "stichwort": "PAUSE",
+ "titel": "Pause machen, ohne dass Claude Code dein Limit frisst",
+ "programm": "Claude Code",
+ "kopfbild": "pause-in-claude-code-titel.jpg",
+ "stichworte": [
+  "claude code",
+  "limit",
+  "pause",
+  "übergabe",
+  "usage"
+ ],
+ "kurz": "Nach einer Stunde Pause liest Claude Code den ganzen Chat neu ein. In langen Chats ist das die teuerste Antwort des Tages. So umgehst du sie.",
+ "ergebnis": "Du machst Pause, kommst wieder und arbeitest in einem frischen Chat weiter, der alles Wichtige schon weiß.",
+ "brauchst": [
+  {
+   "text": "Claude Code mit einem Claude-Abo (Pro oder Max)",
+   "kosten": "bezahlt"
+  },
+  {
+   "text": "Einen langen Chat, in dem du nach der Pause weitermachen willst",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  {
+   "titel": "Nachsehen, ob die Stunde um ist",
+   "text": "Tippe den Befehl ein und such unter „Session“ die Zeile „Prompt cache (main)“. Steht dort „warm“, schreibst du einfach weiter. Steht dort „cold“, wird mit der nächsten Nachricht alles neu eingelesen.",
+   "weg": [
+    "Claude Code",
+    "/usage",
+    "Session",
+    "Prompt cache"
+   ],
+   "bild": "pause-in-claude-code-1.jpg",
+   "prompt": "/usage"
+  },
+  {
+   "titel": "Vor der Pause eine Übergabe verlangen",
+   "text": "Mach das, bevor du aufstehst. Solange der Chat noch griffbereit ist, kostet die Übergabe fast nichts.",
+   "bild": "pause-in-claude-code-2.jpg",
+   "prompt": "Schreib mir eine Übergabe."
+  },
+  {
+   "titel": "Nach der Pause neu anfangen",
+   "text": "Kopier die Übergabe, leer den Chat und füg sie als erste Nachricht ein. Der alte Chat bleibt gespeichert, mit /resume kommst du zurück.",
+   "weg": [
+    "Claude Code",
+    "/clear",
+    "Übergabe einfügen"
+   ],
+   "bild": "pause-in-claude-code-3.jpg",
+   "prompt": "/clear"
+  },
+  {
+   "titel": "Oder den Chat vorher eindampfen",
+   "text": "Bleibst du an derselben Aufgabe, geht es auch ohne neuen Chat. Der Befehl fasst den Verlauf zusammen. Auch hier gilt: vor der Pause, nicht danach.",
+   "weg": [
+    "Claude Code",
+    "/compact"
+   ],
+   "prompt": "/compact"
+  }
+ ],
+ "prompt": "Ich mache jetzt Pause. Schreib eine Übergabe für einen neuen Chat: Ziel, Entscheidungen mit Zahlen, was offen ist und wer es macht, nächster Schritt. Höchstens 15 Zeilen.",
+ "prompt_hinweis": "Die ausführliche Fassung für Schritt 2. Damit fehlt im neuen Chat nichts Wichtiges.",
+ "fehler": "Nach der langen Pause erst mal nur „Danke“ oder „Weiter“ zu schreiben. Auch dafür wird der ganze Chat neu gelesen.",
+ "hinweise": [
+  "Gemessen an 433 eigenen Pausen vom 25. Dezember 2026 bis 1. Januar 2027, nur Chats über 200.000 Tokens mit Opus 5.6. Bis eine Stunde Pause kostete die nächste Antwort in der Mitte 0,11 Dollar, danach 2,69 Dollar, gerechnet nach Anthropics Preisliste.",
+  "In kurzen Chats ist der Unterschied klein. Dann kannst du dir die Übergabe sparen.",
+  "Wie genau Anthropic das auf dein Abo-Limit anrechnet, ist nicht veröffentlicht.",
+  "Mit API-Schlüssel statt Abo ist schon nach 5 Minuten Schluss.",
+  "Bei sehr langen Chats fasst Claude Code nach rund einer Stunde manchmal selbst zusammen, wenn das Programm offen und der Rechner wach ist. Bei mir passierte das in etwa jeder fünften langen Pause."
+ ],
+ "quellen": [
+  {
+   "titel": "Claude Code: Kosten im Blick behalten (englisch)",
+   "url": "https://code.claude.com/docs/en/costs"
+  },
+  {
+   "titel": "Claude Code: Prompt-Caching (englisch)",
+   "url": "https://code.claude.com/docs/en/prompt-caching"
+  }
+ ]
+}

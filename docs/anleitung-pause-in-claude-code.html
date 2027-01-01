@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pause machen, ohne dass Claude Code dein Limit frisst – KI-Agent Adi</title>
+<meta name="description" content="Nach einer Stunde Pause liest Claude Code den ganzen Chat neu ein. In langen Chats ist das die teuerste Antwort des Tages. So umgehst du sie.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pause machen, ohne dass Claude Code dein Limit frisst">
+<meta property="og:description" content="Nach einer Stunde Pause liest Claude Code den ganzen Chat neu ein. In langen Chats ist das die teuerste Antwort des Tages. So umgehst du sie.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap anl-kopf mit-titel">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    <figure class="kopfbild"><img src="bilder/pause-in-claude-code-titel.jpg" alt=""></figure>
+    <div class="kopf-marke"><span>Anleitung</span>Claude Code</div>
+    <h1 class="titel">Pause machen, ohne dass <mark>Claude Code dein Limit frisst</mark></h1>
+    <p class="lead">Nach einer Stunde Pause liest Claude Code den ganzen Chat neu ein. In langen Chats ist das die teuerste Antwort des Tages. So umgehst du sie.</p>
+    <ul class="fakten"><li>4 Schritte</li><li>teils bezahlt</li><li>Stand 1. Januar 2027</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-pause-in-claude-code.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
+  </div>
+  <div class="wrap anl">
+    
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Du machst Pause, kommst wieder und arbeitest in einem frischen Chat weiter, der alles Wichtige schon weiß.</p>
+    
+    <h3>Das brauchst du</h3>
+    <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Claude Code mit einem Claude-Abo (Pro oder Max)</span></li><li><span class="marke gut">kostenlos</span><span>Einen langen Chat, in dem du nach der Pause weitermachen willst</span></li></ul></section>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><h3 class="titel">Nachsehen, ob <mark>die Stunde um ist</mark></h3><p class="weg"><span>Claude Code</span> <span>/usage</span> <span>Session</span> <span>Prompt cache</span></p><figure class="bild"><img src="bilder/pause-in-claude-code-1.jpg" alt="Bild zu Schritt 1"></figure><p class="merke">Tippe den Befehl ein und such unter „Session“ die Zeile „Prompt cache (main)“. Steht dort „warm“, schreibst du einfach weiter. Steht dort „cold“, wird mit der nächsten Nachricht alles neu eingelesen.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-1">Kopieren</button></div>
+      <pre class="prompt" id="prompt-1">/usage</pre>
+    </div></li><li class="blatt hell"><span class="chip">Schritt 2</span><h3 class="titel">Vor der Pause eine <mark>Übergabe verlangen</mark></h3><figure class="bild"><img src="bilder/pause-in-claude-code-2.jpg" alt="Bild zu Schritt 2"></figure><p class="merke">Mach das, bevor du aufstehst. Solange der Chat noch griffbereit ist, kostet die Übergabe fast nichts.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-2">Kopieren</button></div>
+      <pre class="prompt" id="prompt-2">Schreib mir eine Übergabe.</pre>
+    </div></li><li class="blatt"><span class="chip">Schritt 3</span><h3 class="titel">Nach der Pause <mark>neu anfangen</mark></h3><p class="weg"><span>Claude Code</span> <span>/clear</span> <span>Übergabe einfügen</span></p><figure class="bild"><img src="bilder/pause-in-claude-code-3.jpg" alt="Bild zu Schritt 3"></figure><p class="merke">Kopier die Übergabe, leer den Chat und füg sie als erste Nachricht ein. Der alte Chat bleibt gespeichert, mit /resume kommst du zurück.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-3">Kopieren</button></div>
+      <pre class="prompt" id="prompt-3">/clear</pre>
+    </div></li><li class="blatt hell"><span class="chip">Schritt 4</span><h3 class="titel">Oder den Chat <mark>vorher eindampfen</mark></h3><p class="weg"><span>Claude Code</span> <span>/compact</span></p><p class="merke">Bleibst du an derselben Aufgabe, geht es auch ohne neuen Chat. Der Befehl fasst den Verlauf zusammen. Auch hier gilt: vor der Pause, nicht danach.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-4">Kopieren</button></div>
+      <pre class="prompt" id="prompt-4">/compact</pre>
+    </div></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
+    <div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <pre class="prompt" id="prompt">Ich mache jetzt Pause. Schreib eine Übergabe für einen neuen Chat: Ziel, Entscheidungen mit Zahlen, was offen ist und wer es macht, nächster Schritt. Höchstens 15 Zeilen.</pre>
+    </div>
+    <p class="klein">Die ausführliche Fassung für Schritt 2. Damit fehlt im neuen Chat nichts Wichtiges.</p></section>
+    <section class="blatt hell"><span class="chip">Zum Speichern</span><h2 class="titel">Alle Schritte <mark>auf einen Blick</mark></h2>
+    <ol class="punkte"><li><div><b>Nachsehen, ob die Stunde um ist</b><span>Claude Code › /usage › Session › Prompt cache</span></div></li><li><div><b>Vor der Pause eine Übergabe verlangen</b></div></li><li><div><b>Nach der Pause neu anfangen</b><span>Claude Code › /clear › Übergabe einfügen</span></div></li><li><div><b>Oder den Chat vorher eindampfen</b><span>Claude Code › /compact</span></div></li></ol></section>
+    
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Nach der langen Pause erst mal nur „Danke“ oder „Weiter“ zu schreiben. Auch dafür wird der ganze Chat neu gelesen.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Gemessen an 433 eigenen Pausen vom 25. Dezember 2026 bis 1. Januar 2027, nur Chats über 200.000 Tokens mit Opus 5.6. Bis eine Stunde Pause kostete die nächste Antwort in der Mitte 0,11 Dollar, danach 2,69 Dollar, gerechnet nach Anthropics Preisliste.</li><li>In kurzen Chats ist der Unterschied klein. Dann kannst du dir die Übergabe sparen.</li><li>Wie genau Anthropic das auf dein Abo-Limit anrechnet, ist nicht veröffentlicht.</li><li>Mit API-Schlüssel statt Abo ist schon nach 5 Minuten Schluss.</li><li>Bei sehr langen Chats fasst Claude Code nach rund einer Stunde manchmal selbst zusammen, wenn das Programm offen und der Rechner wach ist. Bei mir passierte das in etwa jeder fünften langen Pause.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://code.claude.com/docs/en/costs" target="_blank" rel="noopener">Claude Code: Kosten im Blick behalten (englisch)</a></li><li><a href="https://code.claude.com/docs/en/prompt-caching" target="_blank" rel="noopener">Claude Code: Prompt-Caching (englisch)</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-pause-in-claude-code.html">https://inkedadi.github.io/ki-agent-adi/anleitung-pause-in-claude-code.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>
