@@ -31,7 +31,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     
     <div class="kopf-marke"><span>Anleitung</span>Claude</div>
-    <h1>Claude-Skill prüfen, bevor du ihn einbaust</h1>
+    <h1 class="titel">Claude-Skill prüfen, <mark>bevor du ihn einbaust</mark></h1>
     <p class="lead">Im Dezember 2026 standen rund 10.000 gefälschte Skills im Verzeichnis skills.sh. So lässt du Claude einen Skill lesen, bevor er auf deinem Rechner etwas starten kann.</p>
     <ul class="fakten"><li>5 Schritte</li><li>kostenlos</li><li>Stand 28. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="anleitung-claude-skill-pruefen.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -39,22 +39,22 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Du siehst vor dem Einbau, ob ein Skill Programme starten will, und erkennst die drei Warnzeichen.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Du siehst vor dem Einbau, ob ein Skill Programme starten will, und erkennst die drei Warnzeichen.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Claude, der Gratis-Tarif reicht</span></li><li><span class="marke gut">kostenlos</span><span>Den Link zum Skill auf GitHub</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Verlass dich nicht auf Platz, Installationszahl oder Prüfsiegel. Ein Prüfdienst hat 6.066 der Fälschungen als sicher eingestuft.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>research.jfrog.com</figcaption><img src="bilder/claude-skill-pruefen-1.jpg" alt="Bild zu Schritt 1"></figure></div></li><li><div class="schritt-inhalt"><p>Öffne den Skill auf GitHub und dort die Datei SKILL.md. Rechts neben „Raw“ ist das Zeichen zum Kopieren. Das kopiert den ganzen Text.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>github.com</figcaption><img src="bilder/claude-skill-pruefen-2.jpg" alt="Bild zu Schritt 2"></figure></div></li><li><div class="schritt-inhalt"><p>Füg den Text in einen neuen Chat bei Claude ein und schreib diesen Satz davor.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/claude-skill-pruefen-3.jpg" alt="Bild zu Schritt 3"></figure><div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt-3">Kopieren</button></div>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>research.jfrog.com</figcaption><img src="bilder/claude-skill-pruefen-1.jpg" alt="Bild zu Schritt 1"></figure><p class="merke">Verlass dich nicht auf Platz, Installationszahl oder Prüfsiegel. Ein Prüfdienst hat 6.066 der Fälschungen als sicher eingestuft.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>github.com</figcaption><img src="bilder/claude-skill-pruefen-2.jpg" alt="Bild zu Schritt 2"></figure><p class="merke">Öffne den Skill auf GitHub und dort die Datei SKILL.md. Rechts neben „Raw“ ist das Zeichen zum Kopieren. Das kopiert den ganzen Text.</p></li><li class="blatt"><span class="chip">Schritt 3</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/claude-skill-pruefen-3.jpg" alt="Bild zu Schritt 3"></figure><p class="merke">Füg den Text in einen neuen Chat bei Claude ein und schreib diesen Satz davor.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-3">Kopieren</button></div>
       <pre class="prompt" id="prompt-3">Lies diesen Skill, führe nichts aus. Will er heimlich etwas starten?</pre>
-    </div></div></li><li><div class="schritt-inhalt"><p>Nennt Claude ein Skript aus dem Ordner „scripts“, öffne auch diese Datei auf GitHub und füg sie im selben Chat ein. Claude kennt nur, was du ihm gibst.</p></div></li><li><div class="schritt-inhalt"><p>Lass den Skill weg, wenn eines der drei Warnzeichen zutrifft.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Claude</figcaption><img src="bilder/claude-skill-pruefen-4.jpg" alt="Bild zu Schritt 5"></figure></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    </div></li><li class="blatt hell"><span class="chip">Schritt 4</span><p class="merke">Nennt Claude ein Skript aus dem Ordner „scripts“, öffne auch diese Datei auf GitHub und füg sie im selben Chat ein. Claude kennt nur, was du ihm gibst.</p></li><li class="blatt"><span class="chip">Schritt 5</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Claude</figcaption><img src="bilder/claude-skill-pruefen-4.jpg" alt="Bild zu Schritt 5"></figure><p class="merke">Lass den Skill weg, wenn eines der drei Warnzeichen zutrifft.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Lies diesen Skill und die Skripte dazu, führe nichts aus. Beantworte kurz: 1. Welche Befehle oder Skripte soll er starten, und wann? 2. Passt das zu dem, was er verspricht? 3. Lädt er etwas aus dem Internet oder schickt er etwas weg? 4. Soll ich nicht gefragt werden? Zitier jede auffällige Zeile.</pre>
     </div>
     <p class="klein">Die ausführliche Fassung, wenn ein Skill eigene Skripte mitbringt.</p></section>
+    
     
     <section><h2>Häufiger Fehler</h2>
     <p class="tipp achtung">Den Skill erst einzubauen und dann zu fragen. Dann kann sein Text dem Programm schon Anweisungen geben.</p></section>

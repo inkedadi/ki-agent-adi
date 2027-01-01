@@ -19,7 +19,6 @@
 .zurueck { display: block; width: fit-content; margin-bottom: 18px; color: var(--leise); text-decoration: none; font-size: .92rem; }
 .zurueck:hover { color: var(--text); }
 .anl { padding-bottom: 40px; }
-.anl > * { max-width: 52em; }
 .anl h2 { font-size: 1.5rem; margin: 40px 0 12px; }
 .anl p, .anl li { color: #D4D4D8; }
 .anl .klein { font-size: .9rem; color: var(--leise); margin-top: 10px; }
@@ -28,9 +27,6 @@
 .anl .liste { margin-top: 12px; }
 .anl .liste li { display: block; padding-left: 16px; position: relative; }
 .anl .liste li::before { content: ''; position: absolute; left: 0; top: .7em; width: 5px; height: 5px; border: 0; border-radius: 50%; background: var(--neon); display: block; }
-.anl-schritte { gap: 14px; }
-.anl-schritte li { font-size: 1.02rem; color: #D4D4D8; grid-template-columns: 30px 1fr; }
-.anl-schritte li::before { height: 28px; font-size: .84rem; }
 .anl .tipp.ki-hinweis { margin-top: 0; }
 .anl .tipp.achtung::before { content: 'Achtung'; }
 .anl h2 + .tipp.achtung::before { content: 'Fehler'; }
@@ -45,7 +41,7 @@
 /* Ausbau 27.12.2026: Look wie in den Reels (Anthrazit, Weiß, Neongelb, schräge Überschrift), Bilder, Druckansicht für die PDF */
 @font-face { font-family: 'Anton'; src: url('fonts/anton.woff2') format('woff2'); font-display: swap; }
 .anl-kopf, .seitenkopf { position: relative; padding: 56px 0 32px; }
-.anl-kopf h1, .seitenkopf h1 { font-family: 'Anton', Impact, sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(2.3rem, 1.5rem + 3.4vw, 4.2rem); line-height: 1.12; letter-spacing: .005em; transform: skewX(-7deg); transform-origin: 0 100%; margin: 18px 0 20px; max-width: 17em; text-wrap: balance; hyphens: manual; }
+.anl-kopf h1, .seitenkopf h1 { font-family: 'Anton', Impact, sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(1.8rem, 1rem + 4vw, 4.2rem); line-height: 1.12; letter-spacing: .005em; transform: skewX(-7deg); transform-origin: 0 100%; margin: 18px 0 20px; max-width: 17em; text-wrap: balance; hyphens: manual; }
 .seitenkopf h1 mark { background: var(--neon); color: #14161C; -webkit-text-fill-color: #14161C; padding: 0 .16em; display: inline-block; }
 .kopf-marke { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: var(--text); }
 .kopf-marke span { background: var(--neon); color: #14161C; padding: 3px 12px; transform: skewX(-9deg); }
@@ -68,11 +64,6 @@
 .fenster figcaption { display: flex; align-items: center; gap: 7px; padding: 9px 14px; font-size: .82rem; color: var(--leise); }
 .fenster figcaption i { width: 9px; height: 9px; border-radius: 50%; background: #4A4F5C; }
 .fenster figcaption i:last-of-type { margin-right: 8px; }
-.anl-schritte { list-style: none; padding: 0; display: grid; gap: 16px; counter-reset: anl; }
-.anl .anl-schritte li { counter-increment: anl; display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 18px; padding: 22px; border: 1px solid var(--rand); border-radius: 18px; background: #1A1D25; }
-.anl .anl-schritte li::before { content: counter(anl); font-family: 'Anton', Impact, sans-serif; font-size: 1.35rem; color: #14161C; background: var(--neon); border: 0; border-radius: 0; width: 42px; height: 42px; display: grid; place-items: center; transform: skewX(-9deg); }
-.schritt-inhalt { min-width: 0; padding-top: 7px; }
-.schritt-inhalt > p { color: var(--text); }
 .prompt-box { border: 1px solid var(--rand-2); border-radius: 14px; overflow: hidden; background: #0F1116; margin-top: 16px; }
 .prompt-kopf { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 8px 8px 16px; border-bottom: 1px solid var(--rand); font-size: .88rem; color: var(--leise); }
 .kopieren { cursor: pointer; min-height: 44px; min-width: 112px; }
@@ -99,9 +90,65 @@
   .anl-kopf.mit-cover > .cover { grid-column: 2; grid-row: 1 / span 2; }
   .cover img { border-radius: 10px; }
   .anl-kopf .btn { flex: 1 1 100%; min-height: 50px; }
-  .anl .anl-schritte li { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 16px; }
   .folge-karte { grid-template-columns: auto 1fr; }
   .folge-karte nav { grid-column: 1 / -1; }
+}
+
+/* Karten-Look 01.01.2027: jede Anleitung ist ein Stapel Karten wie in Sonderprojekte/karten-serien */
+.anl, .anl-kopf { width: min(1040px, 100% - 36px); }
+.anl { display: grid; gap: 22px; }
+.anl > * { min-width: 0; }
+.anl .blatt { position: relative; min-width: 0; overflow: hidden; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; padding: 32px 30px; border-radius: 24px; background: #1A1D25; border: 1px solid var(--rand-2); }
+.anl .blatt.hell { background: #E9E9DC; border-color: #E9E9DC; color: #14161C; }
+.anl .blatt > * { position: relative; z-index: 1; margin-top: 0; margin-bottom: 0; }
+.chip { background: var(--neon); color: #14161C; font-weight: 700; font-size: .84rem; text-transform: uppercase; letter-spacing: .02em; padding: 5px 15px; border-radius: 999px; }
+.hell .chip { background: #14161C; color: var(--neon); }
+.titel { font-family: 'Anton', Impact, sans-serif; font-weight: 400; text-transform: uppercase; letter-spacing: .005em; line-height: 1.36; transform: skewX(-7deg); transform-origin: 0 100%; overflow-wrap: break-word; }
+.anl .titel { font-size: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem); padding-right: 64px; max-width: 100%; }
+.titel mark { background: var(--neon); color: #14161C; -webkit-text-fill-color: #14161C; padding: .02em .2em .06em; border-radius: .14em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.anl .blatt .titel, .anl .blatt h3 { color: #fff; }
+.anl .blatt.hell .titel { color: #14161C; }
+.anl .blatt .titel mark { display: inline-block; max-width: 100%; padding-top: 0; }
+.anl h3:not(.titel) { font-size: 1.1rem; }
+.anl-kopf + .anl { margin-top: 22px; }
+.anl .merke { overflow-wrap: anywhere; width: 100%; padding: 14px 18px; border-left: 5px solid var(--neon); border-radius: 0 10px 10px 0; background: #2A2D35; color: #fff; font-weight: 500; font-size: 1.05rem; line-height: 1.5; }
+.anl .hell .merke { background: #fff; color: #14161C; border-color: #14161C; }
+.weg { display: flex; flex-wrap: wrap; gap: 8px 0; }
+.anl .weg span { overflow-wrap: anywhere; min-width: 0; background: #fff; color: #14161C; font-weight: 700; font-size: .95rem; padding: 6px 13px; border-radius: 9px; }
+.anl .weg span + span::before { content: '›'; position: absolute; margin-left: -28px; color: var(--neon); }
+.anl .weg span + span { margin-left: 26px; }
+.anl .hell .weg span + span::before { color: #14161C; }
+.anl .weg span:last-child { background: var(--neon); }
+.anl .hell .weg span:last-child { background: #14161C; color: var(--neon); }
+.anl .blatt .bild { border: 3px solid var(--neon); }
+.anl .blatt.hell .bild { border-color: #14161C; }
+.anl-schritte { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; counter-reset: anl; }
+.anl .anl-schritte > li { counter-increment: anl; }
+.anl .anl-schritte > li::before { content: none; }
+.anl .anl-schritte > li::after { content: counter(anl); position: absolute; right: 26px; top: 6px; font-family: 'Anton', Impact, sans-serif; font-size: 5.6rem; line-height: 1.2; color: rgba(255, 255, 255, .13); transform: skewX(-9deg); pointer-events: none; }
+.anl .anl-schritte > li.hell::after { color: rgba(20, 22, 28, .14); }
+.anl-schritte > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.anl .blatt .prompt-box { width: 100%; }
+.punkte { list-style: none; padding: 0; width: 100%; display: grid; gap: 12px; counter-reset: p; }
+.anl .punkte li { counter-increment: p; display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 16px; align-items: center; background: #fff; color: #14161C; border-radius: 14px; padding: 14px 16px; }
+.anl .punkte li::before { content: counter(p); width: 46px; height: 46px; display: grid; place-items: center; border: 2px solid #14161C; border-radius: 50%; background: var(--neon); color: #14161C; font: 400 1.35rem 'Anton', Impact, sans-serif; }
+.punkte b { display: block; font-size: 1.1rem; }
+.punkte span { font-size: .95rem; color: #3A3D46; }
+.anl-kopf.mit-titel { overflow: hidden; margin-top: 20px; padding: 26px 30px 32px; border-radius: 28px; border: 1px solid var(--rand-2); min-height: 620px; display: flex; flex-direction: column; align-items: flex-start; background: #14161C; isolation: isolate; }
+.mit-titel .zurueck { margin-bottom: auto; padding: 6px 12px; border-radius: 9px; background: rgba(20, 22, 28, .75); color: #fff; }
+.mit-titel .kopf-marke { margin-top: 260px; }
+.mit-titel .kopfbild { position: absolute; inset: 0 0 0 42%; z-index: -1; }
+.kopfbild img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.kopfbild::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #14161C 0%, rgba(20, 22, 28, .25) 45%, transparent), linear-gradient(0deg, #14161C 0%, transparent 45%); }
+.anl-kopf h1 { line-height: 1.3; }
+
+@media (max-width: 880px) {
+  .anl-schritte { grid-template-columns: minmax(0, 1fr); }
+  .anl .blatt { padding: 24px 18px; border-radius: 20px; }
+  .anl-kopf.mit-titel { margin-top: 10px; padding: 16px 18px 24px; border-radius: 20px; }
+  .mit-titel .kopfbild { inset: 0 0 auto 0; height: 560px; }
+  .kopfbild::after { background: linear-gradient(0deg, #14161C 0%, rgba(20, 22, 28, .7) 35%, transparent 70%); }
+  .anl .titel { padding-right: 48px; }
 }
 
 /* PDF */
@@ -118,10 +165,15 @@
   .fakten { margin-top: 12px; } .fakten li { font-size: 9pt; padding: 2px 10px; }
   .anl { padding: 0; } .anl > * { max-width: none; }
   .anl h2 { font-size: 14pt; margin: 20px 0 8px; break-after: avoid; }
-  .anl p, .anl li, .schritt-inhalt > p, .tipp { color: #22252E !important; }
-  .anl-schritte { gap: 10px; }
-  .anl .anl-schritte li { background: #F4F5F0; border-color: #DADCD2; padding: 12px 14px; break-inside: avoid; gap: 14px; grid-template-columns: 34px minmax(0, 1fr); }
-  .anl .anl-schritte li::before { width: 32px; height: 32px; font-size: 13pt; } .schritt-inhalt { padding-top: 5px; }
+  .anl { gap: 12px; } .tipp, .liste li, .ki-hinweis { color: #22252E !important; }
+  .anl-schritte { gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .anl .blatt { padding: 16px 18px; gap: 10px; border-radius: 14px; break-inside: avoid; }
+  .anl .blatt .brauchst li, .anl .blatt .klein { color: #fff !important; } .anl .nur-pdf { color: #52525B; } .anl-kopf + .anl { margin-top: 12px; }
+  .anl .titel { font-size: 17pt; padding-right: 40px; } .chip { font-size: 8pt; } .anl .merke { font-size: 10pt; padding: 8px 12px; }
+  .anl .anl-schritte > li::after { font-size: 42pt; right: 14px; top: 0; }
+  .anl .punkte li { padding: 7px 12px; grid-template-columns: 32px 1fr; } .anl .punkte li::before { width: 32px; height: 32px; font-size: 12pt; }
+  .anl-kopf.mit-titel { min-height: 0; margin: 0; } .mit-titel .kopf-marke { margin-top: 0; } .mit-titel .kopfbild { inset: 0 0 0 55%; grid-column: auto; height: auto; }
+  .mit-titel h1, .mit-titel .lead, .mit-titel .fakten { max-width: 62%; }
   .brauchst li, .anl .tipp { grid-template-columns: auto 1fr; gap: 12px; }
   .bild { break-inside: avoid; margin-top: 8px; border-color: #C9CBC2; } .bild img { max-height: 215px; }
   .fenster { max-width: 370px; background: #1A1D25; } .fenster img { max-height: none; }

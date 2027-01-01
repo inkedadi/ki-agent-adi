@@ -32,7 +32,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     <figure class="cover"><img src="bilder/eigene-ki-auf-dem-laptop-starten-mit-colibri.jpg" alt="Titelbild des Reels"></figure>
     <div class="kopf-marke"><span>Anleitung</span>Colibri</div>
-    <h1>Eigene KI auf dem Laptop starten mit Colibri</h1>
+    <h1 class="titel">Eigene KI auf dem Laptop <mark>starten mit Colibri</mark></h1>
     <p class="lead">Du startest ein KI-Modell auf deinem eigenen Windows-Rechner und chattest damit im Browser, ohne Abo.</p>
     <ul class="fakten"><li>4 Schritte</li><li>kostenlos</li><li>Stand 27. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="anleitung-eigene-ki-auf-dem-laptop-starten-mit-colibri.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -40,19 +40,19 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Colibri läuft auf deinem Rechner und schlägt dir ein Modell vor, das zu deiner Hardware passt. Du chattest im Browser, gerechnet wird bei dir zu Hause.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Colibri läuft auf deinem Rechner und schlägt dir ein Modell vor, das zu deiner Hardware passt. Du chattest im Browser, gerechnet wird bei dir zu Hause.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Einen Windows-Rechner mit mindestens 8 GB Arbeitsspeicher</span></li><li><span class="marke gut">kostenlos</span><span>Rund 22 GB freien Speicherplatz auf der Festplatte</span></li><li><span class="marke gut">kostenlos</span><span>Einen Browser und eine Internetverbindung für den Download</span></li><li><span class="marke gut">kostenlos</span><span>Colibri selbst (offenes Programm, Lizenz Apache 2.0)</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne im Browser die Seite github.com/JustVugg/colibri. Das ist die Originalseite des Projekts.</p></div></li><li><div class="schritt-inhalt"><p>Klicke auf Code und dann auf Download ZIP. Entpacke die Datei danach.</p></div></li><li><div class="schritt-inhalt"><p>Klicke doppelt auf START-HERE.bat. Die Einrichtung misst deinen Rechner und schlägt ein Modell vor.</p></div></li><li><div class="schritt-inhalt"><p>Übernimm den Vorschlag mit Enter. Dann öffnet sich der Chat im Browser und du kannst loslegen.</p></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><p class="merke">Öffne im Browser die Seite github.com/JustVugg/colibri. Das ist die Originalseite des Projekts.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><p class="merke">Klicke auf Code und dann auf Download ZIP. Entpacke die Datei danach.</p></li><li class="blatt"><span class="chip">Schritt 3</span><p class="merke">Klicke doppelt auf START-HERE.bat. Die Einrichtung misst deinen Rechner und schlägt ein Modell vor.</p></li><li class="blatt hell"><span class="chip">Schritt 4</span><p class="merke">Übernimm den Vorschlag mit Enter. Dann öffnet sich der Chat im Browser und du kannst loslegen.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Ich möchte das kostenlose Programm Colibri auf meinem Windows-Rechner ausprobieren. Es empfiehlt mindestens 8 GB Arbeitsspeicher und 22 GB freien Platz. Stell mir nacheinander kurze Fragen zu meinem Rechner, zum Beispiel zu Arbeitsspeicher und freiem Speicherplatz. Sag mir danach in einfachen Worten, ob mein Rechner dafür reicht und ob ich eher ein kleines Modell nehmen sollte. Erkläre jedes Fachwort in einem Satz.</pre>
     </div>
     <p class="klein">Du kannst den Prompt an Claude oder ein anderes Chat-Programm geben und am Ende deine eigenen Rechnerdaten ergänzen.</p></section>
+    
     
     <section><h2>Häufiger Fehler</h2>
     <p class="tipp achtung">Das große Modell GLM-5.2 hat 429 GB und läuft auf einem Laptop mit 25 GB Arbeitsspeicher sehr langsam: 0,05 bis 0,1 Tokens pro Sekunde, also 10 bis 20 Sekunden für ein Wortstück. Nimm lieber ein kleines Modell, das die Einrichtung vorschlägt.</p></section>

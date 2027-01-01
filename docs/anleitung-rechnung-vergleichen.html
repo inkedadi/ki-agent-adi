@@ -31,7 +31,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     
     <div class="kopf-marke"><span>Anleitung</span>Claude</div>
-    <h1>Angebot und Rechnung mit Claude vergleichen</h1>
+    <h1 class="titel">Angebot und Rechnung <mark>mit Claude vergleichen</mark></h1>
     <p class="lead">Zwei Fotos, eine Frage: Claude zeigt dir, wo die Rechnung vom Angebot abweicht.</p>
     <ul class="fakten"><li>4 Schritte</li><li>kostenlos</li><li>Stand 22. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="anleitung-rechnung-vergleichen.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -39,19 +39,19 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Eine Tabelle mit jeder Abweichung und der Stelle, an der sie steht, zum Beispiel ein anderer Preis, eine andere Menge oder ein anderes Datum.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Eine Tabelle mit jeder Abweichung und der Stelle, an der sie steht, zum Beispiel ein anderer Preis, eine andere Menge oder ein anderes Datum.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Claude im Browser oder in der App</span></li><li><span class="marke gut">kostenlos</span><span>Zwei Fotos, Screenshots oder PDFs, zum Beispiel Angebot und Rechnung</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Fotografier beide Zettel gerade und bei gutem Licht. Name, Adresse und Kontonummer kannst du vorher abdecken.</p></div></li><li><div class="schritt-inhalt"><p>Öffne einen neuen Chat in Claude und häng beide Bilder an.</p></div></li><li><div class="schritt-inhalt"><p>Kopier den Prompt von unten dazu und schick alles zusammen ab.</p></div></li><li><div class="schritt-inhalt"><p>Geh die Tabelle durch und sieh bei jeder Abweichung im Original nach.</p></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><p class="merke">Fotografier beide Zettel gerade und bei gutem Licht. Name, Adresse und Kontonummer kannst du vorher abdecken.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><p class="merke">Öffne einen neuen Chat in Claude und häng beide Bilder an.</p></li><li class="blatt"><span class="chip">Schritt 3</span><p class="merke">Kopier den Prompt von unten dazu und schick alles zusammen ab.</p></li><li class="blatt hell"><span class="chip">Schritt 4</span><p class="merke">Geh die Tabelle durch und sieh bei jeder Abweichung im Original nach.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Vergleiche diese zwei Dokumente Position für Position. Was passt nicht zusammen? Mach eine Tabelle mit: Was, erstes Dokument, zweites Dokument, Unterschied, Stelle. Die größte Abweichung beim Geld zuerst. Wenn du etwas nicht sicher lesen kannst, sag es, statt zu raten.</pre>
     </div>
     <p class="klein">Klappt genauso mit Bestellung und Lieferschein oder mit altem und neuem Vertrag.</p></section>
+    
     <section class="nicht-teilen"><h2>Geschenk: der fertige Claude-Skill</h2>
     <p>Ein Skill ist eine Anleitung, die Claude sich merkt. Einmal hochgeladen, musst du den Prompt nie wieder einfügen.</p>
     <div class="knoepfe"><a class="btn" href="skill-rechnung-vergleichen.zip" download>Skill herunterladen (ZIP)</a></div>

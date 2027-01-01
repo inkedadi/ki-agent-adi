@@ -32,7 +32,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     <figure class="cover"><img src="bilder/claude-fragt-dich-aus-bevor-es-deinen-plan-umsetzt.jpg" alt="Titelbild des Reels"></figure>
     <div class="kopf-marke"><span>Anleitung</span>Claude Code</div>
-    <h1>Claude fragt dich aus, bevor es deinen Plan umsetzt</h1>
+    <h1 class="titel">Claude fragt dich aus, <mark>bevor es deinen Plan umsetzt</mark></h1>
     <p class="lead">Du lässt Claude zuerst Fragen zu deinem Plan stellen, damit nichts Wichtiges fehlt.</p>
     <ul class="fakten"><li>5 Schritte</li><li>teils bezahlt</li><li>Stand 27. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="anleitung-claude-fragt-dich-aus-bevor-es-deinen-plan-umsetzt.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -40,19 +40,19 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Am Ende hast du einen zusammengefassten Plan. Claude fragt dann noch, ob es ihn bauen soll.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Am Ende hast du einen zusammengefassten Plan. Claude fragt dann noch, ob es ihn bauen soll.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Claude Code, geöffnet auf deinem Rechner</span></li><li><span class="marke gut">kostenlos</span><span>Der Skill grill-me aus der Erweiterung mattpocock-skills</span></li><li><span class="marke gut">kostenlos</span><span>Eine Idee oder ein Plan in ein bis zwei Sätzen</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne Claude Code, tipp /plugin und drück Enter.</p></div></li><li><div class="schritt-inhalt"><p>Such nach mattpocock und öffne mattpocock-skills mit Enter.</p></div></li><li><div class="schritt-inhalt"><p>Wähl „Für dich installieren (Install for you)“.</p></div></li><li><div class="schritt-inhalt"><p>Tipp /grill, wähl grill-me aus und schreib deinen Plan direkt dahinter.</p></div></li><li><div class="schritt-inhalt"><p>Beantworte die Fragen der Reihe nach. Passt die Empfehlung zu einer Frage, antwortest du einfach mit Ja.</p></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><p class="merke">Öffne Claude Code, tipp /plugin und drück Enter.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><p class="merke">Such nach mattpocock und öffne mattpocock-skills mit Enter.</p></li><li class="blatt"><span class="chip">Schritt 3</span><p class="merke">Wähl „Für dich installieren (Install for you)“.</p></li><li class="blatt hell"><span class="chip">Schritt 4</span><p class="merke">Tipp /grill, wähl grill-me aus und schreib deinen Plan direkt dahinter.</p></li><li class="blatt"><span class="chip">Schritt 5</span><p class="merke">Beantworte die Fragen der Reihe nach. Passt die Empfehlung zu einer Frage, antwortest du einfach mit Ja.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">/grill Ich will eine App, die mich an offene Rechnungen erinnert. Bitte stell mir deine Fragen auf Deutsch, eine Runde nach der anderen. Gib zu jeder Frage eine Empfehlung, damit ich nur zustimmen muss, wenn sie passt. Bau noch nichts. Fass am Ende den Plan zusammen und frag mich, ob du ihn bauen sollst.</pre>
     </div>
     <p class="klein">Ersetz den Satz über die Rechnungs-App durch deinen eigenen Plan und lass den Rest stehen.</p></section>
+    
     
     <section><h2>Häufiger Fehler</h2>
     <p class="tipp achtung">Die Fragen kommen auf Englisch, wenn du nichts anderes schreibst. Dann schreib in deinen Plan dazu, dass Claude auf Deutsch fragen soll.</p></section>

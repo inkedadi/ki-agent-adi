@@ -10,7 +10,10 @@ Jede Anleitung ist eine Datei <name>.json. Pflichtfelder: titel, programm, stich
 brauchst [{text, kosten: kostenlos|bezahlt}], schritte, prompt, fehler, stand (JJJJ-MM-TT).
 Optional: prompt_hinweis, hinweise, ki, reel_url, quellen [{titel, url}], skill (Ordnername unter skills/, wird als ZIP zum Herunterladen angeboten).
 Ausgebaut am 27.12.2026 (Adrian: „richtig professionell ausbauen“): cover (Titelbild des Reels) und bild (Ergebnis) sind Dateien unter bilder/,
-extra {text, url} ist der gelbe Knopf oben, ein Schritt darf statt Text auch {text, bild, url, prompt} sein (url = Adresszeile über dem Bild). Zu jeder Seite entsteht mit Chrome eine PDF
+kopfbild (Motiv ohne Schrift, füllt die Titelkarte; ohne steht dort das cover),
+extra {text, url} ist der gelbe Knopf oben, ein Schritt darf statt Text auch {text, titel, weg, bild, url, prompt} sein (url = Adresszeile über dem Bild,
+titel = kurze Überschrift der Karte, weg = Klickweg als Liste; haben alle Schritte einen titel, entsteht am Ende der Spickzettel).
+Karten-Look seit 01.01.2027 (Adrian: „so sollen die Anleitungen für die zukünftigen Geschenke aussehen“), Vorbild Sonderprojekte/karten-serien. Zu jeder Seite entsteht mit Chrome eine PDF
 (nur neu, wenn sich der Inhalt ändert, Merkzettel pdf.json); ohne Chrome fehlt nur der PDF-Knopf.
 Nur Standardbibliothek, keine fremden Dienste auf den fertigen Seiten.
 """
@@ -123,6 +126,7 @@ def pruefe(d):
         assert re.match(rf"---\nname: {re.escape(d['skill'])}\ndescription: .{{40,900}}\n---\n", kopf), f"{n}: SKILL.md braucht name (= Ordner) und description"
     for s in d["schritte"]:
         assert isinstance(s, str) or s.get("text"), f"{n}: Schritt ohne Text"
+        assert isinstance(s, str) or isinstance(s.get("weg", []), list), f"{n}: weg ist eine Liste"
     for u in [d.get("reel_url", ""), (d.get("extra") or {}).get("url", "")] + [q["url"] for q in d.get("quellen", [])]:
         assert not u or u.startswith("https://"), f"{n}: Links nur mit https"
 
@@ -134,15 +138,33 @@ def bild(name, alt, klasse="bild", url=""):
 
 def prompt_box(text, nr):
     return f"""<div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="{nr}">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="{nr}">Kopieren</button></div>
       <pre class="prompt" id="{nr}">{E(text)}</pre>
     </div>"""
 
 
+def zwei(titel):
+    """Zweite Hälfte der Überschrift kommt in den gelben Kasten, geteilt an der Wortgrenze, die der Mitte am nächsten liegt."""
+    w = titel.split()
+    n = min(range(len(w)), key=lambda i: abs(len(" ".join(w[:i])) - len(" ".join(w[i:]))))
+    return (E(" ".join(w[:n])) + " " if n else "") + f"<mark>{E(' '.join(w[n:]))}</mark>"
+
+
 def schritt(s, i):
     s = {"text": s} if isinstance(s, str) else s
-    return (f'<li><div class="schritt-inhalt"><p>{E(s["text"])}</p>{bild(s.get("bild"), "Bild zu Schritt " + str(i), url=s.get("url", ""))}'
-            f'{prompt_box(s["prompt"], f"prompt-{i}") if s.get("prompt") else ""}</div></li>')
+    titel = f'<h3 class="titel">{zwei(s["titel"])}</h3>' if s.get("titel") else ""
+    weg = '<p class="weg">' + " ".join(f"<span>{E(w)}</span>" for w in s["weg"]) + "</p>" if s.get("weg") else ""
+    return (f'<li class="blatt{"" if i % 2 else " hell"}"><span class="chip">Schritt {i}</span>{titel}{weg}'
+            f'{bild(s.get("bild"), "Bild zu Schritt " + str(i), url=s.get("url", ""))}<p class="merke">{E(s["text"])}</p>'
+            f'{prompt_box(s["prompt"], f"prompt-{i}") if s.get("prompt") else ""}</li>')
+
+
+def spickzettel(schritte):
+    if not all(isinstance(s, dict) and s.get("titel") for s in schritte):
+        return ""
+    punkte = "".join(f'<li><div><b>{E(s["titel"])}</b>{"<span>" + E(" › ".join(s["weg"])) + "</span>" if s.get("weg") else ""}</div></li>' for s in schritte)
+    return f"""<section class="blatt hell"><span class="chip">Zum Speichern</span><h2 class="titel">Alle Schritte <mark>auf einen Blick</mark></h2>
+    <ol class="punkte">{punkte}</ol></section>"""
 
 
 def seite_anleitung(d, pdf=False):
@@ -173,11 +195,11 @@ def seite_anleitung(d, pdf=False):
         quellen = "<p>Dafür gibt es keine fremde Quelle. Prompt, Modell und Credits sind von mir selbst getestet.</p>"
     reel = (f'<a class="btn hell" href="{E(d["reel_url"])}" target="_blank" rel="noopener">Das Reel dazu ansehen</a>'
             if d.get("reel_url") else "")
-    inhalt = f"""  <div class="wrap anl-kopf{" mit-cover" if d.get("cover") else ""}">
+    inhalt = f"""  <div class="wrap anl-kopf{" mit-titel" if d.get("kopfbild") else " mit-cover" if d.get("cover") else ""}">
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
-    {bild(d.get("cover"), "Titelbild des Reels", "cover")}
+    {bild(d["kopfbild"], "", "kopfbild") if d.get("kopfbild") else bild(d.get("cover"), "Titelbild des Reels", "cover")}
     <div class="kopf-marke"><span>Anleitung</span>{E(d["programm"])}</div>
-    <h1>{E(d["titel"])}</h1>
+    <h1 class="titel">{zwei(d["titel"])}</h1>
     <p class="lead">{E(d["kurz"])}</p>
     <ul class="fakten"><li>{len(d["schritte"])} Schritte</li><li>{kosten}</li><li>Stand {E(datum(d["stand"]))}</li></ul>
     <div class="knoepfe">{extra}{pdf_knopf}<button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -185,16 +207,16 @@ def seite_anleitung(d, pdf=False):
   </div>
   <div class="wrap anl">
     {ki}
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>{E(d["ergebnis"])}</p>
-    {bild(d.get("bild"), "Das Ergebnis")}</section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">{E(d["ergebnis"])}</p>
+    {bild(d.get("bild"), "Das Ergebnis")}
+    <h3>Das brauchst du</h3>
     <ul class="brauchst">{brauchst}</ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte">{schritte}</ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt">{schritte}</ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     {prompt_box(d["prompt"], "prompt")}
     {pr_h}</section>
+    {spickzettel(d["schritte"])}
     {skill}
     <section><h2>Häufiger Fehler</h2>
     <p class="tipp achtung">{E(d["fehler"])}</p></section>
@@ -376,6 +398,9 @@ def test():
         ue = (tmp / "anleitungen.html").read_text(encoding="utf-8")
         assert ue.count('class="karte anl-karte"') == len(liste) + 1
     assert familie("Claude (Opus 5.6)") == "Claude" and familie("Gmail und Gemini") == "Gemini" and familie("Colibri") == "Colibri"
+    assert zwei("Einstellungen öffnen") == "Einstellungen <mark>öffnen</mark>" and zwei("<u>") == "<mark>&lt;u&gt;</mark>"
+    karte = {"text": "a", "titel": "Haken prüfen", "weg": ["A", "<u>"]}
+    assert "A › &lt;u&gt;" in spickzettel([karte]) and not spickzettel([karte, "b"])
     # Pflichtfeld-Prüfung greift
     try:
         pruefe(dict(liste[0], prompt=""))

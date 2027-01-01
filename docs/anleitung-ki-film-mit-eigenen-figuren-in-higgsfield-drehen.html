@@ -31,7 +31,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     
     <div class="kopf-marke"><span>Anleitung</span>Higgsfield</div>
-    <h1>KI-Film mit eigenen Figuren in Higgsfield drehen</h1>
+    <h1 class="titel">KI-Film mit eigenen Figuren <mark>in Higgsfield drehen</mark></h1>
     <p class="lead">So drehst du mit Higgsfield eine kurze Szene, in der deine Figuren gleich aussehen und sprechen.</p>
     <ul class="fakten"><li>6 Schritte</li><li>teils bezahlt</li><li>Stand 24. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="anleitung-ki-film-mit-eigenen-figuren-in-higgsfield-drehen.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -39,16 +39,15 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Du hast eine fertige Szene im Hochformat, mit Figuren, die du in der nächsten Szene wieder benutzen kannst.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Du hast eine fertige Szene im Hochformat, mit Figuren, die du in der nächsten Szene wieder benutzen kannst.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Ein Konto bei higgsfield.ai mit Credits. Am 23.12.2026 kostete eine Sekunde mit Muse Video 2.0 als Aktion 1 Credit, sonst 2,75.</span></li><li><span class="marke gut">kostenlos</span><span>15 Sekunden Aufnahme deiner eigenen Stimme</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Bau für jede Figur ein Blatt mit drei Bildern: von vorn ohne Kopf, von hinten und das Gesicht groß. Ohne Kopf, weil die KI sonst zwei Gesichter sieht und sie vermischt.</p></div></li><li><div class="schritt-inhalt"><p>Öffne higgsfield.ai, klick oben auf Video und wähle als Modell Muse Video 2.0.</p></div></li><li><div class="schritt-inhalt"><p>Lade bei den Referenzen die Figurenblätter hoch, dazu ein Bild vom Raum und die Stimmaufnahme. Nimm nur deine eigene Stimme.</p></div></li><li><div class="schritt-inhalt"><p>Schreib ins Textfeld, wer in welcher Sekunde was sagt. Die Vorlage dafür steht unten.</p></div></li><li><div class="schritt-inhalt"><p>Stell Länge und Hochkant (9:16) ein und drück auf Generieren. Nach ein paar Minuten ist die Szene da.</p></div></li><li><div class="schritt-inhalt"><p>Dreh zuerst eine kurze Probe. Erst wenn Gesichter, Hände und Sätze stimmen, machst du die langen Szenen.</p></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><p class="merke">Bau für jede Figur ein Blatt mit drei Bildern: von vorn ohne Kopf, von hinten und das Gesicht groß. Ohne Kopf, weil die KI sonst zwei Gesichter sieht und sie vermischt.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><p class="merke">Öffne higgsfield.ai, klick oben auf Video und wähle als Modell Muse Video 2.0.</p></li><li class="blatt"><span class="chip">Schritt 3</span><p class="merke">Lade bei den Referenzen die Figurenblätter hoch, dazu ein Bild vom Raum und die Stimmaufnahme. Nimm nur deine eigene Stimme.</p></li><li class="blatt hell"><span class="chip">Schritt 4</span><p class="merke">Schreib ins Textfeld, wer in welcher Sekunde was sagt. Die Vorlage dafür steht unten.</p></li><li class="blatt"><span class="chip">Schritt 5</span><p class="merke">Stell Länge und Hochkant (9:16) ein und drück auf Generieren. Nach ein paar Minuten ist die Szene da.</p></li><li class="blatt hell"><span class="chip">Schritt 6</span><p class="merke">Dreh zuerst eine kurze Probe. Erst wenn Gesichter, Hände und Sätze stimmen, machst du die langen Szenen.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Ort: ein Museumssaal am Tag, ruhige Kamera, realistisch.
 Figuren: Mann (Blatt 1), Mädchen (Blatt 2).
 Sekunde 0 bis 3: Das Mädchen zeigt auf die Frau am Schreibtisch und fragt auf Deutsch: „Und was sucht die Frau?“
@@ -57,6 +56,7 @@ Sekunde 5 bis 8: Beide schauen zu der Frau. Niemand spricht.
 Keine Schrift im Bild, keine Musik.</pre>
     </div>
     <p class="klein">Tausch Ort, Figuren und Sätze gegen deine eigenen. Pro Zeile immer nur eine Person, die spricht.</p></section>
+    
     
     <section><h2>Häufiger Fehler</h2>
     <p class="tipp achtung">Lesbare Schrift im Bild geht oft schief. Lass sie weg und setz Schilder und Titel erst beim Schneiden ein.</p></section>

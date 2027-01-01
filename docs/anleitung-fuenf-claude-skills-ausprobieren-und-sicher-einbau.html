@@ -32,7 +32,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     <figure class="cover"><img src="bilder/fuenf-claude-skills-ausprobieren-und-sicher-einbau.jpg" alt="Titelbild des Reels"></figure>
     <div class="kopf-marke"><span>Anleitung</span>Claude</div>
-    <h1>Fünf Claude-Skills ausprobieren und sicher einbauen</h1>
+    <h1 class="titel">Fünf Claude-Skills ausprobieren <mark>und sicher einbauen</mark></h1>
     <p class="lead">Du baust fünf Skills in Claude ein und holst damit mehr aus ihm heraus.</p>
     <ul class="fakten"><li>5 Schritte</li><li>kostenlos</li><li>Stand 26. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="anleitung-fuenf-claude-skills-ausprobieren-und-sicher-einbau.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -40,19 +40,19 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Claude kann danach passende Skills suchen, deine Pläne abfragen, Webseiten bedienen, Videos aus Text bauen und Webseiten gestalten. Du weißt außerdem, woran du eine gefälschte Quelle erkennst.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Claude kann danach passende Skills suchen, deine Pläne abfragen, Webseiten bedienen, Videos aus Text bauen und Webseiten gestalten. Du weißt außerdem, woran du eine gefälschte Quelle erkennst.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein Claude-Konto. Skills gibt es laut Hilfe auch im Free-Tarif, dafür müssen Codeausführung und Dateierstellung eingeschaltet sein.</span></li><li><span class="marke gut">kostenlos</span><span>Node.js auf deinem Rechner, denn der Einbau läuft im Terminal damit</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Such dir einen der fünf Skills aus: Find Skills, Grill Me, Agent Browser, HyperFrames oder Frontend Design. Wenn du unsicher bist, fang mit Find Skills an, der sucht dir weitere Skills.</p></div></li><li><div class="schritt-inhalt"><p>Prüf vor dem Einbau den Namen vor dem Schrägstrich. Er muss genau stimmen, zum Beispiel vercel-labs bei Find Skills. Im Dezember 2026 standen laut JFrog rund 10.000 gefälschte Skills auf skills.sh.</p></div></li><li><div class="schritt-inhalt"><p>Gib den passenden Befehl im Terminal ein. Find Skills: npx skills add vercel-labs/skills. Grill Me: npx skills add mattpocock/skills. Agent Browser: npx skills add vercel-labs/agent-browser. HyperFrames: npx skills add heygen-com/hyperframes. Frontend Design: npx skills add anthropics/skills.</p></div></li><li><div class="schritt-inhalt"><p>Bei Agent Browser und HyperFrames brauchst du zusätzlich ein eigenes Programm. Das richtet Claude auf Nachfrage mit ein.</p></div></li><li><div class="schritt-inhalt"><p>Gib Claude dann eine Aufgabe, die zum Skill passt, zum Beispiel den Prompt unten. Claude lädt den passenden Skill selbst, wenn er zur Aufgabe passt.</p></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><p class="merke">Such dir einen der fünf Skills aus: Find Skills, Grill Me, Agent Browser, HyperFrames oder Frontend Design. Wenn du unsicher bist, fang mit Find Skills an, der sucht dir weitere Skills.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><p class="merke">Prüf vor dem Einbau den Namen vor dem Schrägstrich. Er muss genau stimmen, zum Beispiel vercel-labs bei Find Skills. Im Dezember 2026 standen laut JFrog rund 10.000 gefälschte Skills auf skills.sh.</p></li><li class="blatt"><span class="chip">Schritt 3</span><p class="merke">Gib den passenden Befehl im Terminal ein. Find Skills: npx skills add vercel-labs/skills. Grill Me: npx skills add mattpocock/skills. Agent Browser: npx skills add vercel-labs/agent-browser. HyperFrames: npx skills add heygen-com/hyperframes. Frontend Design: npx skills add anthropics/skills.</p></li><li class="blatt hell"><span class="chip">Schritt 4</span><p class="merke">Bei Agent Browser und HyperFrames brauchst du zusätzlich ein eigenes Programm. Das richtet Claude auf Nachfrage mit ein.</p></li><li class="blatt"><span class="chip">Schritt 5</span><p class="merke">Gib Claude dann eine Aufgabe, die zum Skill passt, zum Beispiel den Prompt unten. Claude lädt den passenden Skill selbst, wenn er zur Aufgabe passt.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Nutze den Skill Find Skills und such mir einen passenden Skill, der Videos mit Untertiteln versieht. Nenne mir zu jedem Treffer den Namen, den Teil vor dem Schrägstrich und ob du die Quelle kennst. Empfiehl mir nur Skills von Quellen, die du einordnen kannst, und lass unbekannte Quellen weg. Erkläre in einfachen Worten, was der Skill macht. Baue nichts ein, bevor ich zugestimmt habe.</pre>
     </div>
     <p class="klein">Ersetze die Aufgabe mit den Untertiteln durch das, wofür du einen Skill suchst.</p></section>
+    
     
     <section><h2>Häufiger Fehler</h2>
     <p class="tipp achtung">Gefälschte Skills sehen echt aus, und viele Installationen sind kein Beweis für Echtheit. Eine der im Reel genannten Quellen tauchte in meiner Suche auf Platz 3 auf, GitHub meldet dort aber 404. Prüf deshalb immer den Namen vor dem Schrägstrich. Auch bei Originalen lohnt ein Blick: Snyk stuft Find Skills als kritisch ein, weil ein Update eigene Änderungen überschreiben kann.</p></section>

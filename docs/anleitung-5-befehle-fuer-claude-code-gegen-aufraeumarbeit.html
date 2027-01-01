@@ -32,7 +32,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     <figure class="cover"><img src="bilder/5-befehle-fuer-claude-code-gegen-aufraeumarbeit.jpg" alt="Titelbild des Reels"></figure>
     <div class="kopf-marke"><span>Anleitung</span>Claude Code</div>
-    <h1>5 Befehle für Claude Code gegen Aufräumarbeit</h1>
+    <h1 class="titel">5 Befehle für Claude <mark>Code gegen Aufräumarbeit</mark></h1>
     <p class="lead">Du nutzt fünf eingebaute Befehle in Claude Code und musst danach weniger hinterherräumen.</p>
     <ul class="fakten"><li>6 Schritte</li><li>teils bezahlt</li><li>Stand 26. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="anleitung-5-befehle-fuer-claude-code-gegen-aufraeumarbeit.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -40,19 +40,19 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Du hast deine Einrichtung geprüft, eine Zwischenfrage gestellt und Claude mit einem Ziel samt Grenze arbeiten lassen. Außerdem weißt du, wie du Dateien zurückholst und einen Bericht über deine Sitzungen bekommst.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Du hast deine Einrichtung geprüft, eine Zwischenfrage gestellt und Claude mit einem Ziel samt Grenze arbeiten lassen. Außerdem weißt du, wie du Dateien zurückholst und einen Bericht über deine Sitzungen bekommst.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Claude Code, auf deinem Rechner schon eingerichtet</span></li><li><span class="marke gut">kostenlos</span><span>Ein Projektordner, in dem du es ausprobieren kannst</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne Claude Code in deinem Projekt. Alle fünf Befehle tippst du mit einem Schrägstrich vorne direkt in den Chat.</p></div></li><li><div class="schritt-inhalt"><p>Tippe /doctor. Das prüft deine Installation, deine Erweiterungen (zum Beispiel ungenutzte Skills, MCP, Plugins und langsame Hooks) und deine CLAUDE.md. Geändert wird erst, wenn du zustimmst.</p></div></li><li><div class="schritt-inhalt"><p>Tippe während Claude arbeitet /btw, gefolgt von deiner Frage. Das ist eine Zwischenfrage (by the way). Die Antwort landet nicht im Verlauf.</p></div></li><li><div class="schritt-inhalt"><p>Tippe /goal und schreibe dein Ziel dazu. Claude arbeitet dann weiter, bis es erreicht ist. Schreib die Grenze mit in das Ziel, zum Beispiel: Stopp nach 5 Runden.</p></div></li><li><div class="schritt-inhalt"><p>Tippe /insights. Claude wertet deine letzten Sitzungen auf diesem Rechner aus und legt einen Bericht als Webseite ab. Darin stehen Themen, Reibungspunkte und Vorschläge.</p></div></li><li><div class="schritt-inhalt"><p>Wenn Claude eine Datei kaputt geändert hat, tippe /rewind oder drücke zweimal Esc. Dann stellst du Dateien und Gespräch auf einen früheren Stand zurück.</p></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><p class="merke">Öffne Claude Code in deinem Projekt. Alle fünf Befehle tippst du mit einem Schrägstrich vorne direkt in den Chat.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><p class="merke">Tippe /doctor. Das prüft deine Installation, deine Erweiterungen (zum Beispiel ungenutzte Skills, MCP, Plugins und langsame Hooks) und deine CLAUDE.md. Geändert wird erst, wenn du zustimmst.</p></li><li class="blatt"><span class="chip">Schritt 3</span><p class="merke">Tippe während Claude arbeitet /btw, gefolgt von deiner Frage. Das ist eine Zwischenfrage (by the way). Die Antwort landet nicht im Verlauf.</p></li><li class="blatt hell"><span class="chip">Schritt 4</span><p class="merke">Tippe /goal und schreibe dein Ziel dazu. Claude arbeitet dann weiter, bis es erreicht ist. Schreib die Grenze mit in das Ziel, zum Beispiel: Stopp nach 5 Runden.</p></li><li class="blatt"><span class="chip">Schritt 5</span><p class="merke">Tippe /insights. Claude wertet deine letzten Sitzungen auf diesem Rechner aus und legt einen Bericht als Webseite ab. Darin stehen Themen, Reibungspunkte und Vorschläge.</p></li><li class="blatt hell"><span class="chip">Schritt 6</span><p class="merke">Wenn Claude eine Datei kaputt geändert hat, tippe /rewind oder drücke zweimal Esc. Dann stellst du Dateien und Gespräch auf einen früheren Stand zurück.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">/goal Alle Tests laufen ohne Fehler durch (python3 -m unittest). Stopp nach 5 Runden.</pre>
     </div>
     <p class="klein">Ersetze den Teil in Klammern durch den Befehl, mit dem du in deinem Projekt prüfst, ob alles stimmt, und ändere die Zahl der Runden nach Bedarf.</p></section>
+    
     
     <section><h2>Häufiger Fehler</h2>
     <p class="tipp achtung">Mit /rewind kommen nur Dateien zurück, die Claude selbst bearbeitet hat. Was ein Terminalbefehl gelöscht oder geändert hat, wird nicht erfasst. Bei wichtigen Projekten benutzt du deshalb weiter Git.</p></section>

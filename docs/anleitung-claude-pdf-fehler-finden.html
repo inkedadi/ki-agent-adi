@@ -32,7 +32,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     <figure class="cover"><img src="bilder/claude-pdf-fehler-finden.jpg" alt="Titelbild des Reels"></figure>
     <div class="kopf-marke"><span>Anleitung</span>Claude</div>
-    <h1>Mit Claude Fehler in einer PDF finden</h1>
+    <h1 class="titel">Mit Claude Fehler <mark>in einer PDF finden</mark></h1>
     <p class="lead">Claude prüft einen Bericht auf Widersprüche und Rechenfehler und nennt dir zu jedem Fehler die Seite.</p>
     <ul class="fakten"><li>4 Schritte</li><li>kostenlos</li><li>Stand 27. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="https://inkedadi.github.io/ki-agent-adi/testbericht-mit-fuenf-fehlern.zip" target="_blank" rel="noopener">Testbericht laden (ZIP)</a><a class="btn hell" href="anleitung-claude-pdf-fehler-finden.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -40,19 +40,19 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Eine Liste mit Seitenzahlen und kurzer Rechnung. Mein Testbericht mit fünf versteckten Fehlern liegt als ZIP dabei.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Eine Liste mit Seitenzahlen und kurzer Rechnung. Mein Testbericht mit fünf versteckten Fehlern liegt als ZIP dabei.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein Konto bei Claude. Getestet habe ich mit Opus 5.6 und Sonnet 5.6 im bezahlten Tarif, der kostenlose ist nicht getestet</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne claude.ai und lade die PDF über das Plus im Eingabefeld hoch. Zum Üben nimm den Testbericht.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/claude-pdf-fehler-finden-1.jpg" alt="Bild zu Schritt 1"></figure></div></li><li><div class="schritt-inhalt"><p>Füg den Prompt unten ein und schick ihn ab.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/claude-pdf-fehler-finden-2.jpg" alt="Bild zu Schritt 2"></figure></div></li><li><div class="schritt-inhalt"><p>Schlag jede genannte Seite selbst nach. Beim Testbericht müssen es die Seiten 4, 7, 10 und 11 sein, auf Seite 10 stecken zwei Fehler.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Antwort von Claude</figcaption><img src="bilder/claude-pdf-fehler-finden-3.jpg" alt="Bild zu Schritt 3"></figure></div></li><li><div class="schritt-inhalt"><p>Widersprechen sich zwei Angaben, weiß Claude nicht, welche stimmt. Das klärst du mit dem, der den Bericht geschrieben hat.</p></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/claude-pdf-fehler-finden-1.jpg" alt="Bild zu Schritt 1"></figure><p class="merke">Öffne claude.ai und lade die PDF über das Plus im Eingabefeld hoch. Zum Üben nimm den Testbericht.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/claude-pdf-fehler-finden-2.jpg" alt="Bild zu Schritt 2"></figure><p class="merke">Füg den Prompt unten ein und schick ihn ab.</p></li><li class="blatt"><span class="chip">Schritt 3</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Antwort von Claude</figcaption><img src="bilder/claude-pdf-fehler-finden-3.jpg" alt="Bild zu Schritt 3"></figure><p class="merke">Schlag jede genannte Seite selbst nach. Beim Testbericht müssen es die Seiten 4, 7, 10 und 11 sein, auf Seite 10 stecken zwei Fehler.</p></li><li class="blatt hell"><span class="chip">Schritt 4</span><p class="merke">Widersprechen sich zwei Angaben, weiß Claude nicht, welche stimmt. Das klärst du mit dem, der den Bericht geschrieben hat.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Prüfe diesen Bericht auf Widersprüche und Rechenfehler. Nenne jeden Fehler mit Seitenzahl und rechne kurz vor.</pre>
     </div>
     <p class="klein">Mit diesem Prompt hat Claude Opus 5.6 in meinem Test alle fünf Fehler gefunden. Für eigene Berichte kannst du ihn unverändert übernehmen.</p></section>
+    
     
     <section><h2>Häufiger Fehler</h2>
     <p class="tipp achtung">Viele laden sehr lange Dateien hoch und fragen nach Diagrammen. Über 100 Seiten liest Claude nur noch den Text.</p></section>

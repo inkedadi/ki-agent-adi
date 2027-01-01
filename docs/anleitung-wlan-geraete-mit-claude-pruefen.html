@@ -31,7 +31,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     
     <div class="kopf-marke"><span>Anleitung</span>Claude</div>
-    <h1>Unbekannte Geräte im eigenen WLAN finden</h1>
+    <h1 class="titel">Unbekannte Geräte im <mark>eigenen WLAN finden</mark></h1>
     <p class="lead">Ein Befehl für Windows holt dir die Geräteliste aus deinem Netz, Claude ordnet sie zu. Dein Router-Passwort brauchst du dafür nicht.</p>
     <ul class="fakten"><li>6 Schritte</li><li>kostenlos</li><li>Stand 27. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="anleitung-wlan-geraete-mit-claude-pruefen.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -39,24 +39,24 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Du weißt bei jedem Eintrag, was es wahrscheinlich ist, und welche du noch prüfen musst.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Du weißt bei jedem Eintrag, was es wahrscheinlich ist, und welche du noch prüfen musst.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Einen Windows-Rechner, der in deinem eigenen WLAN angemeldet ist</span></li><li><span class="marke gut">kostenlos</span><span>Ein Konto bei Claude. Getestet habe ich mit Sonnet 5.6</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Drück die Windows-Taste, tipp PowerShell und drück Enter. Kopier dann alle drei Zeilen, füg sie ein und drück noch einmal Enter. Der Befehl fragt nur, wer im Netz antwortet, und ändert nichts. Bei mir dauerte das rund 14 Sekunden.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Windows PowerShell</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-1.jpg" alt="Bild zu Schritt 1"></figure><div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt-1">Kopieren</button></div>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Windows PowerShell</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-1.jpg" alt="Bild zu Schritt 1"></figure><p class="merke">Drück die Windows-Taste, tipp PowerShell und drück Enter. Kopier dann alle drei Zeilen, füg sie ein und drück noch einmal Enter. Der Befehl fragt nur, wer im Netz antwortet, und ändert nichts. Bei mir dauerte das rund 14 Sekunden.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-1">Kopieren</button></div>
       <pre class="prompt" id="prompt-1">$k=@(Get-NetIPConfiguration|? IPv4DefaultGateway)[0]; $n=@($k.IPv4Address)[0].IPAddress -replace &#x27;\d+$&#x27;
 $p=1..254|%{(New-Object Net.NetworkInformation.Ping).SendPingAsync(&quot;$n$_&quot;,3000)}; $ok=$p.Result|? Status -eq Success|%{&quot;$($_.Address)&quot;}
 Get-NetNeighbor &quot;$n*&quot;|? {$_.IPAddress -in $ok -or $_.State -eq &#x27;Reachable&#x27;}|%{&quot;$(@((Resolve-DnsName $_.IPAddress -QuickTimeout -ea 0).NameHost)[0]) | $($_.LinkLayerAddress)&quot;}</pre>
-    </div></div></li><li><div class="schritt-inhalt"><p>Jetzt steht da je Zeile der Name und die Geräteadresse. Manche Geräte haben keinen Namen, das ist normal. Markier die Liste und kopier sie.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Windows PowerShell</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-2.jpg" alt="Bild zu Schritt 2"></figure></div></li><li><div class="schritt-inhalt"><p>Öffne claude.ai, füg den Prompt von unten ein und direkt darunter deine Liste.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-3.jpg" alt="Bild zu Schritt 3"></figure></div></li><li><div class="schritt-inhalt"><p>Geh die Antwort durch. Bei mir waren sechs von elf Einträgen klar, fünf hat Claude als unklar markiert.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-4.jpg" alt="Bild zu Schritt 4"></figure></div></li><li><div class="schritt-inhalt"><p>Zieh die unklaren Kandidaten einzeln vom Strom, warte ein, zwei Minuten und starte den Befehl noch einmal. Fehlt ein Eintrag, hast du das Gerät gefunden.</p></div></li><li><div class="schritt-inhalt"><p>Bleibt einer übrig, den niemand kennt, ändere dein WLAN-Passwort. Bei der FRITZ!Box steht das unter WLAN, Sicherheit, Verschlüsselung. Danach meldest du deine eigenen Geräte neu an.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>fritz.com</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-5.jpg" alt="Bild zu Schritt 6"></figure></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    </div></li><li class="blatt hell"><span class="chip">Schritt 2</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Windows PowerShell</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-2.jpg" alt="Bild zu Schritt 2"></figure><p class="merke">Jetzt steht da je Zeile der Name und die Geräteadresse. Manche Geräte haben keinen Namen, das ist normal. Markier die Liste und kopier sie.</p></li><li class="blatt"><span class="chip">Schritt 3</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-3.jpg" alt="Bild zu Schritt 3"></figure><p class="merke">Öffne claude.ai, füg den Prompt von unten ein und direkt darunter deine Liste.</p></li><li class="blatt hell"><span class="chip">Schritt 4</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-4.jpg" alt="Bild zu Schritt 4"></figure><p class="merke">Geh die Antwort durch. Bei mir waren sechs von elf Einträgen klar, fünf hat Claude als unklar markiert.</p></li><li class="blatt"><span class="chip">Schritt 5</span><p class="merke">Zieh die unklaren Kandidaten einzeln vom Strom, warte ein, zwei Minuten und starte den Befehl noch einmal. Fehlt ein Eintrag, hast du das Gerät gefunden.</p></li><li class="blatt hell"><span class="chip">Schritt 6</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>fritz.com</figcaption><img src="bilder/wlan-geraete-mit-claude-pruefen-5.jpg" alt="Bild zu Schritt 6"></figure><p class="merke">Bleibt einer übrig, den niemand kennt, ändere dein WLAN-Passwort. Bei der FRITZ!Box steht das unter WLAN, Sicherheit, Verschlüsselung. Danach meldest du deine eigenen Geräte neu an.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Das ist die Geräteliste aus meinem eigenen WLAN. Sag mir bei jedem Gerät, was es wahrscheinlich ist und woran du das erkennst. Markiere alles, was du nicht zuordnen kannst, und sag mir, wie ich es herausfinde.</pre>
     </div>
     <p class="klein">Mit diesem Wortlaut hat Claude Sonnet 5.6 bei mir 18 Sekunden gebraucht.</p></section>
+    
     
     <section><h2>Häufiger Fehler</h2>
     <p class="tipp achtung">Gib Claude nicht dein Router-Passwort. Für die Zuordnung reichen Name und Geräteadresse.</p></section>

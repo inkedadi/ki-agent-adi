@@ -22,32 +22,59 @@
   {
    "text": "Öffne Gmail am Computer, klick oben rechts aufs Zahnrad und dann auf „Alle Einstellungen aufrufen“.",
    "bild": "gmail-gemini-schalter-1.jpg",
-   "url": "mail.google.com"
+   "url": "mail.google.com",
+   "titel": "Einstellungen öffnen",
+   "weg": [
+    "Zahnrad",
+    "Alle Einstellungen aufrufen"
+   ]
   },
   {
    "text": "Scroll im Reiter „Allgemein“ zu „Smarte Funktionen“. Der Haken dort gilt für Gmail, Google Chat und Google Meet.",
    "bild": "gmail-gemini-schalter-2.jpg",
-   "url": "mail.google.com"
+   "url": "mail.google.com",
+   "titel": "Den ersten Haken prüfen",
+   "weg": [
+    "Allgemein",
+    "Smarte Funktionen"
+   ]
   },
   {
    "text": "Klick direkt darunter auf „Einstellungen für smarte Funktionen in Workspace verwalten“.",
    "bild": "gmail-gemini-schalter-3.jpg",
-   "url": "mail.google.com"
+   "url": "mail.google.com",
+   "titel": "Zweites Fenster öffnen",
+   "weg": [
+    "Smarte Funktionen in Workspace verwalten"
+   ]
   },
   {
    "text": "Der obere Schalter heißt „Smarte Funktionen in Google Workspace“. Ist er an, kann Gemini Inhalte zusammenfassen, Entwürfe erstellen und wichtige Informationen finden.",
    "bild": "gmail-gemini-schalter-4.jpg",
-   "url": "mail.google.com"
+   "url": "mail.google.com",
+   "titel": "Gemini-Schalter prüfen",
+   "weg": [
+    "Smarte Funktionen in Google Workspace"
+   ]
   },
   {
    "text": "Der untere Schalter heißt „Smarte Funktionen in anderen Google-Produkten“ und betrifft zum Beispiel Maps und Wallet.",
    "bild": "gmail-gemini-schalter-5.jpg",
-   "url": "mail.google.com"
+   "url": "mail.google.com",
+   "titel": "Maps und Wallet prüfen",
+   "weg": [
+    "Smarte Funktionen in anderen Google-Produkten"
+   ]
   },
   {
    "text": "Stell die Schalter um und klick auf „Speichern“.",
    "bild": "gmail-gemini-schalter-6.jpg",
-   "url": "mail.google.com"
+   "url": "mail.google.com",
+   "titel": "Umstellen und speichern",
+   "weg": [
+    "Schalter",
+    "Speichern"
+   ]
   }
  ],
  "prompt": "Liste alle Termine und Fristen aus meinen Mails der letzten sieben Tage auf. Nenne zu jedem Eintrag den Absender, das Datum der Mail und den Satz, aus dem der Termin stammt. Findest du nichts, schreib das dazu.",
@@ -69,5 +96,6 @@
    "url": "https://www.googlewatchblog.de/2025/11/gmail-gemini-google-bestreitet-nutzung-von-e-mails-fuer-ki-training-kursierende-berichte-sind-wohl-falsch/"
   }
  ],
- "cover": "gmail-gemini-schalter.jpg"
+ "cover": "gmail-gemini-schalter.jpg",
+ "kopfbild": "gmail-gemini-schalter-titel.jpg"
 }

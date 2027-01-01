@@ -32,7 +32,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     <figure class="cover"><img src="bilder/gratis-claude-im-test-angebot-und-rechnung-pruefen.jpg" alt="Titelbild des Reels"></figure>
     <div class="kopf-marke"><span>Anleitung</span>Claude</div>
-    <h1>Gratis-Claude im Test: Angebot und Rechnung prüfen lassen</h1>
+    <h1 class="titel">Gratis-Claude im Test: Angebot <mark>und Rechnung prüfen lassen</mark></h1>
     <p class="lead">Du lässt das kostenlose Claude ein Angebot auf Fehler prüfen und merkst selbst, ob du dafür ein Bezahl-Abo brauchst.</p>
     <ul class="fakten"><li>5 Schritte</li><li>kostenlos</li><li>Stand 25. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="anleitung-gratis-claude-im-test-angebot-und-rechnung-pruefen.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -40,16 +40,15 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Du hast eine Liste aller Fehler in deinem Angebot, jeweils mit kurzer Begründung und der richtigen Zahl. Du weißt außerdem, welches Modell bei dir gerade antwortet.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Du hast eine Liste aller Fehler in deinem Angebot, jeweils mit kurzer Begründung und der richtigen Zahl. Du weißt außerdem, welches Modell bei dir gerade antwortet.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein kostenloses Claude-Konto (im Browser, als App oder als Desktop-App)</span></li><li><span class="marke gut">kostenlos</span><span>Ein Angebot oder eine Rechnung als Text zum Einfügen</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne Claude im Browser oder in der App und melde dich an.</p></div></li><li><div class="schritt-inhalt"><p>Schau unter der Texteingabe auf den Modellnamen. Mit einem Klick darauf öffnet sich die Modellauswahl. Im Gratis-Tarif läuft dort standardmäßig Sonnet 5.6, Opus gehört zu den bezahlten Tarifen.</p></div></li><li><div class="schritt-inhalt"><p>Kopiere den Prompt unten in das Eingabefeld und füge dein Angebot an der markierten Stelle ein.</p></div></li><li><div class="schritt-inhalt"><p>Klicke auf „Senden“.</p></div></li><li><div class="schritt-inhalt"><p>Rechne die genannten Fehler kurz selbst nach. So siehst du, ob die Antwort stimmt.</p></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><p class="merke">Öffne Claude im Browser oder in der App und melde dich an.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><p class="merke">Schau unter der Texteingabe auf den Modellnamen. Mit einem Klick darauf öffnet sich die Modellauswahl. Im Gratis-Tarif läuft dort standardmäßig Sonnet 5.6, Opus gehört zu den bezahlten Tarifen.</p></li><li class="blatt"><span class="chip">Schritt 3</span><p class="merke">Kopiere den Prompt unten in das Eingabefeld und füge dein Angebot an der markierten Stelle ein.</p></li><li class="blatt hell"><span class="chip">Schritt 4</span><p class="merke">Klicke auf „Senden“.</p></li><li class="blatt"><span class="chip">Schritt 5</span><p class="merke">Rechne die genannten Fehler kurz selbst nach. So siehst du, ob die Antwort stimmt.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Prüfe das folgende Angebot Zeile für Zeile auf Fehler. Achte besonders auf diese fünf Arten:
 1. Eine Position ist falsch gerechnet (Menge mal Einzelpreis).
 2. Die Mehrwertsteuer ist falsch berechnet.
@@ -63,6 +62,7 @@ Hier ist das Angebot:
 [Angebot hier einfügen]</pre>
     </div>
     <p class="klein">Du kannst die fünf Fehlerarten durch eigene ersetzen, zum Beispiel bei einer Rechnung oder einem Kontoauszug.</p></section>
+    
     <section class="nicht-teilen"><h2>Geschenk: der fertige Claude-Skill</h2>
     <p>Ein Skill ist eine Anleitung, die Claude sich merkt. Einmal hochgeladen, musst du den Prompt nie wieder einfügen.</p>
     <div class="knoepfe"><a class="btn" href="skill-angebot-pruefen.zip" download>Skill herunterladen (ZIP)</a></div>

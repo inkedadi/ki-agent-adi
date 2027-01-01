@@ -31,7 +31,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     
     <div class="kopf-marke"><span>Anleitung</span>Claude</div>
-    <h1>Mit Claude eine Wohnung in Blender bauen</h1>
+    <h1 class="titel">Mit Claude eine Wohnung <mark>in Blender bauen</mark></h1>
     <p class="lead">Claude kann das kostenlose 3D-Programm Blender bedienen. Hier stehen die Einrichtung und die Eingaben, mit denen aus Maßen ein Raum wird.</p>
     <ul class="fakten"><li>6 Schritte</li><li>kostenlos</li><li>Stand 29. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="anleitung-claude-wohnung-in-blender.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -39,25 +39,25 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Claude ist mit Blender verbunden, und du hast einen ersten Raum nach deinen eigenen Maßen.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Claude ist mit Blender verbunden, und du hast einen ersten Raum nach deinen eigenen Maßen.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Claude-App für den Computer, der Gratis-Tarif reicht</span></li><li><span class="marke gut">kostenlos</span><span>Blender ab Version 4.2 von blender.org</span></li><li><span class="marke gut">kostenlos</span><span>Die Maße deines Raums in Metern</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Öffne die Claude-App auf dem Computer und dort die Konnektoren (Connectors). Such nach „Blender“ und füg ihn hinzu. Im Browser geht das nicht, Claude und Blender müssen auf demselben Rechner laufen.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/claude-wohnung-in-blender-1.jpg" alt="Bild zu Schritt 1"></figure></div></li><li><div class="schritt-inhalt"><p>Öffne im Browser die Seite „Blender MCP Server“ und zieh den Installationslink mit der Maus in das Blender-Fenster. Blender fragt, ob es das Verzeichnis „lab“ hinzufügen soll. Zieh den Link danach ein zweites Mal hinein, dann wird die Erweiterung installiert.</p></div></li><li><div class="schritt-inhalt"><p>Öffne in Blender die Einstellungen (Edit, Preferences, Add-ons), dort BlenderMCP, und klick auf „start MCP server“. Das ist jedes Mal nötig, wenn du Blender neu startest.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>academy.claude.com</figcaption><img src="bilder/claude-wohnung-in-blender-2.jpg" alt="Bild zu Schritt 3"></figure></div></li><li><div class="schritt-inhalt"><p>Beschreib Claude den Raum. Je genauer die Maße, desto besser.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Blender</figcaption><img src="bilder/claude-wohnung-in-blender-3.jpg" alt="Bild zu Schritt 4"></figure><div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt-4">Kopieren</button></div>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>claude.ai</figcaption><img src="bilder/claude-wohnung-in-blender-1.jpg" alt="Bild zu Schritt 1"></figure><p class="merke">Öffne die Claude-App auf dem Computer und dort die Konnektoren (Connectors). Such nach „Blender“ und füg ihn hinzu. Im Browser geht das nicht, Claude und Blender müssen auf demselben Rechner laufen.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><p class="merke">Öffne im Browser die Seite „Blender MCP Server“ und zieh den Installationslink mit der Maus in das Blender-Fenster. Blender fragt, ob es das Verzeichnis „lab“ hinzufügen soll. Zieh den Link danach ein zweites Mal hinein, dann wird die Erweiterung installiert.</p></li><li class="blatt"><span class="chip">Schritt 3</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>academy.claude.com</figcaption><img src="bilder/claude-wohnung-in-blender-2.jpg" alt="Bild zu Schritt 3"></figure><p class="merke">Öffne in Blender die Einstellungen (Edit, Preferences, Add-ons), dort BlenderMCP, und klick auf „start MCP server“. Das ist jedes Mal nötig, wenn du Blender neu startest.</p></li><li class="blatt hell"><span class="chip">Schritt 4</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Blender</figcaption><img src="bilder/claude-wohnung-in-blender-3.jpg" alt="Bild zu Schritt 4"></figure><p class="merke">Beschreib Claude den Raum. Je genauer die Maße, desto besser.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-4">Kopieren</button></div>
       <pre class="prompt" id="prompt-4">Bau in Blender einen Raum mit 5 mal 4 Metern, 2,50 Meter hoch. An der langen Seite ein Fenster, 2 Meter breit. Gib allen Teilen deutsche Namen und sag mir, was du angelegt hast.</pre>
-    </div></div></li><li><div class="schritt-inhalt"><p>Ändere immer nur eine Sache auf einmal und sieh sie dir an, bevor du weitermachst.</p><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Blender</figcaption><img src="bilder/claude-wohnung-in-blender-4.jpg" alt="Bild zu Schritt 5"></figure><div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt-5">Kopieren</button></div>
+    </div></li><li class="blatt"><span class="chip">Schritt 5</span><figure class="bild fenster"><figcaption><i></i><i></i><i></i>Blender</figcaption><img src="bilder/claude-wohnung-in-blender-4.jpg" alt="Bild zu Schritt 5"></figure><p class="merke">Ändere immer nur eine Sache auf einmal und sieh sie dir an, bevor du weitermachst.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-5">Kopieren</button></div>
       <pre class="prompt" id="prompt-5">Mach das Sofa grün. Ändere sonst nichts.</pre>
-    </div></div></li><li><div class="schritt-inhalt"><p>Speichere in Blender. Bis dahin gibt es die Änderungen nur in der laufenden Sitzung.</p></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    </div></li><li class="blatt hell"><span class="chip">Schritt 6</span><p class="merke">Speichere in Blender. Bis dahin gibt es die Änderungen nur in der laufenden Sitzung.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Prüf den Raum in Blender, ändere noch nichts. 1. Schwebt etwas oder steckt etwas in einem anderen Teil? 2. Stimmen die Maße mit meinen Angaben überein? 3. Welche Möbel haben eine unrealistische Größe? Nenn mir jedes Teil mit Namen und dem Maß, das nicht passt.</pre>
     </div>
     <p class="klein">Damit suchst du Fehler, bevor du ein Bild rechnen lässt. Bei mir schwebte zuerst eine Schale über dem Tisch.</p></section>
+    
     
     <section><h2>Häufiger Fehler</h2>
     <p class="tipp achtung">Alles in einen einzigen Satz zu packen. Dann merkst du nicht, welche Änderung schiefgegangen ist.</p></section>

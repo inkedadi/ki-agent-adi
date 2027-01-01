@@ -32,7 +32,7 @@
     <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
     <figure class="cover"><img src="bilder/claude-code-stop-hook-einrichten.jpg" alt="Titelbild des Reels"></figure>
     <div class="kopf-marke"><span>Anleitung</span>Claude Code</div>
-    <h1>Claude Code hört erst auf, wenn deine Prüfung besteht</h1>
+    <h1 class="titel">Claude Code hört erst auf, <mark>wenn deine Prüfung besteht</mark></h1>
     <p class="lead">Du richtest eine Prüfung ein, die Claude bestehen muss, bevor es aufhört.</p>
     <ul class="fakten"><li>5 Schritte</li><li>teils bezahlt</li><li>Stand 26. Dezember 2026</li></ul>
     <div class="knoepfe"><a class="btn" href="anleitung-claude-code-stop-hook-einrichten.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
@@ -40,19 +40,19 @@
   </div>
   <div class="wrap anl">
     
-    <section><h2>Das kommt am Ende heraus</h2>
-    <p>Fällt die Prüfung durch, bekommt Claude den Grund zurück und arbeitet weiter.</p>
-    </section>
-    <section><h2>Das brauchst du</h2>
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Fällt die Prüfung durch, bekommt Claude den Grund zurück und arbeitet weiter.</p>
+    
+    <h3>Das brauchst du</h3>
     <ul class="brauchst"><li><span class="marke schlecht">bezahlt</span><span>Claude Code in einem Projektordner</span></li><li><span class="marke gut">kostenlos</span><span>Python für die fertige Vorlage</span></li></ul></section>
-    <section class="lang"><h2>Schritt für Schritt</h2>
-    <ol class="anl-schritte"><li><div class="schritt-inhalt"><p>Lade die Vorlage unten bei den Quellen herunter und entpack sie in deinen Projektordner. Darin liegt ein Ordner .claude mit zwei Dateien. Hast du dort schon eine settings.json, überschreib sie nicht. Bitte Claude, den Stop-Hook dort zu ergänzen.</p></div></li><li><div class="schritt-inhalt"><p>Öffne .claude/hooks/pruefung.py. Oben stehen drei Listen: Dateien, die da sein müssen, Wörter, die nicht mehr vorkommen dürfen, und Befehle, die ohne Fehler laufen müssen. Solange alle leer sind, prüft der Hook nichts.</p></div></li><li><div class="schritt-inhalt"><p>Unter Windows heißt der Befehl oft python statt python3. Ändere das dann in der settings.json.</p></div></li><li><div class="schritt-inhalt"><p>Starte Claude Code neu und gib /hooks ein. Unter Stop steht jetzt deine Prüfung. Das Menü zeigt nur an.</p></div></li><li><div class="schritt-inhalt"><p>Gib Claude eine Aufgabe. Will es zu früh aufhören, steht dort „Stop hook reported a problem“ mit dem Grund, und Claude macht weiter.</p></div></li></ol></section>
-    <section><h2 id="dein-prompt">Dein Prompt</h2>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><p class="merke">Lade die Vorlage unten bei den Quellen herunter und entpack sie in deinen Projektordner. Darin liegt ein Ordner .claude mit zwei Dateien. Hast du dort schon eine settings.json, überschreib sie nicht. Bitte Claude, den Stop-Hook dort zu ergänzen.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><p class="merke">Öffne .claude/hooks/pruefung.py. Oben stehen drei Listen: Dateien, die da sein müssen, Wörter, die nicht mehr vorkommen dürfen, und Befehle, die ohne Fehler laufen müssen. Solange alle leer sind, prüft der Hook nichts.</p></li><li class="blatt"><span class="chip">Schritt 3</span><p class="merke">Unter Windows heißt der Befehl oft python statt python3. Ändere das dann in der settings.json.</p></li><li class="blatt hell"><span class="chip">Schritt 4</span><p class="merke">Starte Claude Code neu und gib /hooks ein. Unter Stop steht jetzt deine Prüfung. Das Menü zeigt nur an.</p></li><li class="blatt"><span class="chip">Schritt 5</span><p class="merke">Gib Claude eine Aufgabe. Will es zu früh aufhören, steht dort „Stop hook reported a problem“ mit dem Grund, und Claude macht weiter.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
     <div class="prompt-box">
-      <div class="prompt-kopf"><span>Zum Kopieren</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
       <pre class="prompt" id="prompt">Richte für dieses Projekt einen Stop-Hook ein. Du darfst erst aufhören, wenn folgende Punkte erfüllt sind: [Punkt 1], [Punkt 2], [Punkt 3]. Schreib dafür ein kleines Prüfskript, das bei einem Fehler mit dem Code 2 endet und auf stderr in einem Satz sagt, was fehlt. Trag den Hook nur in den Einstellungen dieses Projekts ein. Zeig mir vorher das Skript und den Eintrag. Teste danach einmal mit einem absichtlichen Fehler, ob der Hook dich wirklich aufhält.</pre>
     </div>
     <p class="klein">Ersetze die drei Punkte in den eckigen Klammern durch das, was bei dir am Ende stimmen muss.</p></section>
+    
     
     <section><h2>Häufiger Fehler</h2>
     <p class="tipp achtung">Endet dein Skript mit dem Code 1 statt 2, meldet Claude Code nur einen Fehler und hört trotzdem auf.</p></section>
