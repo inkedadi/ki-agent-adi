@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auftragszettel für deine KI – KI-Agent Adi</title>
+<meta name="description" content="Drei Sätze, die du vor jeden Auftrag setzt. Damit weiß die KI, was sie tun soll, was sie in Ruhe lässt und wann Schluss ist.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Auftragszettel für deine KI">
+<meta property="og:description" content="Drei Sätze, die du vor jeden Auftrag setzt. Damit weiß die KI, was sie tun soll, was sie in Ruhe lässt und wann Schluss ist.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap anl-kopf mit-titel">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    <figure class="kopfbild"><img src="bilder/auftragszettel-fuer-ki-titel.jpg" alt=""></figure>
+    <div class="kopf-marke"><span>Anleitung</span>Claude</div>
+    <h1 class="titel">Auftragszettel <mark>für deine KI</mark></h1>
+    <p class="lead">Drei Sätze, die du vor jeden Auftrag setzt. Damit weiß die KI, was sie tun soll, was sie in Ruhe lässt und wann Schluss ist.</p>
+    <ul class="fakten"><li>4 Schritte</li><li>kostenlos</li><li>Stand 1. Januar 2027</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-auftragszettel-fuer-ki.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
+  </div>
+  <div class="wrap anl">
+    
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Ein Auftrag mit klarer Grenze, und eine Antwort, in der nur das geändert ist, was du wolltest.</p>
+    
+    <h3>Das brauchst du</h3>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Ein Claude-Konto</span></li><li><span class="marke gut">kostenlos</span><span>Eine Aufgabe, bei der sonst gern zu viel geändert wird, zum Beispiel eine Liste oder ein Text</span></li></ul></section>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><h3 class="titel">Aufgabe <mark>eingrenzen</mark></h3><figure class="bild"><img src="bilder/auftragszettel-fuer-ki-1.jpg" alt="Bild zu Schritt 1"></figure><p class="merke">Schreib in den ersten Satz nur das, was passieren soll. Dazu kommt, dass alles andere so bleibt, wie es ist.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-1">Kopieren</button></div>
+      <pre class="prompt" id="prompt-1">Deine Aufgabe: nur doppelte Termine aus meiner Liste entfernen. Lass alles andere genau so, wie es ist.</pre>
+    </div></li><li class="blatt hell"><span class="chip">Schritt 2</span><h3 class="titel">Schluss <mark>festlegen</mark></h3><p class="merke">Sag, woran man sieht, dass die Arbeit fertig ist. Nimm etwas, das du selbst nachprüfen kannst.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-2">Kopieren</button></div>
+      <pre class="prompt" id="prompt-2">Fertig bist du, wenn jeder Termin genau einmal dasteht.</pre>
+    </div></li><li class="blatt"><span class="chip">Schritt 3</span><h3 class="titel">Aufhören <mark>lassen</mark></h3><p class="merke">Der dritte Satz beendet die Arbeit. Danach fügst du deine Liste oder deinen Text ein.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-3">Kopieren</button></div>
+      <pre class="prompt" id="prompt-3">Dann hör auf und zeig mir das Ergebnis.</pre>
+    </div></li><li class="blatt hell"><span class="chip">Schritt 4</span><h3 class="titel">Ergebnis <mark>vergleichen</mark></h3><figure class="bild"><img src="bilder/auftragszettel-fuer-ki-2.jpg" alt="Bild zu Schritt 4"></figure><p class="merke">Leg das Original daneben. So sah mein Versuch mit derselben Terminliste aus, oben ohne Zettel, unten mit.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
+    <div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <pre class="prompt" id="prompt">Deine Aufgabe: nur …
+Lass alles andere genau so, wie es ist.
+Fertig bist du, wenn …
+Frag mich, bevor du etwas löschst, verschickst oder veröffentlichst.
+Kommst du nach drei Versuchen nicht weiter, hör auf und sag mir, woran es liegt.
+Dann hör auf und zeig mir das Ergebnis.</pre>
+    </div>
+    <p class="klein">Die lange Fassung für KI-Agenten, die selbst Dateien ändern oder Programme bedienen. Setz bei den Punkten deine Aufgabe und dein Ziel ein.</p></section>
+    <section class="blatt hell"><span class="chip">Zum Speichern</span><h2 class="titel">Alle Schritte <mark>auf einen Blick</mark></h2>
+    <ol class="punkte"><li><div><b>Aufgabe eingrenzen</b></div></li><li><div><b>Schluss festlegen</b></div></li><li><div><b>Aufhören lassen</b></div></li><li><div><b>Ergebnis vergleichen</b></div></li></ol></section>
+    
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Nur „Räum das mal auf“ zu schreiben. Dann entscheidet die KI, was aufgeräumt heißt.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Getestet am 1. Januar 2027 mit Sonnet 5.6 und Opus 5.6, je ein Durchlauf. Ohne Zettel haben beide auch umsortiert und Einträge umgeschrieben, mit Zettel haben beide nur die doppelten Termine entfernt. Die lange Fassung, ChatGPT und Gemini habe ich nicht getestet.</li><li>Mit Zettel bleibt auch der Tippfehler stehen. Soll er weg, schreib ihn mit in die Aufgabe.</li><li>Der Zettel ist eine Bitte und keine Sperre. Was ein KI-Agent auf keinen Fall darf, nimmst du ihm in den Berechtigungen weg.</li><li>Der Zettel ist von mir, er stammt nicht von OpenAI. Ob er die 17 Hochzeiten verhindert hätte, weiß niemand.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/" target="_blank" rel="noopener">OpenAI: A sonnet for another machine, 23.12.2026 (englisch)</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-auftragszettel-fuer-ki.html">https://inkedadi.github.io/ki-agent-adi/anleitung-auftragszettel-fuer-ki.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>

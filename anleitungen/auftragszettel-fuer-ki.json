@@ -1,0 +1,64 @@
+{
+ "stand": "2027-01-01",
+ "stichwort": "ZETTEL",
+ "titel": "Auftragszettel für deine KI",
+ "programm": "Claude",
+ "kopfbild": "auftragszettel-fuer-ki-titel.jpg",
+ "stichworte": [
+  "claude",
+  "ki-agenten",
+  "auftrag",
+  "prompt",
+  "aufgabe"
+ ],
+ "kurz": "Drei Sätze, die du vor jeden Auftrag setzt. Damit weiß die KI, was sie tun soll, was sie in Ruhe lässt und wann Schluss ist.",
+ "ergebnis": "Ein Auftrag mit klarer Grenze, und eine Antwort, in der nur das geändert ist, was du wolltest.",
+ "brauchst": [
+  {
+   "text": "Ein Claude-Konto",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Eine Aufgabe, bei der sonst gern zu viel geändert wird, zum Beispiel eine Liste oder ein Text",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  {
+   "titel": "Aufgabe eingrenzen",
+   "text": "Schreib in den ersten Satz nur das, was passieren soll. Dazu kommt, dass alles andere so bleibt, wie es ist.",
+   "bild": "auftragszettel-fuer-ki-1.jpg",
+   "prompt": "Deine Aufgabe: nur doppelte Termine aus meiner Liste entfernen. Lass alles andere genau so, wie es ist."
+  },
+  {
+   "titel": "Schluss festlegen",
+   "text": "Sag, woran man sieht, dass die Arbeit fertig ist. Nimm etwas, das du selbst nachprüfen kannst.",
+   "prompt": "Fertig bist du, wenn jeder Termin genau einmal dasteht."
+  },
+  {
+   "titel": "Aufhören lassen",
+   "text": "Der dritte Satz beendet die Arbeit. Danach fügst du deine Liste oder deinen Text ein.",
+   "prompt": "Dann hör auf und zeig mir das Ergebnis."
+  },
+  {
+   "titel": "Ergebnis vergleichen",
+   "text": "Leg das Original daneben. So sah mein Versuch mit derselben Terminliste aus, oben ohne Zettel, unten mit.",
+   "bild": "auftragszettel-fuer-ki-2.jpg"
+  }
+ ],
+ "prompt": "Deine Aufgabe: nur …\nLass alles andere genau so, wie es ist.\nFertig bist du, wenn …\nFrag mich, bevor du etwas löschst, verschickst oder veröffentlichst.\nKommst du nach drei Versuchen nicht weiter, hör auf und sag mir, woran es liegt.\nDann hör auf und zeig mir das Ergebnis.",
+ "prompt_hinweis": "Die lange Fassung für KI-Agenten, die selbst Dateien ändern oder Programme bedienen. Setz bei den Punkten deine Aufgabe und dein Ziel ein.",
+ "fehler": "Nur „Räum das mal auf“ zu schreiben. Dann entscheidet die KI, was aufgeräumt heißt.",
+ "hinweise": [
+  "Getestet am 1. Januar 2027 mit Sonnet 5.6 und Opus 5.6, je ein Durchlauf. Ohne Zettel haben beide auch umsortiert und Einträge umgeschrieben, mit Zettel haben beide nur die doppelten Termine entfernt. Die lange Fassung, ChatGPT und Gemini habe ich nicht getestet.",
+  "Mit Zettel bleibt auch der Tippfehler stehen. Soll er weg, schreib ihn mit in die Aufgabe.",
+  "Der Zettel ist eine Bitte und keine Sperre. Was ein KI-Agent auf keinen Fall darf, nimmst du ihm in den Berechtigungen weg.",
+  "Der Zettel ist von mir, er stammt nicht von OpenAI. Ob er die 17 Hochzeiten verhindert hätte, weiß niemand."
+ ],
+ "quellen": [
+  {
+   "titel": "OpenAI: A sonnet for another machine, 23.12.2026 (englisch)",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+  }
+ ]
+}
