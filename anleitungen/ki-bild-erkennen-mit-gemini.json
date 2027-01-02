@@ -1,0 +1,79 @@
+{
+ "stand": "2027-01-02",
+ "stichwort": "ECHT",
+ "titel": "KI-Bild oder echtes Foto? So prüfst du es",
+ "programm": "Gemini",
+ "kopfbild": "ki-bild-erkennen-mit-gemini-titel.jpg",
+ "stichworte": [
+  "gemini",
+  "ki-bild",
+  "fake",
+  "synthid",
+  "wasserzeichen",
+  "deepfake"
+ ],
+ "kurz": "Google versteckt in den Bildern seiner KI ein unsichtbares Zeichen, es heißt SynthID. Gemini kann dieses Zeichen lesen. Du brauchst dafür nur das Bild und eine Frage.",
+ "ergebnis": "Du weißt, ob ein Bild aus der KI von Google stammt, auch wenn man es ihm nicht ansieht.",
+ "brauchst": [
+  {
+   "text": "Gemini im Browser oder in der App, mit Google-Konto",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Das verdächtige Bild, ein Bildschirmfoto reicht",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  {
+   "titel": "Das Bild eng zuschneiden",
+   "text": "Speichere das Bild oder mach ein Bildschirmfoto. Schneide Rand, Text und Knöpfe weg, und nimm immer nur ein Bild auf einmal. Mein kleinster Ausschnitt war 377 mal 400 Bildpunkte groß und wurde noch erkannt.",
+   "bild": "ki-bild-erkennen-mit-gemini-1.jpg"
+  },
+  {
+   "titel": "Hochladen und fragen",
+   "text": "Öffne einen neuen Chat, lade das Bild hoch und stell genau diese Frage. Mit der kurzen Frage „Ist das von einer KI?“ hat Gemini bei mir abgelehnt.",
+   "weg": [
+    "gemini.google.com",
+    "Neuer Chat",
+    "Plus",
+    "Foto hochladen"
+   ],
+   "bild": "ki-bild-erkennen-mit-gemini-2.jpg",
+   "prompt": "Ist dieses Bild von einer KI gemacht? Woran erkennst du das?"
+  },
+  {
+   "titel": "Die Antwort abwarten und richtig lesen",
+   "text": "Die Prüfung dauert mal eine, mal fünf Minuten. Sagt Gemini, dass es SynthID gefunden hat, ist das der Nachweis. Redet Gemini nur über Fell, Licht und Hände, ist das eine Schätzung und kein Nachweis.",
+   "bild": "ki-bild-erkennen-mit-gemini-3.jpg"
+  },
+  {
+   "titel": "Auch Videos prüfen",
+   "text": "Laut Google geht das auch mit Videos bis 90 Sekunden und 100 MB. Gemini nennt dann die Stellen, an denen das Zeichen steckt. Das habe ich selbst noch nicht getestet.",
+   "bild": "ki-bild-erkennen-mit-gemini-4.jpg"
+  }
+ ],
+ "prompt": "Ist dieses Bild von einer KI gemacht? Woran erkennst du das?",
+ "prompt_hinweis": "Bei einem Video schreibst du „Video“ statt „Bild“.",
+ "fehler": "Aus „nichts gefunden“ zu schließen, dass ein Bild echt ist. Gemini liest das Zeichen von Google. Ein Bild aus einer anderen KI kann ohne Treffer durchgehen.",
+ "hinweise": [
+  "Getestet am 2. Januar 2027. Zwei KI-Bilder von Google, jedes einmal ganz und einmal als kleiner Ausschnitt: Mit der langen Frage kam viermal der Treffer.",
+  "Bei einem echten Foto und bei einem Bild aus einer anderen KI hing Gemini mehrmals und gab keine Antwort. Brich dann ab und frag in einem neuen Chat noch einmal.",
+  "Laut Google sind rund zehn Bilder und zehn Videos am Tag drin. Nach starker Bearbeitung kann das Zeichen verschwunden sein.",
+  "Geht es um Geld, eine Nachricht oder einen Menschen, such zusätzlich nach der ersten Quelle des Bildes."
+ ],
+ "quellen": [
+  {
+   "titel": "Google-Hilfe: KI-Inhalte mit Gemini prüfen",
+   "url": "https://support.google.com/gemini/answer/16722517?hl=de"
+  },
+  {
+   "titel": "Google DeepMind: SynthID",
+   "url": "https://deepmind.google/models/synthid/"
+  },
+  {
+   "titel": "Foto vom echten Hund: Mostafa Meraji, CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Boxer_dog_in_iran.jpg"
+  }
+ ]
+}
