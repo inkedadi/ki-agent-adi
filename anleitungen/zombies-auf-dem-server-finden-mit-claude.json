@@ -1,0 +1,96 @@
+{
+ "stand": "2027-01-02",
+ "stichwort": "ZOMBIES",
+ "titel": "Zombies auf deinem Server finden, mit Claude",
+ "programm": "Claude",
+ "kopfbild": "zombies-auf-dem-server-finden-mit-claude-titel.jpg",
+ "stichworte": [
+  "claude",
+  "homelab",
+  "server",
+  "linux",
+  "docker",
+  "zombie-prozesse"
+ ],
+ "kurz": "Zombies sind fertige Programme, die noch in der Liste stehen, weil sie keiner abgeräumt hat. Zwei Befehle lesen die Werte aus, Claude sagt dir, was sie bedeuten und wer schuld ist. Claude ändert dabei nichts an deinem Server.",
+ "ergebnis": "Du weißt, ob auf deinem Server etwas liegen bleibt, welches Programm schuld ist und wohin die Reparatur gehört.",
+ "brauchst": [
+  {
+   "text": "Einen Rechner mit Linux, den du schon hast, zum Beispiel einen alten PC",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Claude im Browser oder in der App, du kopierst die Werte einfach hinein",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Claude Code nur, wenn alles ohne Kopieren laufen soll",
+   "kosten": "bezahlt"
+  }
+ ],
+ "schritte": [
+  {
+   "titel": "Die Werte auslesen",
+   "text": "Gib diesen Befehl im Terminal auf dem Server ein. Er liest nur und ändert nichts. Lies die Ausgabe einmal durch, bevor du sie weitergibst.",
+   "bild": "zombies-auf-dem-server-finden-mit-claude-1.jpg",
+   "prompt": "{ uptime; df -h /; free -h; echo \"Ausgefallene Dienste:\"; systemctl --failed --no-legend; echo \"Zombies: $(ps -eo stat= | grep -c '^Z')\"; }"
+  },
+  {
+   "titel": "Claude fragen",
+   "text": "Füge den Text in einen neuen Chat ein und häng die Ausgabe darunter. Steht bei „Zombies“ eine kleine Zahl, ist alles gut. Bei mir waren es 4031.",
+   "weg": [
+    "claude.ai",
+    "Neuer Chat",
+    "Text und Werte einfügen"
+   ],
+   "bild": "zombies-auf-dem-server-finden-mit-claude-2.jpg",
+   "prompt": "Das sind Messwerte von meinem Server zu Hause. Sag mir in höchstens 90 Wörtern und ohne Fachwörter: Ist alles in Ordnung? Was ist am auffälligsten, mit Zahl? Was soll ich heute tun? Erfinde nichts."
+  },
+  {
+   "titel": "Den Schuldigen suchen",
+   "text": "Dieser Befehl zählt, welches Programm die Zombies liegen lässt, und zeigt dazu die Nummern deiner Container. Stimmen zwei Nummern überein, hast du ihn. Verweigert Docker den Zugriff, schreib „sudo“ vor beide „docker“.",
+   "bild": "zombies-auf-dem-server-finden-mit-claude-3.jpg",
+   "prompt": "ps -eo stat=,ppid= | awk '$1~/^Z/{print $2}' | sort | uniq -c | sort -rn | head -5 | while read n p; do echo \"$n Zombies, Elternprogramm Nummer $p: $(ps -o comm= -p $p)\"; done; docker ps -q | xargs -r docker inspect --format 'Container {{.Name}}: Nummer {{.State.Pid}}'"
+  },
+  {
+   "titel": "Nach der Ursache fragen",
+   "text": "Nicht nur fragen, was kaputt ist, sondern wer schuld ist. Häng die Ausgabe von eben darunter.",
+   "prompt": "Auf meinem Server liegen Zombie-Prozesse. Unten steht, welches Elternprogramm sie liegen lässt und welche Nummer zu welchem Container gehört. Wer ist schuld, warum passiert das, und was ist die kleinste Reparatur? Höchstens 80 Wörter. Sag dazu, was du nur vermutest."
+  },
+  {
+   "titel": "Die eine Zeile eintragen",
+   "text": "Das hilft, wenn der Schuldige in Docker läuft. Öffne seine compose.yaml und schreib „init: true“ beim betroffenen Dienst dazu, genauso weit eingerückt wie „image“. Den Namen und das Bild lässt du, wie sie bei dir heißen.",
+   "bild": "zombies-auf-dem-server-finden-mit-claude-4.jpg",
+   "prompt": "services:\n  mein-programm:\n    image: mein-bild\n    init: true"
+  },
+  {
+   "titel": "Neu starten und nachzählen",
+   "text": "Der Befehl erstellt den Container neu. Was nur im Container liegt und nicht in einem eigenen Ordner (Volume), ist danach weg, also vorher sichern. Zähl am nächsten Tag mit dem ersten Befehl noch einmal.",
+   "prompt": "docker compose up -d"
+  }
+ ],
+ "prompt": "Auf meinem Server liegen Zombie-Prozesse. Unten steht, welches Elternprogramm sie liegen lässt und welche Nummer zu welchem Container gehört. Wer ist schuld, warum passiert das, und was ist die kleinste Reparatur? Höchstens 80 Wörter. Sag dazu, was du nur vermutest.",
+ "prompt_hinweis": "Darunter kommt die Ausgabe aus Schritt 3.",
+ "fehler": "Claudes Vorschlag blind auf dem echten Server ausführen. Probier ihn zuerst an etwas aus, das du verlieren darfst.",
+ "hinweise": [
+  "Getestet am 2. Januar 2027 auf einem Mini-PC mit Ubuntu. Claude bekam nur den Text mit den Werten und hatte keinen Zugriff. Die Antwort kam nach elf Sekunden.",
+  "Die Reparatur habe ich in zwei Testumgebungen verglichen, mit je 50 Aufrufen: ohne sie blieben 50 Zombies liegen, mit ihr keiner. Auf meinem echten Server ist sie noch nicht eingebaut.",
+  "Ein paar Zombies sind normal und schaden kaum. Erst wenn die Zahl jeden Tag wächst, lohnt sich die Suche.",
+  "Die Zeile hilft nicht, wenn das Programm seine eigenen Hilfsprogramme startet und nicht auf sie wartet. Dann muss das Programm selbst geändert werden.",
+  "Gib Claude keine Passwörter, Schlüssel oder Adressen mit. Für diese zwei Fragen braucht es sie nicht."
+ ],
+ "quellen": [
+  {
+   "titel": "Docker: Option init beim Starten eines Containers (englisch)",
+   "url": "https://docs.docker.com/reference/cli/docker/container/run/"
+  },
+  {
+   "titel": "Docker: compose up erstellt geänderte Container neu (englisch)",
+   "url": "https://docs.docker.com/reference/cli/docker/compose/up/"
+  },
+  {
+   "titel": "Claude Code: Voraussetzungen (englisch)",
+   "url": "https://code.claude.com/docs/en/setup"
+  }
+ ]
+}

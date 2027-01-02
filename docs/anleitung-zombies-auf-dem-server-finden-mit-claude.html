@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zombies auf deinem Server finden, mit Claude – KI-Agent Adi</title>
+<meta name="description" content="Zombies sind fertige Programme, die noch in der Liste stehen, weil sie keiner abgeräumt hat. Zwei Befehle lesen die Werte aus, Claude sagt dir, was sie bedeuten und wer schuld ist. Claude ändert dabei nichts an deinem Server.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Zombies auf deinem Server finden, mit Claude">
+<meta property="og:description" content="Zombies sind fertige Programme, die noch in der Liste stehen, weil sie keiner abgeräumt hat. Zwei Befehle lesen die Werte aus, Claude sagt dir, was sie bedeuten und wer schuld ist. Claude ändert dabei nichts an deinem Server.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap anl-kopf mit-titel">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    <figure class="kopfbild"><img src="bilder/zombies-auf-dem-server-finden-mit-claude-titel.jpg" alt=""></figure>
+    <div class="kopf-marke"><span>Anleitung</span>Claude</div>
+    <h1 class="titel">Zombies auf deinem <mark>Server finden, mit Claude</mark></h1>
+    <p class="lead">Zombies sind fertige Programme, die noch in der Liste stehen, weil sie keiner abgeräumt hat. Zwei Befehle lesen die Werte aus, Claude sagt dir, was sie bedeuten und wer schuld ist. Claude ändert dabei nichts an deinem Server.</p>
+    <ul class="fakten"><li>6 Schritte</li><li>teils bezahlt</li><li>Stand 2. Januar 2027</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-zombies-auf-dem-server-finden-mit-claude.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
+  </div>
+  <div class="wrap anl">
+    
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Du weißt, ob auf deinem Server etwas liegen bleibt, welches Programm schuld ist und wohin die Reparatur gehört.</p>
+    
+    <h3>Das brauchst du</h3>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Einen Rechner mit Linux, den du schon hast, zum Beispiel einen alten PC</span></li><li><span class="marke gut">kostenlos</span><span>Claude im Browser oder in der App, du kopierst die Werte einfach hinein</span></li><li><span class="marke schlecht">bezahlt</span><span>Claude Code nur, wenn alles ohne Kopieren laufen soll</span></li></ul></section>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><h3 class="titel">Die Werte <mark>auslesen</mark></h3><figure class="bild"><img src="bilder/zombies-auf-dem-server-finden-mit-claude-1.jpg" alt="Bild zu Schritt 1"></figure><p class="merke">Gib diesen Befehl im Terminal auf dem Server ein. Er liest nur und ändert nichts. Lies die Ausgabe einmal durch, bevor du sie weitergibst.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-1">Kopieren</button></div>
+      <pre class="prompt" id="prompt-1">{ uptime; df -h /; free -h; echo &quot;Ausgefallene Dienste:&quot;; systemctl --failed --no-legend; echo &quot;Zombies: $(ps -eo stat= | grep -c &#x27;^Z&#x27;)&quot;; }</pre>
+    </div></li><li class="blatt hell"><span class="chip">Schritt 2</span><h3 class="titel">Claude <mark>fragen</mark></h3><p class="weg"><span>claude.ai</span> <span>Neuer Chat</span> <span>Text und Werte einfügen</span></p><figure class="bild"><img src="bilder/zombies-auf-dem-server-finden-mit-claude-2.jpg" alt="Bild zu Schritt 2"></figure><p class="merke">Füge den Text in einen neuen Chat ein und häng die Ausgabe darunter. Steht bei „Zombies“ eine kleine Zahl, ist alles gut. Bei mir waren es 4031.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-2">Kopieren</button></div>
+      <pre class="prompt" id="prompt-2">Das sind Messwerte von meinem Server zu Hause. Sag mir in höchstens 90 Wörtern und ohne Fachwörter: Ist alles in Ordnung? Was ist am auffälligsten, mit Zahl? Was soll ich heute tun? Erfinde nichts.</pre>
+    </div></li><li class="blatt"><span class="chip">Schritt 3</span><h3 class="titel">Den Schuldigen <mark>suchen</mark></h3><figure class="bild"><img src="bilder/zombies-auf-dem-server-finden-mit-claude-3.jpg" alt="Bild zu Schritt 3"></figure><p class="merke">Dieser Befehl zählt, welches Programm die Zombies liegen lässt, und zeigt dazu die Nummern deiner Container. Stimmen zwei Nummern überein, hast du ihn. Verweigert Docker den Zugriff, schreib „sudo“ vor beide „docker“.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-3">Kopieren</button></div>
+      <pre class="prompt" id="prompt-3">ps -eo stat=,ppid= | awk &#x27;$1~/^Z/{print $2}&#x27; | sort | uniq -c | sort -rn | head -5 | while read n p; do echo &quot;$n Zombies, Elternprogramm Nummer $p: $(ps -o comm= -p $p)&quot;; done; docker ps -q | xargs -r docker inspect --format &#x27;Container {{.Name}}: Nummer {{.State.Pid}}&#x27;</pre>
+    </div></li><li class="blatt hell"><span class="chip">Schritt 4</span><h3 class="titel">Nach der <mark>Ursache fragen</mark></h3><p class="merke">Nicht nur fragen, was kaputt ist, sondern wer schuld ist. Häng die Ausgabe von eben darunter.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-4">Kopieren</button></div>
+      <pre class="prompt" id="prompt-4">Auf meinem Server liegen Zombie-Prozesse. Unten steht, welches Elternprogramm sie liegen lässt und welche Nummer zu welchem Container gehört. Wer ist schuld, warum passiert das, und was ist die kleinste Reparatur? Höchstens 80 Wörter. Sag dazu, was du nur vermutest.</pre>
+    </div></li><li class="blatt"><span class="chip">Schritt 5</span><h3 class="titel">Die eine Zeile <mark>eintragen</mark></h3><figure class="bild"><img src="bilder/zombies-auf-dem-server-finden-mit-claude-4.jpg" alt="Bild zu Schritt 5"></figure><p class="merke">Das hilft, wenn der Schuldige in Docker läuft. Öffne seine compose.yaml und schreib „init: true“ beim betroffenen Dienst dazu, genauso weit eingerückt wie „image“. Den Namen und das Bild lässt du, wie sie bei dir heißen.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-5">Kopieren</button></div>
+      <pre class="prompt" id="prompt-5">services:
+  mein-programm:
+    image: mein-bild
+    init: true</pre>
+    </div></li><li class="blatt hell"><span class="chip">Schritt 6</span><h3 class="titel">Neu starten <mark>und nachzählen</mark></h3><p class="merke">Der Befehl erstellt den Container neu. Was nur im Container liegt und nicht in einem eigenen Ordner (Volume), ist danach weg, also vorher sichern. Zähl am nächsten Tag mit dem ersten Befehl noch einmal.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-6">Kopieren</button></div>
+      <pre class="prompt" id="prompt-6">docker compose up -d</pre>
+    </div></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
+    <div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <pre class="prompt" id="prompt">Auf meinem Server liegen Zombie-Prozesse. Unten steht, welches Elternprogramm sie liegen lässt und welche Nummer zu welchem Container gehört. Wer ist schuld, warum passiert das, und was ist die kleinste Reparatur? Höchstens 80 Wörter. Sag dazu, was du nur vermutest.</pre>
+    </div>
+    <p class="klein">Darunter kommt die Ausgabe aus Schritt 3.</p></section>
+    <section class="blatt hell"><span class="chip">Zum Speichern</span><h2 class="titel">Alle Schritte <mark>auf einen Blick</mark></h2>
+    <ol class="punkte"><li><div><b>Die Werte auslesen</b></div></li><li><div><b>Claude fragen</b><span>claude.ai › Neuer Chat › Text und Werte einfügen</span></div></li><li><div><b>Den Schuldigen suchen</b></div></li><li><div><b>Nach der Ursache fragen</b></div></li><li><div><b>Die eine Zeile eintragen</b></div></li><li><div><b>Neu starten und nachzählen</b></div></li></ol></section>
+    
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Claudes Vorschlag blind auf dem echten Server ausführen. Probier ihn zuerst an etwas aus, das du verlieren darfst.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Getestet am 2. Januar 2027 auf einem Mini-PC mit Ubuntu. Claude bekam nur den Text mit den Werten und hatte keinen Zugriff. Die Antwort kam nach elf Sekunden.</li><li>Die Reparatur habe ich in zwei Testumgebungen verglichen, mit je 50 Aufrufen: ohne sie blieben 50 Zombies liegen, mit ihr keiner. Auf meinem echten Server ist sie noch nicht eingebaut.</li><li>Ein paar Zombies sind normal und schaden kaum. Erst wenn die Zahl jeden Tag wächst, lohnt sich die Suche.</li><li>Die Zeile hilft nicht, wenn das Programm seine eigenen Hilfsprogramme startet und nicht auf sie wartet. Dann muss das Programm selbst geändert werden.</li><li>Gib Claude keine Passwörter, Schlüssel oder Adressen mit. Für diese zwei Fragen braucht es sie nicht.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://docs.docker.com/reference/cli/docker/container/run/" target="_blank" rel="noopener">Docker: Option init beim Starten eines Containers (englisch)</a></li><li><a href="https://docs.docker.com/reference/cli/docker/compose/up/" target="_blank" rel="noopener">Docker: compose up erstellt geänderte Container neu (englisch)</a></li><li><a href="https://code.claude.com/docs/en/setup" target="_blank" rel="noopener">Claude Code: Voraussetzungen (englisch)</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-zombies-auf-dem-server-finden-mit-claude.html">https://inkedadi.github.io/ki-agent-adi/anleitung-zombies-auf-dem-server-finden-mit-claude.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>
