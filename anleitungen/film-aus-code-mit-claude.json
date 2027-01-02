@@ -1,0 +1,78 @@
+{
+ "stand": "2027-01-02",
+ "stichwort": "FILM",
+ "titel": "Claude baut dir einen Film, nur aus Code",
+ "programm": "Claude Code",
+ "kopfbild": "film-aus-code-mit-claude-titel.jpg",
+ "stichworte": [
+  "claude code",
+  "film",
+  "animation",
+  "three.js",
+  "code"
+ ],
+ "kurz": "Ein Wal schwimmt nachts durch eine Großstadt. Gefilmt hat das niemand, Claude hat alles programmiert. Hier ist der ganze Auftrag.",
+ "ergebnis": "Du bekommst eine Datei namens film.html. Ein Doppelklick, und dein Film läuft im Browser.",
+ "brauchst": [
+  {
+   "text": "Claude Code mit einem Claude-Abo (Pro oder Max)",
+   "kosten": "bezahlt"
+  },
+  {
+   "text": "Chrome oder Edge",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  {
+   "titel": "Leeren Ordner anlegen",
+   "text": "Öffne Claude Code darin. So kommt nichts durcheinander.",
+   "weg": [
+    "Neuer Ordner",
+    "Claude Code darin öffnen"
+   ]
+  },
+  {
+   "titel": "Den ganzen Auftrag abschicken",
+   "text": "Er steht weiter unten zum Kopieren. Tausch den Satz mit dem Wal gegen deine eigene Idee und lass den Rest stehen. Bei mir hat Claude knapp 22 Minuten daran gebaut.",
+   "bild": "film-aus-code-mit-claude-1.jpg"
+  },
+  {
+   "titel": "Claude die eigenen Bilder ansehen lassen",
+   "text": "Das ist der wichtigste Teil. Claude sieht beim Programmieren nicht, was herauskommt. Erst mit Einzelbildern findet es seine Fehler. Ohne diesen Schritt glänzte mein Wal wie Metall. Im ganzen Auftrag ist der Satz schon drin.",
+   "bild": "film-aus-code-mit-claude-2.jpg",
+   "prompt": "Mach Einzelbilder, sieh sie dir an und verbessere sie."
+  },
+  {
+   "titel": "Mit einem Satz umbauen",
+   "text": "Mach vorher eine Kopie der Datei. Dann reicht ein kurzer Wunsch, der Rest vom Film bleibt stehen.",
+   "bild": "film-aus-code-mit-claude-3.jpg",
+   "prompt": "Lass es schneien."
+  },
+  {
+   "titel": "Als Video speichern",
+   "text": "Die Datei läuft nur im Browser. Für Instagram oder YouTube brauchst du ein Video. Claude kann jedes Bild einzeln aufnehmen und zusammensetzen. Bei mir waren es 360 Bilder in gut sechs Minuten.",
+   "prompt": "Nimm film.html Bild für Bild auf, 30 Bilder pro Sekunde, und mach daraus eine MP4-Datei."
+  }
+ ],
+ "prompt": "Mach mir einen 12 Sekunden langen Film im Hochformat, nur aus Code: Ein riesiger Wal schwimmt nachts zwischen den Hochhäusern einer Stadt hindurch.\n\nRegeln:\n- Das Ergebnis ist eine einzige Datei film.html, 1080 × 1920, 12 Sekunden, mit genau einem canvas und three.js. three.js bindest du aus dem Netz ein, damit die Datei per Doppelklick läuft.\n- Der Ablauf hängt nur an performance.now(), beginnend bei 0. So lässt er sich Bild für Bild aufnehmen.\n- Sonst nur Code: nichts weiter herunterladen, keine fremden Modelle, Fotos oder Texturen, keine Bild- oder Video-KI.\n- Nimm Einzelbilder bei 0, 2, 4, 6, 8, 10 und 11,9 Sekunden auf und sieh sie dir an.\n- Prüf dein Ergebnis an den Einzelbildern und verbessere es, wie du es für richtig hältst.\n- Nimm dir höchstens rund 40 Minuten.",
+ "prompt_hinweis": "Der Auftrag aus dem Reel mit allen Regeln. Neu ist nur der Satz, dass three.js aus dem Netz kommt: Bei mir lag es schon auf dem Rechner.",
+ "fehler": "Claude einfach losbauen zu lassen, ohne dass es seine Bilder ansieht.",
+ "hinweise": [
+  "Getestet am 2. Januar 2027 mit Claude Code: 425 Zeilen Code, sechsmal Bilder angesehen, fünfmal nachgebessert. Je Fassung ein Durchlauf, dein Film wird anders aussehen.",
+  "Zum Aufnehmen der Einzelbilder braucht Claude einen Browser auf deinem Rechner und fragt dich nach der Erlaubnis.",
+  "three.js ist ein kostenloses Programmpaket für 3D im Browser. Der Film braucht dafür beim Öffnen Internet.",
+  "Ist der Film größer als dein Bildschirm, verkleinere die Seite mit Strg und Minus. Auf einem Rechner ohne gute Grafikkarte ruckelt er, das fertige Video dann nicht mehr.",
+  "So ein Film verbraucht viel von deinem Abo-Limit. Fang lieber an, wenn noch genug übrig ist."
+ ],
+ "quellen": [
+  {
+   "titel": "Claude Code: Tipps für gute Ergebnisse (englisch)",
+   "url": "https://code.claude.com/docs/en/best-practices"
+  },
+  {
+   "titel": "three.js: Dokumentation (englisch)",
+   "url": "https://threejs.org/docs/"
+  }
+ ]
+}
