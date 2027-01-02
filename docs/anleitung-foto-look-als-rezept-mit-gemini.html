@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dein Schnappschuss wird ein Werbefoto – KI-Agent Adi</title>
+<meta name="description" content="Du zeigst Gemini ein Foto, dessen Stil dir gefällt, und lässt dir den Look als Rezept aufschreiben. Dieses Rezept wendest du auf deine eigenen Fotos an.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dein Schnappschuss wird ein Werbefoto">
+<meta property="og:description" content="Du zeigst Gemini ein Foto, dessen Stil dir gefällt, und lässt dir den Look als Rezept aufschreiben. Dieses Rezept wendest du auf deine eigenen Fotos an.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="anleitungen.css">
+</head>
+<body>
+
+<header class="kopf">
+  <a class="logo" href="https://kiagentadi.de/index.html"><img class="logo-zeichen" src="logo.svg" alt="" width="34" height="34"><span class="logo-text">KI-Agent <b>Adi</b></span></a>
+  <button class="menu-knopf" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav">
+    <a href="https://kiagentadi.de/index.html">Start</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+    <a href="https://kiagentadi.de/community.html">Community</a>
+    <a class="btn klein" href="https://kiagentadi.de/community.html#warteliste-bereich">Warteliste</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap anl-kopf mit-titel">
+    <a class="zurueck" href="anleitungen.html">Alle Anleitungen</a>
+    <figure class="kopfbild"><img src="bilder/foto-look-als-rezept-mit-gemini-titel.jpg" alt=""></figure>
+    <div class="kopf-marke"><span>Anleitung</span>Gemini</div>
+    <h1 class="titel">Dein Schnappschuss <mark>wird ein Werbefoto</mark></h1>
+    <p class="lead">Du zeigst Gemini ein Foto, dessen Stil dir gefällt, und lässt dir den Look als Rezept aufschreiben. Dieses Rezept wendest du auf deine eigenen Fotos an.</p>
+    <ul class="fakten"><li>4 Schritte</li><li>kostenlos</li><li>Stand 2. Januar 2027</li></ul>
+    <div class="knoepfe"><a class="btn" href="anleitung-foto-look-als-rezept-mit-gemini.pdf" download>Als PDF herunterladen</a><button class="btn hell teilen" type="button" hidden>Teilen</button></div>
+    <a class="sprung" href="#dein-prompt">Direkt zum Prompt</a>
+  </div>
+  <div class="wrap anl">
+    
+    <section class="blatt"><span class="chip">Auf einen Blick</span><h2 class="titel">Das kommt <mark>am Ende heraus</mark></h2>
+    <p class="merke">Mehrere Fotos von verschiedenen Dingen, die alle aussehen wie aus demselben Katalog.</p>
+    
+    <h3>Das brauchst du</h3>
+    <ul class="brauchst"><li><span class="marke gut">kostenlos</span><span>Gemini im Browser oder in der App, mit Google-Konto</span></li><li><span class="marke gut">kostenlos</span><span>Ein Vorbildfoto und ein eigenes Foto, das du selbst geknipst hast</span></li></ul></section>
+    <ol class="anl-schritte" aria-label="Schritt für Schritt"><li class="blatt"><span class="chip">Schritt 1</span><h3 class="titel">Ein Vorbild <mark>aussuchen</mark></h3><figure class="bild"><img src="bilder/foto-look-als-rezept-mit-gemini-1.jpg" alt="Bild zu Schritt 1"></figure><p class="merke">Such ein Foto, dessen Licht und Farben dir gefallen. Was darauf zu sehen ist, spielt keine Rolle. Bei mir war es ein Sakko mit Lederhandschuh.</p></li><li class="blatt hell"><span class="chip">Schritt 2</span><h3 class="titel">Den Look als <mark>Rezept holen</mark></h3><p class="weg"><span>gemini.google.com</span> <span>Neuer Chat</span> <span>Plus</span> <span>Foto hochladen</span></p><figure class="bild"><img src="bilder/foto-look-als-rezept-mit-gemini-2.jpg" alt="Bild zu Schritt 2"></figure><p class="merke">Öffne einen neuen Chat und lade nur das Vorbild hoch, dein eigenes Foto noch nicht. Im zweiten Satz steckt der Trick: Wird das Motiv nicht genannt, landet es später auch nicht so leicht in deinem Bild.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-2">Kopieren</button></div>
+      <pre class="prompt" id="prompt-2">Beschreib nur den Look dieses Fotos als Rezept: Licht, Objektiv, Farben, Kontrast und Hintergrund. Nenn das Motiv selbst nicht. Höchstens 80 Wörter.</pre>
+    </div></li><li class="blatt"><span class="chip">Schritt 3</span><h3 class="titel">Das Rezept auf <mark>dein Foto anwenden</mark></h3><figure class="bild"><img src="bilder/foto-look-als-rezept-mit-gemini-3.jpg" alt="Bild zu Schritt 3"></figure><p class="merke">Bleib im selben Chat und lade jetzt dein eigenes Foto hoch. Ohne den Satz zum neuen Untergrund blieb bei mir in zwei Versuchen die Fensterbank im Bild.</p><div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt-3">Kopieren</button></div>
+      <pre class="prompt" id="prompt-3">Wende das Rezept auf dieses Foto an, im Hochformat 4:5. Untergrund und Hintergrund sind neu und kommen aus dem Rezept. Motiv und Blickwinkel bleiben gleich.</pre>
+    </div></li><li class="blatt hell"><span class="chip">Schritt 4</span><h3 class="titel">Eine ganze <mark>Serie machen</mark></h3><figure class="bild"><img src="bilder/foto-look-als-rezept-mit-gemini-4.jpg" alt="Bild zu Schritt 4"></figure><p class="merke">Lade im selben Chat das nächste Foto hoch und schick denselben Satz noch einmal. So passen alle Bilder zusammen. Bei mir waren es ein Radio, ein Autoradio und eine Kamera.</p></li></ol>
+    <section class="blatt prompt-blatt"><span class="chip">Zum Kopieren</span><h2 class="titel" id="dein-prompt">Dein <mark>Prompt</mark></h2>
+    <div class="prompt-box">
+      <div class="prompt-kopf"><span>Prompt</span><button class="btn klein kopieren" type="button" data-ziel="prompt">Kopieren</button></div>
+      <pre class="prompt" id="prompt">Erst mit dem Vorbildfoto:
+Beschreib nur den Look dieses Fotos als Rezept: Licht, Objektiv, Farben, Kontrast und Hintergrund. Nenn das Motiv selbst nicht. Höchstens 80 Wörter.
+
+Danach mit deinem eigenen Foto, im selben Chat:
+Wende das Rezept auf dieses Foto an, im Hochformat 4:5. Untergrund und Hintergrund sind neu und kommen aus dem Rezept. Motiv und Blickwinkel bleiben gleich.</pre>
+    </div>
+    <p class="klein">Zwei Sätze, nacheinander abschicken. Das Format 4:5 kannst du ändern, zum Beispiel in 9:16 oder quadratisch.</p></section>
+    <section class="blatt hell"><span class="chip">Zum Speichern</span><h2 class="titel">Alle Schritte <mark>auf einen Blick</mark></h2>
+    <ol class="punkte"><li><div><b>Ein Vorbild aussuchen</b></div></li><li><div><b>Den Look als Rezept holen</b><span>gemini.google.com › Neuer Chat › Plus › Foto hochladen</span></div></li><li><div><b>Das Rezept auf dein Foto anwenden</b></div></li><li><div><b>Eine ganze Serie machen</b></div></li></ol></section>
+    
+    <section><h2>Häufiger Fehler</h2>
+    <p class="tipp achtung">Beide Fotos zusammen hochladen und „Übernimm den Look“ schreiben. Bei mir hing dann das Sakko aus dem Vorbild neben dem Radio.</p></section>
+    <section><h2>Gut zu wissen</h2><ul class="liste"><li>Getestet am 2. Januar 2027 mit Gemini in einem bezahlten Google-Abo. Wie viele Bilder du am Tag machen kannst, hängt von deinem Konto ab.</li><li>Winzige Schrift stimmt danach oft nicht mehr. Bei meinem Autoradio wurde aus der Typenbezeichnung Buchstabensalat. Schau dir solche Stellen vergrößert an.</li><li>Verkaufst du etwas Gebrauchtes, zeig auch das echte Foto. Gemini kann Kratzer und Macken verschwinden lassen.</li><li>Nimm als Vorbild nur den Look und veröffentliche nicht das fremde Foto selbst.</li></ul></section>
+    <section><h2>Quellen</h2>
+    <ul class="liste"><li><a href="https://support.google.com/gemini/answer/14286560?hl=de" target="_blank" rel="noopener">Google: Bilder mit Gemini erstellen und bearbeiten</a></li><li><a href="https://www.flickr.com/photos/151415985@N06/36113831143" target="_blank" rel="noopener">Vorbildfoto aus dem Reel (Flickr, CC0)</a></li></ul></section>
+    <div class="folge-karte">
+      <img src="adi.jpg" alt="KI-Agent Adi" width="72" height="72">
+      <div><b>KI-Agent Adi</b><span>Ich probiere KI-Programme aus und zeig dir, was klappt. Neue Anleitungen gibt es zu jedem Reel.</span></div>
+      <nav aria-label="Folgen">
+        <a class="btn klein" href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn klein hell" href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn klein hell" href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
+    <div class="knoepfe"><a class="btn hell" href="anleitungen.html">Mehr Anleitungen</a></div>
+    <p class="nur-pdf">Diese Anleitung im Netz, mit Prompt zum Kopieren: <a href="https://inkedadi.github.io/ki-agent-adi/anleitung-foto-look-als-rezept-mit-gemini.html">https://inkedadi.github.io/ki-agent-adi/anleitung-foto-look-als-rezept-mit-gemini.html</a><br>
+      KI-Agent Adi ist ein KI-Avatar. Instagram: ki.agent.adi, YouTube: Ki.Agent_ADI, Facebook: Ki.Agent.ADI</p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="fuss-gross">KI-Agent<br><span>Adi</span></div>
+      <nav class="fuss-links" aria-label="Fußzeile">
+        <a href="https://www.youtube.com/@Ki.Agent_ADI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://kiagentadi.de/lernen.html">KI lernen</a>
+        <a href="https://www.instagram.com/ki.agent.adi/" target="_blank" rel="noopener">Instagram</a>
+        <a href="anleitungen.html">Anleitungen</a>
+        <a href="https://www.facebook.com/Ki.Agent.ADI" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://kiagentadi.de/ueber-mich.html">Über mich</a>
+        <a href="mailto:ki.agent.adi@gmail.com">E-Mail</a>
+        <a href="https://kiagentadi.de/community.html">Community</a>
+      </nav>
+    </div>
+    <div class="fuss-unten">
+      <span>© 2026 KI-Agent Adi</span>
+      <span><a href="https://kiagentadi.de/impressum.html">Impressum</a><a href="https://kiagentadi.de/impressum.html#datenschutz">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="anleitungen.js"></script>
+</body>
+</html>

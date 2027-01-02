@@ -1,0 +1,75 @@
+{
+ "stand": "2027-01-02",
+ "stichwort": "LOOK",
+ "titel": "Dein Schnappschuss wird ein Werbefoto",
+ "programm": "Gemini",
+ "kopfbild": "foto-look-als-rezept-mit-gemini-titel.jpg",
+ "stichworte": [
+  "gemini",
+  "foto",
+  "produktfoto",
+  "look",
+  "nano banana"
+ ],
+ "kurz": "Du zeigst Gemini ein Foto, dessen Stil dir gefällt, und lässt dir den Look als Rezept aufschreiben. Dieses Rezept wendest du auf deine eigenen Fotos an.",
+ "ergebnis": "Mehrere Fotos von verschiedenen Dingen, die alle aussehen wie aus demselben Katalog.",
+ "brauchst": [
+  {
+   "text": "Gemini im Browser oder in der App, mit Google-Konto",
+   "kosten": "kostenlos"
+  },
+  {
+   "text": "Ein Vorbildfoto und ein eigenes Foto, das du selbst geknipst hast",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  {
+   "titel": "Ein Vorbild aussuchen",
+   "text": "Such ein Foto, dessen Licht und Farben dir gefallen. Was darauf zu sehen ist, spielt keine Rolle. Bei mir war es ein Sakko mit Lederhandschuh.",
+   "bild": "foto-look-als-rezept-mit-gemini-1.jpg"
+  },
+  {
+   "titel": "Den Look als Rezept holen",
+   "text": "Öffne einen neuen Chat und lade nur das Vorbild hoch, dein eigenes Foto noch nicht. Im zweiten Satz steckt der Trick: Wird das Motiv nicht genannt, landet es später auch nicht so leicht in deinem Bild.",
+   "weg": [
+    "gemini.google.com",
+    "Neuer Chat",
+    "Plus",
+    "Foto hochladen"
+   ],
+   "bild": "foto-look-als-rezept-mit-gemini-2.jpg",
+   "prompt": "Beschreib nur den Look dieses Fotos als Rezept: Licht, Objektiv, Farben, Kontrast und Hintergrund. Nenn das Motiv selbst nicht. Höchstens 80 Wörter."
+  },
+  {
+   "titel": "Das Rezept auf dein Foto anwenden",
+   "text": "Bleib im selben Chat und lade jetzt dein eigenes Foto hoch. Ohne den Satz zum neuen Untergrund blieb bei mir in zwei Versuchen die Fensterbank im Bild.",
+   "bild": "foto-look-als-rezept-mit-gemini-3.jpg",
+   "prompt": "Wende das Rezept auf dieses Foto an, im Hochformat 4:5. Untergrund und Hintergrund sind neu und kommen aus dem Rezept. Motiv und Blickwinkel bleiben gleich."
+  },
+  {
+   "titel": "Eine ganze Serie machen",
+   "text": "Lade im selben Chat das nächste Foto hoch und schick denselben Satz noch einmal. So passen alle Bilder zusammen. Bei mir waren es ein Radio, ein Autoradio und eine Kamera.",
+   "bild": "foto-look-als-rezept-mit-gemini-4.jpg"
+  }
+ ],
+ "prompt": "Erst mit dem Vorbildfoto:\nBeschreib nur den Look dieses Fotos als Rezept: Licht, Objektiv, Farben, Kontrast und Hintergrund. Nenn das Motiv selbst nicht. Höchstens 80 Wörter.\n\nDanach mit deinem eigenen Foto, im selben Chat:\nWende das Rezept auf dieses Foto an, im Hochformat 4:5. Untergrund und Hintergrund sind neu und kommen aus dem Rezept. Motiv und Blickwinkel bleiben gleich.",
+ "prompt_hinweis": "Zwei Sätze, nacheinander abschicken. Das Format 4:5 kannst du ändern, zum Beispiel in 9:16 oder quadratisch.",
+ "fehler": "Beide Fotos zusammen hochladen und „Übernimm den Look“ schreiben. Bei mir hing dann das Sakko aus dem Vorbild neben dem Radio.",
+ "hinweise": [
+  "Getestet am 2. Januar 2027 mit Gemini in einem bezahlten Google-Abo. Wie viele Bilder du am Tag machen kannst, hängt von deinem Konto ab.",
+  "Winzige Schrift stimmt danach oft nicht mehr. Bei meinem Autoradio wurde aus der Typenbezeichnung Buchstabensalat. Schau dir solche Stellen vergrößert an.",
+  "Verkaufst du etwas Gebrauchtes, zeig auch das echte Foto. Gemini kann Kratzer und Macken verschwinden lassen.",
+  "Nimm als Vorbild nur den Look und veröffentliche nicht das fremde Foto selbst."
+ ],
+ "quellen": [
+  {
+   "titel": "Google: Bilder mit Gemini erstellen und bearbeiten",
+   "url": "https://support.google.com/gemini/answer/14286560?hl=de"
+  },
+  {
+   "titel": "Vorbildfoto aus dem Reel (Flickr, CC0)",
+   "url": "https://www.flickr.com/photos/151415985@N06/36113831143"
+  }
+ ]
+}
