@@ -1,0 +1,76 @@
+{
+ "stand": "2027-01-02",
+ "stichwort": "SPIEL",
+ "titel": "Aus Klötzchen wird schöne Spielgrafik, mit einem Satz",
+ "programm": "Claude Code",
+ "kopfbild": "spielgrafik-mit-claude-titel.jpg",
+ "stichworte": [
+  "claude code",
+  "spiel",
+  "grafik",
+  "three.js",
+  "browserspiel"
+ ],
+ "kurz": "Sieht dein Spiel nach Bauklötzen aus, brauchst du keine Fachwörter. Fünfmal derselbe schlichte Satz hat in meinem Test mehr gebracht.",
+ "ergebnis": "Dein Browserspiel bekommt Gras, Holz, Pfützen und richtiges Licht. Gesteuert wird es wie vorher.",
+ "brauchst": [
+  {
+   "text": "Claude Code mit einem Claude-Abo (Pro oder Max)",
+   "kosten": "bezahlt"
+  },
+  {
+   "text": "Ein kleines 3D-Spiel für den Browser, zum Beispiel eines, das Claude dir gebaut hat",
+   "kosten": "kostenlos"
+  }
+ ],
+ "schritte": [
+  {
+   "titel": "Spiel sichern",
+   "text": "Kopier den ganzen Ordner, bevor du anfängst. Gefällt dir eine Runde nicht, nimmst du die Kopie.",
+   "bild": "spielgrafik-mit-claude-1.jpg"
+  },
+  {
+   "titel": "Fünfmal denselben Satz schreiben",
+   "text": "Öffne Claude Code im Ordner des Spiels und schick den Satz ab. Schau dir das Spiel an und schick ihn wieder. Nach der ersten Runde war es bei mir schon ein anderes Spiel, die Feinheiten kamen danach.",
+   "weg": [
+    "Ordner des Spiels",
+    "Claude Code",
+    "Satz abschicken",
+    "Spiel ansehen",
+    "viermal wiederholen"
+   ],
+   "bild": "spielgrafik-mit-claude-2.jpg",
+   "prompt": "Mach die Grafik realistischer."
+  },
+  {
+   "titel": "Kamera und Steuerung festhalten",
+   "text": "Schreib das beim ersten Mal dazu. Sonst darf Claude auch umbauen, was dir schon gefällt.",
+   "prompt": "Kamera und Steuerung bleiben gleich."
+  },
+  {
+   "titel": "Nur beim Licht ein Fachwort benutzen",
+   "text": "Volumetrisches Licht heißt: Man sieht den Strahl selbst in der Luft, wie bei einem Leuchtturm im Nebel. Da hat das Fachwort wirklich geholfen. Setz statt Leuchtturm ein, was bei dir leuchten soll.",
+   "bild": "spielgrafik-mit-claude-3.jpg",
+   "prompt": "Gib dem Leuchtturm volumetrisches Licht."
+  }
+ ],
+ "prompt": "Mach die Grafik realistischer. Kamera, Bildausschnitt, Steuerung, Tageszeit und Aufbau der Szene bleiben gleich. Mach alles im Code, lade nichts herunter.",
+ "prompt_hinweis": "Die ausführliche Fassung für die erste Runde, mit den Regeln aus meinem Test.",
+ "fehler": "Nach der ersten Runde aufzuhören oder gleich fünf Fachwörter auf einmal zu schreiben.",
+ "hinweise": [
+  "Getestet am 2. Januar 2027 an zwei kleinen Spielszenen, Leuchtturm und Bauernhof, je Weg ein Durchlauf. Beim Leuchtturm war der einfache Satz klar besser. Beim Bauernhof sahen beide Wege gut aus.",
+  "Die Fachwörter im Vergleich: beim Leuchtturm Gerstner-Wellen, Fresnel-Effekt, Displacement, volumetrisches Licht und Bloom, beim Bauernhof weiche Schatten, Ambient Occlusion, Displacement, volumetrisches Licht und Bloom.",
+  "Jede Runde macht das Spiel schwerer. Auf einem schwachen Rechner kann es ruckeln. Dann schreib: Mach es flüssiger, ohne dass es schlechter aussieht.",
+  "Fünf Runden verbrauchen spürbar von deinem Abo-Limit."
+ ],
+ "quellen": [
+  {
+   "titel": "Claude Code: Überblick (englisch)",
+   "url": "https://code.claude.com/docs/en/overview"
+  },
+  {
+   "titel": "three.js: Dokumentation (englisch)",
+   "url": "https://threejs.org/docs/"
+  }
+ ]
+}
